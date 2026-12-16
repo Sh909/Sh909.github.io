@@ -401,5 +401,5 @@ for lang in LANGS:
         write(out_file(lang, app), app_page(app, lang))
         n += 1
 write(ROOT / "sitemap.xml", sitemap())
-write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n")
 print(f"{n} páginas, sitemap.xml y robots.txt")
