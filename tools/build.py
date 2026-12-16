@@ -20,6 +20,9 @@ GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
 EXT = ' target="_blank"'  # itch.io y GitHub se abren en otra pestaña
 UPDATED = "2026-12-16"
+_verify = ROOT / "tools/google-site-verification.txt"
+VERIFY = (f'\n<meta name="google-site-verification" content="{_verify.read_text().strip()}">'
+          if _verify.exists() and _verify.read_text().strip() else "")
 
 
 def url(lang):
@@ -65,37 +68,40 @@ def head_links(lang):
 
 
 def json_ld(lang, t, st, im):
-    privacy = "/studiario/privacidad.html" if lang == "es" else "/studiario/privacy.html"
     me = {"@id": f"{SITE}/#me"}
     apps = [
         {"@type": "MobileApplication", "name": st["name"], "alternateName": st["subtitle"],
          "description": st["promo"], "operatingSystem": "iOS 17, iPadOS 17", "applicationCategory": "EducationalApplication",
          "image": f"{SITE}/img/studiario.png", "url": f"{SITE}/studiario/", "installUrl": TESTFLIGHT,
-         "keywords": st["keywords"], "author": me, "privacyPolicy": SITE + privacy},
+         "keywords": ", ".join(kw(st["keywords"], 6)), "author": me},
         {"@type": "MobileApplication", "name": im["name"], "alternateName": "IMG Measures",
          "description": im["promo"], "operatingSystem": "iOS, iPadOS", "applicationCategory": "UtilitiesApplication",
          "image": f"{SITE}/img/img-medidas.png", "url": IMG_STORE, "installUrl": IMG_STORE,
-         "keywords": im["keywords"], "author": me},
+         "keywords": ", ".join(kw(im["keywords"], 6)), "author": me},
         {"@type": "SoftwareApplication", "name": "PixelApp", "description": t["pixel"],
          "operatingSystem": "Windows, Linux, Android", "applicationCategory": "DesignApplication",
          "image": f"{SITE}/img/pixelapp.png", "url": PIXEL_ITCH, "downloadUrl": PIXEL_ITCH,
-         "keywords": t["pixel_kw"], "installUrl": PIXEL_MS, "sameAs": [PIXEL_MS], "author": me},
+         "keywords": ", ".join(kw(t["pixel_kw"], 6)), "installUrl": PIXEL_MS, "sameAs": [PIXEL_MS], "author": me},
         {"@type": "SoftwareApplication", "name": "SVG Character", "description": t["svg"],
          "operatingSystem": "Windows, Linux", "applicationCategory": "DesignApplication",
          "image": f"{SITE}/img/svg-character.svg", "url": SVG_ITCH, "downloadUrl": SVG_ITCH,
-         "codeRepository": SVG_GITHUB, "keywords": t["svg_kw"], "author": me},
+         "codeRepository": SVG_GITHUB, "keywords": ", ".join(kw(t["svg_kw"], 6)), "author": me},
     ]
     graph = [
-        {"@type": "WebSite", "@id": f"{SITE}/#site", "name": "AngelF", "url": f"{SITE}/",
-         "inLanguage": LANGS, "publisher": me},
         {"@type": "WebPage", "@id": url(lang) + "#page", "url": url(lang), "name": t["title"],
          "description": t["description"], "inLanguage": lang, "isPartOf": {"@id": f"{SITE}/#site"},
-         "about": me, "primaryImageOfPage": f"{SITE}/img/og.jpg", "dateModified": UPDATED},
+         "about": me, "primaryImageOfPage": {"@type": "ImageObject", "url": f"{SITE}/img/og.jpg", "width": 1200, "height": 630},
+         "dateModified": UPDATED},
         {"@type": "Person", "@id": f"{SITE}/#me", "name": "AngelF", "url": f"{SITE}/",
-         "image": f"{SITE}/img/avatar.png", "sameAs": [ITCH, GITHUB]},
+         "image": f"{SITE}/img/icon-370.png", "sameAs": [ITCH, GITHUB, f"{SITE}/"]},
         {"@type": "ItemList", "name": t["all_projects"],
          "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": a} for i, a in enumerate(apps)]},
     ]
+    if lang == "en":
+        # Nombre del sitio en Google: solo cuenta en la portada raíz.
+        graph.insert(0, {"@type": "WebSite", "@id": f"{SITE}/#site", "name": "AngelF",
+                         "alternateName": ["AngelF apps", "sh909.github.io"], "url": f"{SITE}/",
+                         "inLanguage": LANGS, "publisher": me})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
 
 
@@ -103,7 +109,6 @@ def page(lang):
     t = T[lang]
     st, im = store("studiario", lang), store("img", lang)
     privacy = "/studiario/privacidad.html" if lang == "es" else "/studiario/privacy.html"
-    keywords = ",".join(kw(st["keywords"], 6) + kw(im["keywords"], 6) + kw(t["pixel_kw"], 4) + kw(t["svg_kw"], 4))
     alt_locales = "\n".join(f'<meta property="og:locale:alternate" content="{LOCALE[l]}">' for l in LANGS if l != lang)
     lang_links = "".join(
         f'<li><a href="{path(l)}" hreflang="{l}" lang="{l}"' + (' aria-current="page"' if l == lang else "")
@@ -115,9 +120,8 @@ def page(lang):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(t["title"])}</title>
 <meta name="description" content="{escape(t["description"])}">
-<meta name="keywords" content="{escape(keywords)}">
 <meta name="author" content="AngelF">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">{VERIFY}
 <link rel="canonical" href="{url(lang)}">
 {head_links(lang)}
 <meta property="og:type" content="website">
@@ -127,19 +131,25 @@ def page(lang):
 <meta property="og:url" content="{url(lang)}">
 <meta property="og:image" content="{SITE}/img/og.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="675">
-<meta property="og:image:alt" content="AngelF">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="{escape(t["title"])}">
 <meta property="og:locale" content="{LOCALE[lang]}">
 {alt_locales}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{escape(t["title"])}">
 <meta name="twitter:description" content="{escape(t["description"])}">
 <meta name="twitter:image" content="{SITE}/img/og.jpg">
+<meta name="twitter:image:alt" content="{escape(t["title"])}">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
-<link rel="icon" type="image/png" href="/img/favicon.png">
+<meta name="application-name" content="AngelF">
+<meta name="apple-mobile-web-app-title" content="AngelF">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {json_ld(lang, t, st, im)}
