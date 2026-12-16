@@ -55,7 +55,7 @@
 <meta name="twitter:title" content="AngelF — 勉強・採寸・ピクセルアート・2Dアニメーションのアプリ">
 <meta name="twitter:description" content="AngelFのアプリとソフト：Studiario（PDFとノートで勉強、iPhone・iPad）、IMG 寸法（写真で測る）、PixelApp（ピクセルアートエディタ）、SVG Character（ボーンによる2Dアニメーション）。">
 <meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
-<meta name="theme-color" content="#21bfae">
+<meta name="theme-color" content="#e6f7f4">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -204,18 +204,19 @@
 </script>
 </head>
 <body>
+<nav class="bar">
+  <a class="brand" href="/ja/"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
+  <details class="lang">
+    <summary aria-label="言語">日本語</summary>
+    <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul>
+  </details>
+</nav>
 <header class="hero">
-  <div class="banner"><img src="/img/banner.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
-  <div class="intro">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="160" height="160">
-    <div class="who">
-      <h1>AngelF</h1>
-      <p class="lead">勉強・採寸・お絵かき・アニメーションのためのアプリとソフトを作っています。多言語対応、広告なし、アカウント不要です。</p>
-    </div>
-    <details class="lang">
-      <summary aria-label="言語">🌐 日本語</summary>
-      <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul>
-    </details>
+  <div class="hero-in">
+    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    <h1>AngelF</h1>
+    <p class="lead">勉強・採寸・お絵かき・アニメーションのためのアプリとソフトを作っています。多言語対応、広告なし、アカウント不要です。</p>
+    <p class="hero-links"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a></p>
   </div>
 </header>
 <main>
@@ -223,21 +224,25 @@
     <h2>iPhone・iPadアプリ</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <div class="top"><img src="/img/studiario.png" alt="Studiario" width="72" height="72" loading="lazy">
-          <div><h3>Studiario</h3><p class="kind">PDFとノートで学ぶ勉強アプリ · iPhone · iPad</p></div></div>
-        <p>PDFにマーカーを引き、ページごとのキャンバスにノートを取り、方程式を解き、賢い単語カードで復習。アカウント不要・広告なし。データはすべて端末内に保存されます。</p>
+        <img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy">
+        <h3>Studiario</h3>
+        <p class="kind">PDFとノートで学ぶ勉強アプリ</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">PDFにマーカーを引き、ページごとのキャンバスにノートを取り、方程式を解き、賢い単語カードで復習。アカウント不要・広告なし。データはすべて端末内に保存されます。</p>
         <ul class="chips"><li class="hot">TestFlightで公開ベータ中</li><li>アカウント不要</li><li>15言語</li><li>iOS 17+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">ベータに参加</a></p>
+        <p class="more"><a href="/studiario/">サポート ›</a><a href="/studiario/privacy.html">プライバシー ›</a></p>
         <ul class="tags"><li>#マーカー</li><li>#単語カード</li><li>#暗記</li><li>#注釈</li><li>#EPUB</li><li>#数学</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">ベータに参加</a>
-          <a href="/studiario/">サポート</a> <a href="/studiario/privacy.html">プライバシー</a></p>
       </article>
       <article class="card" id="img-medidas">
-        <div class="top"><img src="/img/img-medidas.png" alt="IMG 寸法 - 写真で測る" width="72" height="72" loading="lazy">
-          <div><h3>IMG 寸法 - 写真で測る</h3><p class="kind">距離・面積・角度・遠近を計測 · iPhone · iPad</p></div></div>
-        <p>写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。</p>
+        <img class="icon" src="/img/img-medidas.png" alt="IMG 寸法 - 写真で測る" width="96" height="96" loading="lazy">
+        <h3>IMG 寸法 - 写真で測る</h3>
+        <p class="kind">距離・面積・角度・遠近を計測</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。</p>
         <ul class="chips"><li>15種類のツール</li><li>オフラインで使える</li><li>16言語</li></ul>
-        <ul class="tags"><li>#定規</li><li>#メジャー</li><li>#採寸</li><li>#計測</li><li>#寸法</li><li>#面積</li></ul>
         <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">App Storeで見る</a></p>
+        <ul class="tags"><li>#定規</li><li>#メジャー</li><li>#採寸</li><li>#計測</li><li>#寸法</li><li>#面積</li></ul>
       </article>
     </div>
   </section>
@@ -245,26 +250,29 @@
     <h2>クリエイター向けツール（Windows・Linux・Android）</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <div class="top"><img src="/img/pixelapp.png" alt="PixelApp" width="72" height="72" loading="lazy">
-          <div><h3>PixelApp</h3><p class="kind">Windows · Linux · Android</p></div></div>
-        <p>ゲームのスプライト、タイル、背景などを作るピクセルアート＆アニメーションエディタ。プログラムのツールを代わりに操作できるAIチャット（MCP）付き。</p>
+        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        <h3>PixelApp</h3>
+        <p class="platforms">Windows · Linux · Android</p>
+        <p class="desc">ゲームのスプライト、タイル、背景などを作るピクセルアート＆アニメーションエディタ。プログラムのツールを代わりに操作できるAIチャット（MCP）付き。</p>
         <ul class="chips"><li>価格は自由</li><li>MCP</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">itch.ioでダウンロード ↗</a></p>
         <ul class="tags"><li>#ピクセルアート</li><li>#ドット絵</li><li>#スプライトエディタ</li><li>#アニメーション</li><li>#タイルセット</li><li>#ゲーム素材</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp">itch.ioでダウンロード</a></p>
       </article>
       <article class="card" id="svg-character">
-        <div class="top"><img src="/img/svg-character.svg" alt="SVG Character" width="72" height="72" loading="lazy">
-          <div><h3>SVG Character</h3><p class="kind">Windows · Linux</p></div></div>
-        <p>ゲーム用のSVGキャラクター、小物、UIを作り、2Dボーンとメッシュ変形でアニメーション。GIF、PNG、WebP、GodotとUnity向けスプライトシートに書き出せます。</p>
+        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        <h3>SVG Character</h3>
+        <p class="platforms">Windows · Linux</p>
+        <p class="desc">ゲーム用のSVGキャラクター、小物、UIを作り、2Dボーンとメッシュ変形でアニメーション。GIF、PNG、WebP、GodotとUnity向けスプライトシートに書き出せます。</p>
         <ul class="chips"><li>オープンソース</li><li>16言語</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character" target="_blank" rel="noopener">itch.ioでダウンロード ↗</a></p>
+        <p class="more"><a href="https://github.com/Sh909/SVG-Character" target="_blank" rel="noopener">GitHubでコードを見る ↗</a></p>
         <ul class="tags"><li>#2Dアニメーション</li><li>#ボーン</li><li>#リギング</li><li>#SVGエディタ</li><li>#スプライトシート</li><li>#Godot</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character">itch.ioでダウンロード</a> <a href="https://github.com/Sh909/SVG-Character">GitHubでコードを見る</a></p>
       </article>
     </div>
   </section>
 </main>
 <footer>
-  <p class="social"><a href="https://angel909sh.itch.io" rel="me">itch.io</a> <a href="https://github.com/Sh909" rel="me">GitHub</a> <a href="/studiario/#contact">お問い合わせ</a></p>
+  <p class="social"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a><a href="/studiario/#contact">お問い合わせ</a></p>
   <nav aria-label="言語"><ul class="langs"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul></nav>
   <p class="small">制作：AngelF</p>
 </footer>

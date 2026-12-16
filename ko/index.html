@@ -55,7 +55,7 @@
 <meta name="twitter:title" content="AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱">
 <meta name="twitter:description" content="AngelF의 앱과 프로그램: Studiario(노트와 함께 PDF로 공부, iPhone·iPad), IMG 치수(사진으로 측정), PixelApp(픽셀 아트 편집기), SVG Character(뼈대를 이용한 2D 애니메이션).">
 <meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
-<meta name="theme-color" content="#21bfae">
+<meta name="theme-color" content="#e6f7f4">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -204,18 +204,19 @@
 </script>
 </head>
 <body>
+<nav class="bar">
+  <a class="brand" href="/ko/"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
+  <details class="lang">
+    <summary aria-label="언어">한국어</summary>
+    <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li></ul>
+  </details>
+</nav>
 <header class="hero">
-  <div class="banner"><img src="/img/banner.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
-  <div class="intro">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="160" height="160">
-    <div class="who">
-      <h1>AngelF</h1>
-      <p class="lead">공부, 측정, 그림, 애니메이션을 위한 앱과 프로그램을 만듭니다. 정성껏 만들고, 여러 언어를 지원하며, 광고와 계정이 없습니다.</p>
-    </div>
-    <details class="lang">
-      <summary aria-label="언어">🌐 한국어</summary>
-      <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li></ul>
-    </details>
+  <div class="hero-in">
+    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    <h1>AngelF</h1>
+    <p class="lead">공부, 측정, 그림, 애니메이션을 위한 앱과 프로그램을 만듭니다. 정성껏 만들고, 여러 언어를 지원하며, 광고와 계정이 없습니다.</p>
+    <p class="hero-links"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a></p>
   </div>
 </header>
 <main>
@@ -223,21 +224,25 @@
     <h2>iPhone·iPad 앱</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <div class="top"><img src="/img/studiario.png" alt="Studiario" width="72" height="72" loading="lazy">
-          <div><h3>Studiario</h3><p class="kind">노트와 함께 PDF로 공부하기 · iPhone · iPad</p></div></div>
-        <p>PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.</p>
+        <img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy">
+        <h3>Studiario</h3>
+        <p class="kind">노트와 함께 PDF로 공부하기</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.</p>
         <ul class="chips"><li class="hot">TestFlight 공개 베타</li><li>계정 불필요</li><li>15개 언어</li><li>iOS 17+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">베타 참여하기</a></p>
+        <p class="more"><a href="/studiario/">지원 ›</a><a href="/studiario/privacy.html">개인정보 ›</a></p>
         <ul class="tags"><li>#형광펜</li><li>#플래시카드</li><li>#암기</li><li>#필기</li><li>#EPUB</li><li>#수학</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">베타 참여하기</a>
-          <a href="/studiario/">지원</a> <a href="/studiario/privacy.html">개인정보</a></p>
       </article>
       <article class="card" id="img-medidas">
-        <div class="top"><img src="/img/img-medidas.png" alt="IMG 치수 - 사진으로 측정" width="72" height="72" loading="lazy">
-          <div><h3>IMG 치수 - 사진으로 측정</h3><p class="kind">거리·면적·각도·원근 측정 · iPhone · iPad</p></div></div>
-        <p>사진을 찍고 크기를 아는 물체를 기준으로 표시하면 나머지를 모두 잴 수 있습니다. 거리, 면적, 각도, 원근 보정. 계정과 인터넷이 필요 없습니다.</p>
+        <img class="icon" src="/img/img-medidas.png" alt="IMG 치수 - 사진으로 측정" width="96" height="96" loading="lazy">
+        <h3>IMG 치수 - 사진으로 측정</h3>
+        <p class="kind">거리·면적·각도·원근 측정</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">사진을 찍고 크기를 아는 물체를 기준으로 표시하면 나머지를 모두 잴 수 있습니다. 거리, 면적, 각도, 원근 보정. 계정과 인터넷이 필요 없습니다.</p>
         <ul class="chips"><li>도구 15종</li><li>오프라인 사용</li><li>16개 언어</li></ul>
-        <ul class="tags"><li>#자</li><li>#줄자</li><li>#측정</li><li>#치수</li><li>#면적</li><li>#각도</li></ul>
         <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">App Store에서 보기</a></p>
+        <ul class="tags"><li>#자</li><li>#줄자</li><li>#측정</li><li>#치수</li><li>#면적</li><li>#각도</li></ul>
       </article>
     </div>
   </section>
@@ -245,26 +250,29 @@
     <h2>크리에이터를 위한 도구(Windows, Linux, Android)</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <div class="top"><img src="/img/pixelapp.png" alt="PixelApp" width="72" height="72" loading="lazy">
-          <div><h3>PixelApp</h3><p class="kind">Windows · Linux · Android</p></div></div>
-        <p>게임 스프라이트, 타일, 풍경 등 다양한 리소스를 위한 픽셀 아트·애니메이션 편집기. 프로그램의 도구를 대신 사용할 수 있는 AI 채팅(MCP)이 들어 있습니다.</p>
+        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        <h3>PixelApp</h3>
+        <p class="platforms">Windows · Linux · Android</p>
+        <p class="desc">게임 스프라이트, 타일, 풍경 등 다양한 리소스를 위한 픽셀 아트·애니메이션 편집기. 프로그램의 도구를 대신 사용할 수 있는 AI 채팅(MCP)이 들어 있습니다.</p>
         <ul class="chips"><li>원하는 만큼 지불</li><li>MCP</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">itch.io에서 다운로드 ↗</a></p>
         <ul class="tags"><li>#픽셀아트</li><li>#도트</li><li>#스프라이트편집기</li><li>#애니메이션</li><li>#타일셋</li><li>#게임리소스</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp">itch.io에서 다운로드</a></p>
       </article>
       <article class="card" id="svg-character">
-        <div class="top"><img src="/img/svg-character.svg" alt="SVG Character" width="72" height="72" loading="lazy">
-          <div><h3>SVG Character</h3><p class="kind">Windows · Linux</p></div></div>
-        <p>게임용 SVG 캐릭터, 소품, UI를 만들고 2D 뼈대와 메시 변형으로 애니메이션을 만드세요. GIF, PNG, WebP와 Godot·Unity용 스프라이트 시트로 내보낼 수 있습니다.</p>
+        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        <h3>SVG Character</h3>
+        <p class="platforms">Windows · Linux</p>
+        <p class="desc">게임용 SVG 캐릭터, 소품, UI를 만들고 2D 뼈대와 메시 변형으로 애니메이션을 만드세요. GIF, PNG, WebP와 Godot·Unity용 스프라이트 시트로 내보낼 수 있습니다.</p>
         <ul class="chips"><li>오픈 소스</li><li>16개 언어</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character" target="_blank" rel="noopener">itch.io에서 다운로드 ↗</a></p>
+        <p class="more"><a href="https://github.com/Sh909/SVG-Character" target="_blank" rel="noopener">GitHub에서 코드 보기 ↗</a></p>
         <ul class="tags"><li>#2D애니메이션</li><li>#뼈대</li><li>#리깅</li><li>#SVG편집기</li><li>#스프라이트시트</li><li>#Godot</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character">itch.io에서 다운로드</a> <a href="https://github.com/Sh909/SVG-Character">GitHub에서 코드 보기</a></p>
       </article>
     </div>
   </section>
 </main>
 <footer>
-  <p class="social"><a href="https://angel909sh.itch.io" rel="me">itch.io</a> <a href="https://github.com/Sh909" rel="me">GitHub</a> <a href="/studiario/#contact">문의</a></p>
+  <p class="social"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a><a href="/studiario/#contact">문의</a></p>
   <nav aria-label="언어"><ul class="langs"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li></ul></nav>
   <p class="small">제작: AngelF</p>
 </footer>

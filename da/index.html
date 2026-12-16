@@ -55,7 +55,7 @@
 <meta name="twitter:title" content="AngelF — Apps til at studere, måle, pixel art og 2D-animation">
 <meta name="twitter:description" content="Apps og programmer af AngelF: Studiario (studér PDF’er med noter, iPhone og iPad), IMG Mål (mål på fotos), PixelApp (pixel art-editor) og SVG Character (2D-animation med knogler).">
 <meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
-<meta name="theme-color" content="#21bfae">
+<meta name="theme-color" content="#e6f7f4">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -204,18 +204,19 @@
 </script>
 </head>
 <body>
+<nav class="bar">
+  <a class="brand" href="/da/"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
+  <details class="lang">
+    <summary aria-label="Sprog">Dansk</summary>
+    <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da" aria-current="page">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul>
+  </details>
+</nav>
 <header class="hero">
-  <div class="banner"><img src="/img/banner.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
-  <div class="intro">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="160" height="160">
-    <div class="who">
-      <h1>AngelF</h1>
-      <p class="lead">Jeg laver apps og programmer til at studere, måle, tegne og animere. Lavet med omhu, på mange sprog, uden reklamer og uden konto.</p>
-    </div>
-    <details class="lang">
-      <summary aria-label="Sprog">🌐 Dansk</summary>
-      <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da" aria-current="page">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul>
-    </details>
+  <div class="hero-in">
+    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    <h1>AngelF</h1>
+    <p class="lead">Jeg laver apps og programmer til at studere, måle, tegne og animere. Lavet med omhu, på mange sprog, uden reklamer og uden konto.</p>
+    <p class="hero-links"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a></p>
   </div>
 </header>
 <main>
@@ -223,21 +224,25 @@
     <h2>Apps til iPhone og iPad</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <div class="top"><img src="/img/studiario.png" alt="Studiario" width="72" height="72" loading="lazy">
-          <div><h3>Studiario</h3><p class="kind">Studér PDF&#x27;er med noter · iPhone · iPad</p></div></div>
-        <p>Markér dine PDF&#x27;er, tag noter på et lærred knyttet til hver side, løs ligninger og repetér med smarte kort. Ingen konto og ingen reklamer: alt bliver på din enhed.</p>
+        <img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy">
+        <h3>Studiario</h3>
+        <p class="kind">Studér PDF&#x27;er med noter</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">Markér dine PDF&#x27;er, tag noter på et lærred knyttet til hver side, løs ligninger og repetér med smarte kort. Ingen konto og ingen reklamer: alt bliver på din enhed.</p>
         <ul class="chips"><li class="hot">Offentlig beta på TestFlight</li><li>Ingen konto</li><li>15 sprog</li><li>iOS 17+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Deltag i betaen</a></p>
+        <p class="more"><a href="/studiario/">Support ›</a><a href="/studiario/privacy.html">Privatliv ›</a></p>
         <ul class="tags"><li>#markere</li><li>#kort</li><li>#annotere</li><li>#epub</li><li>#matematik</li><li>#ligninger</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Deltag i betaen</a>
-          <a href="/studiario/">Support</a> <a href="/studiario/privacy.html">Privatliv</a></p>
       </article>
       <article class="card" id="img-medidas">
-        <div class="top"><img src="/img/img-medidas.png" alt="IMG Mål: mål på fotos" width="72" height="72" loading="lazy">
-          <div><h3>IMG Mål: mål på fotos</h3><p class="kind">Afstande, arealer og vinkler · iPhone · iPad</p></div></div>
-        <p>Tag et foto, markér noget med en kendt størrelse og mål resten: afstande, arealer, vinkler og perspektiv. Ingen konto, intet internet.</p>
+        <img class="icon" src="/img/img-medidas.png" alt="IMG Mål: mål på fotos" width="96" height="96" loading="lazy">
+        <h3>IMG Mål: mål på fotos</h3>
+        <p class="kind">Afstande, arealer og vinkler</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">Tag et foto, markér noget med en kendt størrelse og mål resten: afstande, arealer, vinkler og perspektiv. Ingen konto, intet internet.</p>
         <ul class="chips"><li>15 værktøjer</li><li>Virker offline</li><li>16 sprog</li></ul>
-        <ul class="tags"><li>#lineal</li><li>#målebånd</li><li>#tommestok</li><li>#måling</li><li>#dimensioner</li><li>#areal</li></ul>
         <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">Se i App Store</a></p>
+        <ul class="tags"><li>#lineal</li><li>#målebånd</li><li>#tommestok</li><li>#måling</li><li>#dimensioner</li><li>#areal</li></ul>
       </article>
     </div>
   </section>
@@ -245,26 +250,29 @@
     <h2>Værktøjer til skabere (Windows, Linux, Android)</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <div class="top"><img src="/img/pixelapp.png" alt="PixelApp" width="72" height="72" loading="lazy">
-          <div><h3>PixelApp</h3><p class="kind">Windows · Linux · Android</p></div></div>
-        <p>Pixel art- og animationseditor til spilsprites, tiles, landskaber og andre assets. Med en AI-chat (MCP), der kan bruge programmets værktøjer for dig.</p>
+        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        <h3>PixelApp</h3>
+        <p class="platforms">Windows · Linux · Android</p>
+        <p class="desc">Pixel art- og animationseditor til spilsprites, tiles, landskaber og andre assets. Med en AI-chat (MCP), der kan bruge programmets værktøjer for dig.</p>
         <ul class="chips"><li>Betal, hvad du vil</li><li>MCP</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">Hent på itch.io ↗</a></p>
         <ul class="tags"><li>#pixelart</li><li>#sprite-editor</li><li>#animation</li><li>#tileset</li><li>#spil-assets</li><li>#indiespil</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp">Hent på itch.io</a></p>
       </article>
       <article class="card" id="svg-character">
-        <div class="top"><img src="/img/svg-character.svg" alt="SVG Character" width="72" height="72" loading="lazy">
-          <div><h3>SVG Character</h3><p class="kind">Windows · Linux</p></div></div>
-        <p>Lav SVG-figurer, objekter og brugerflader til spil, og animér dem med 2D-knogler og mesh-deformation. Eksporterer GIF, PNG, WebP og spritesheets til Godot og Unity.</p>
+        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        <h3>SVG Character</h3>
+        <p class="platforms">Windows · Linux</p>
+        <p class="desc">Lav SVG-figurer, objekter og brugerflader til spil, og animér dem med 2D-knogler og mesh-deformation. Eksporterer GIF, PNG, WebP og spritesheets til Godot og Unity.</p>
         <ul class="chips"><li>Open source</li><li>16 sprog</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character" target="_blank" rel="noopener">Hent på itch.io ↗</a></p>
+        <p class="more"><a href="https://github.com/Sh909/SVG-Character" target="_blank" rel="noopener">Kode på GitHub ↗</a></p>
         <ul class="tags"><li>#2D-animation</li><li>#knogler</li><li>#rigging</li><li>#SVG-editor</li><li>#spritesheet</li><li>#Godot</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character">Hent på itch.io</a> <a href="https://github.com/Sh909/SVG-Character">Kode på GitHub</a></p>
       </article>
     </div>
   </section>
 </main>
 <footer>
-  <p class="social"><a href="https://angel909sh.itch.io" rel="me">itch.io</a> <a href="https://github.com/Sh909" rel="me">GitHub</a> <a href="/studiario/#contact">Kontakt</a></p>
+  <p class="social"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a><a href="/studiario/#contact">Kontakt</a></p>
   <nav aria-label="Sprog"><ul class="langs"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da" aria-current="page">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul></nav>
   <p class="small">Lavet af AngelF.</p>
 </footer>

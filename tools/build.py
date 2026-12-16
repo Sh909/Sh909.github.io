@@ -17,6 +17,7 @@ SVG_GITHUB = "https://github.com/Sh909/SVG-Character"
 ITCH = "https://angel909sh.itch.io"
 GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
+EXT = ' target="_blank"'  # itch.io y GitHub se abren en otra pestaña
 UPDATED = "2026-12-16"
 
 
@@ -123,7 +124,7 @@ def page(lang):
 <meta name="twitter:title" content="{escape(t["title"])}">
 <meta name="twitter:description" content="{escape(t["description"])}">
 <meta name="twitter:image" content="{SITE}/img/og.jpg">
-<meta name="theme-color" content="#21bfae">
+<meta name="theme-color" content="#e6f7f4">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -132,18 +133,19 @@ def page(lang):
 </script>
 </head>
 <body>
+<nav class="bar">
+  <a class="brand" href="{path(lang)}"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
+  <details class="lang">
+    <summary aria-label="{escape(t["lang_label"])}">{NATIVE[lang]}</summary>
+    <ul>{lang_links}</ul>
+  </details>
+</nav>
 <header class="hero">
-  <div class="banner"><img src="/img/banner.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
-  <div class="intro">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="160" height="160">
-    <div class="who">
-      <h1>AngelF</h1>
-      <p class="lead">{escape(t["lead"])}</p>
-    </div>
-    <details class="lang">
-      <summary aria-label="{escape(t["lang_label"])}">🌐 {NATIVE[lang]}</summary>
-      <ul>{lang_links}</ul>
-    </details>
+  <div class="hero-in">
+    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    <h1>AngelF</h1>
+    <p class="lead">{escape(t["lead"])}</p>
+    <p class="hero-links"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a></p>
   </div>
 </header>
 <main>
@@ -151,21 +153,25 @@ def page(lang):
     <h2>{escape(t["h_apps"])}</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <div class="top"><img src="/img/studiario.png" alt="{escape(st["name"])}" width="72" height="72" loading="lazy">
-          <div><h3>{escape(st["name"])}</h3><p class="kind">{escape(st["subtitle"])} · iPhone · iPad</p></div></div>
-        <p>{escape(st["promo"])}</p>
+        <img class="icon" src="/img/studiario.png" alt="{escape(st["name"])}" width="96" height="96" loading="lazy">
+        <h3>{escape(st["name"])}</h3>
+        <p class="kind">{escape(st["subtitle"])}</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">{escape(st["promo"])}</p>
         <ul class="chips"><li class="hot">{escape(t["beta"])}</li>{chips([t["no_accounts"], t["languages_n"].format(n=15), "iOS 17+"])}</ul>
+        <p class="links"><a class="btn" href="{TESTFLIGHT}">{escape(t["join_beta"])}</a></p>
+        <p class="more"><a href="/studiario/">{escape(t["support"])} ›</a><a href="{privacy}">{escape(t["privacy"])} ›</a></p>
         <ul class="tags">{tags(kw(st["keywords"], 6))}</ul>
-        <p class="links"><a class="btn" href="{TESTFLIGHT}">{escape(t["join_beta"])}</a>
-          <a href="/studiario/">{escape(t["support"])}</a> <a href="{privacy}">{escape(t["privacy"])}</a></p>
       </article>
       <article class="card" id="img-medidas">
-        <div class="top"><img src="/img/img-medidas.png" alt="{escape(im["name"])}" width="72" height="72" loading="lazy">
-          <div><h3>{escape(im["name"])}</h3><p class="kind">{escape(im["subtitle"])} · iPhone · iPad</p></div></div>
-        <p>{escape(im["promo"])}</p>
+        <img class="icon" src="/img/img-medidas.png" alt="{escape(im["name"])}" width="96" height="96" loading="lazy">
+        <h3>{escape(im["name"])}</h3>
+        <p class="kind">{escape(im["subtitle"])}</p>
+        <p class="platforms">iPhone · iPad</p>
+        <p class="desc">{escape(im["promo"])}</p>
         <ul class="chips">{chips([t["tools15"], t["offline"], t["languages_n"].format(n=16)])}</ul>
-        <ul class="tags">{tags(kw(im["keywords"], 6))}</ul>
         <p class="links"><a class="btn" href="{IMG_STORE}">{escape(t["appstore"])}</a></p>
+        <ul class="tags">{tags(kw(im["keywords"], 6))}</ul>
       </article>
     </div>
   </section>
@@ -173,26 +179,29 @@ def page(lang):
     <h2>{escape(t["h_tools"])}</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <div class="top"><img src="/img/pixelapp.png" alt="PixelApp" width="72" height="72" loading="lazy">
-          <div><h3>PixelApp</h3><p class="kind">Windows · Linux · Android</p></div></div>
-        <p>{escape(t["pixel"])}</p>
+        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        <h3>PixelApp</h3>
+        <p class="platforms">Windows · Linux · Android</p>
+        <p class="desc">{escape(t["pixel"])}</p>
         <ul class="chips">{chips([t["pwyw"], "MCP"])}</ul>
+        <p class="links"><a class="btn" href="{PIXEL_ITCH}"{EXT} rel="noopener">{escape(t["itch"])} ↗</a></p>
         <ul class="tags">{tags(kw(t["pixel_kw"], 6))}</ul>
-        <p class="links"><a class="btn" href="{PIXEL_ITCH}">{escape(t["itch"])}</a></p>
       </article>
       <article class="card" id="svg-character">
-        <div class="top"><img src="/img/svg-character.svg" alt="SVG Character" width="72" height="72" loading="lazy">
-          <div><h3>SVG Character</h3><p class="kind">Windows · Linux</p></div></div>
-        <p>{escape(t["svg"])}</p>
+        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        <h3>SVG Character</h3>
+        <p class="platforms">Windows · Linux</p>
+        <p class="desc">{escape(t["svg"])}</p>
         <ul class="chips">{chips([t["open_source"], t["languages_n"].format(n=16)])}</ul>
+        <p class="links"><a class="btn" href="{SVG_ITCH}"{EXT} rel="noopener">{escape(t["itch"])} ↗</a></p>
+        <p class="more"><a href="{SVG_GITHUB}"{EXT} rel="noopener">{escape(t["github"])} ↗</a></p>
         <ul class="tags">{tags(kw(t["svg_kw"], 6))}</ul>
-        <p class="links"><a class="btn" href="{SVG_ITCH}">{escape(t["itch"])}</a> <a href="{SVG_GITHUB}">{escape(t["github"])}</a></p>
       </article>
     </div>
   </section>
 </main>
 <footer>
-  <p class="social"><a href="{ITCH}" rel="me">itch.io</a> <a href="{GITHUB}" rel="me">GitHub</a> <a href="{CONTACT}">{escape(t["contact"])}</a></p>
+  <p class="social"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a><a href="{CONTACT}">{escape(t["contact"])}</a></p>
   <nav aria-label="{escape(t["lang_label"])}"><ul class="langs">{lang_links}</ul></nav>
   <p class="small">{escape(t["footer"])}</p>
 </footer>
