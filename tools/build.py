@@ -14,6 +14,7 @@ IMG_STORE = "https://apps.apple.com/app/id6837045210"
 PIXEL_ITCH = "https://angel909sh.itch.io/pixelapp"
 SVG_ITCH = "https://angel909sh.itch.io/svg-character"
 SVG_GITHUB = "https://github.com/Sh909/SVG-Character"
+PIXEL_MS = "https://apps.microsoft.com/detail/9p7pl4x7h52p"
 ITCH = "https://angel909sh.itch.io"
 GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
@@ -37,6 +38,16 @@ def store(app, lang):
 
 def kw(s, n):
     return [k.strip() for k in s.split(",") if k.strip()][:n]
+
+
+def pic(name, alt, size, cls="icon", lazy=True):
+    """<picture> con AVIF (si existe) y PNG de respaldo; ancho y alto fijos para evitar saltos (CLS)."""
+    lz = ' loading="lazy" decoding="async"' if lazy else ""
+    if name.endswith(".svg"):
+        return f'<img class="{cls}" src="/img/{name}" alt="{escape(alt)}" width="{size}" height="{size}"{lz}>'
+    src = f'<source srcset="/img/{name}.avif" type="image/avif">' if (ROOT / f"img/{name}.avif").exists() else ""
+    return (f'<picture>{src}<img class="{cls}" src="/img/{name}.png" alt="{escape(alt)}" '
+            f'width="{size}" height="{size}"{lz}></picture>')
 
 
 def chips(items):
@@ -68,7 +79,7 @@ def json_ld(lang, t, st, im):
         {"@type": "SoftwareApplication", "name": "PixelApp", "description": t["pixel"],
          "operatingSystem": "Windows, Linux, Android", "applicationCategory": "DesignApplication",
          "image": f"{SITE}/img/pixelapp.png", "url": PIXEL_ITCH, "downloadUrl": PIXEL_ITCH,
-         "keywords": t["pixel_kw"], "author": me},
+         "keywords": t["pixel_kw"], "installUrl": PIXEL_MS, "sameAs": [PIXEL_MS], "author": me},
         {"@type": "SoftwareApplication", "name": "SVG Character", "description": t["svg"],
          "operatingSystem": "Windows, Linux", "applicationCategory": "DesignApplication",
          "image": f"{SITE}/img/svg-character.svg", "url": SVG_ITCH, "downloadUrl": SVG_ITCH,
@@ -124,25 +135,32 @@ def page(lang):
 <meta name="twitter:title" content="{escape(t["title"])}">
 <meta name="twitter:description" content="{escape(t["description"])}">
 <meta name="twitter:image" content="{SITE}/img/og.jpg">
-<meta name="theme-color" content="#e6f7f4">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {json_ld(lang, t, st, im)}
 </script>
+<script type="speculationrules">
+{{"prefetch": [{{"where": {{"and": [{{"href_matches": "/*"}}, {{"not": {{"href_matches": "/*.pdf"}}}}, {{"not": {{"selector_matches": "[target=_blank]"}}}}]}}, "eagerness": "moderate"}}]}}
+</script>
 </head>
 <body>
-<nav class="bar">
-  <a class="brand" href="{path(lang)}"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
-  <details class="lang">
-    <summary aria-label="{escape(t["lang_label"])}">{NATIVE[lang]}</summary>
-    <ul>{lang_links}</ul>
-  </details>
+<nav class="bar" aria-label="AngelF">
+  <a class="brand" href="{path(lang)}">{pic("avatar", "", 28, "mini", lazy=False)}AngelF</a>
+  <button class="lang-btn" type="button" popovertarget="langs" aria-label="{escape(t["lang_label"])}: {NATIVE[lang]}">🌐 {NATIVE[lang]}</button>
+  <div id="langs" class="lang-menu" popover><ul>{lang_links}</ul></div>
 </nav>
 <header class="hero">
+  <picture class="hero-bg">
+    <source type="image/avif" srcset="/img/banner-800.avif 800w, /img/banner-1600.avif 1600w, /img/banner-2048.avif 2048w" sizes="100vw">
+    <img src="/img/banner-1600.jpg" srcset="/img/banner-800.jpg 800w, /img/banner-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high">
+  </picture>
   <div class="hero-in">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    {pic("avatar", "AngelF", 128, "avatar", lazy=False)}
     <h1>AngelF</h1>
     <p class="lead">{escape(t["lead"])}</p>
     <p class="hero-links"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a></p>
@@ -153,7 +171,7 @@ def page(lang):
     <h2>{escape(t["h_apps"])}</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <img class="icon" src="/img/studiario.png" alt="{escape(st["name"])}" width="96" height="96" loading="lazy">
+        {pic("studiario", st["name"], 96)}
         <h3>{escape(st["name"])}</h3>
         <p class="kind">{escape(st["subtitle"])}</p>
         <p class="platforms">iPhone · iPad</p>
@@ -164,7 +182,7 @@ def page(lang):
         <ul class="tags">{tags(kw(st["keywords"], 6))}</ul>
       </article>
       <article class="card" id="img-medidas">
-        <img class="icon" src="/img/img-medidas.png" alt="{escape(im["name"])}" width="96" height="96" loading="lazy">
+        {pic("img-medidas", im["name"], 96)}
         <h3>{escape(im["name"])}</h3>
         <p class="kind">{escape(im["subtitle"])}</p>
         <p class="platforms">iPhone · iPad</p>
@@ -179,16 +197,16 @@ def page(lang):
     <h2>{escape(t["h_tools"])}</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        {pic("pixelapp", "PixelApp", 96)}
         <h3>PixelApp</h3>
         <p class="platforms">Windows · Linux · Android</p>
         <p class="desc">{escape(t["pixel"])}</p>
         <ul class="chips">{chips([t["pwyw"], "MCP"])}</ul>
-        <p class="links"><a class="btn" href="{PIXEL_ITCH}"{EXT} rel="noopener">{escape(t["itch"])} ↗</a></p>
+        <p class="links"><a class="btn" href="{PIXEL_MS}"{EXT} rel="noopener">{escape(t["msstore"])} ↗</a> <a class="btn alt" href="{PIXEL_ITCH}"{EXT} rel="noopener">{escape(t["itch"])} ↗</a></p>
         <ul class="tags">{tags(kw(t["pixel_kw"], 6))}</ul>
       </article>
       <article class="card" id="svg-character">
-        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        {pic("svg-character.svg", "SVG Character", 96)}
         <h3>SVG Character</h3>
         <p class="platforms">Windows · Linux</p>
         <p class="desc">{escape(t["svg"])}</p>

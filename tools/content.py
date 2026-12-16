@@ -20,6 +20,7 @@ STUDIARIO_RU = {"name": "Studiario", "subtitle": "Учитесь по PDF с з�
 
 T = {
 "en": dict(
+    msstore="Get it from Microsoft Store",
     title="AngelF — Apps for studying, measuring, pixel art and 2D animation",
     description="Apps and programs by AngelF: Studiario (study PDFs with notes, iPhone and iPad), IMG Measures (measure on photos), PixelApp (pixel art editor) and SVG Character (2D bone animation).",
     lead="I make apps and programs for studying, measuring, drawing and animating. Made with care, in many languages, with no ads and no accounts.",
@@ -35,6 +36,7 @@ T = {
     svg_kw="2D animation,bones,rigging,SVG editor,sprite sheet,Godot,Unity",
     footer="Made by AngelF."),
 "es": dict(
+    msstore="Obtener en Microsoft Store",
     title="AngelF — Apps para estudiar, medir, pixel art y animación 2D",
     description="Apps y programas de AngelF: Studiario (estudia PDF con apuntes, iPhone y iPad), IMG Medidas (mide sobre fotos), PixelApp (editor de pixel art) y SVG Character (animación 2D con huesos).",
     lead="Hago apps y programas para estudiar, medir, dibujar y animar. Hechos con cuidado, en muchos idiomas, sin anuncios y sin cuentas.",
@@ -50,6 +52,7 @@ T = {
     svg_kw="animación 2D,huesos,rigging,editor SVG,hoja de sprites,Godot,Unity",
     footer="Hecho por AngelF."),
 "pt": dict(
+    msstore="Obter na Microsoft Store",
     title="AngelF — Apps para estudar, medir, pixel art e animação 2D",
     description="Apps e programas de AngelF: Studiario (estude PDF com apontamentos, iPhone e iPad), IMG Medidas (meça em fotos), PixelApp (editor de pixel art) e SVG Character (animação 2D com ossos).",
     lead="Faço apps e programas para estudar, medir, desenhar e animar. Feitos com cuidado, em muitos idiomas, sem anúncios e sem contas.",
@@ -65,6 +68,7 @@ T = {
     svg_kw="animação 2D,ossos,rigging,editor SVG,sprite sheet,Godot,Unity",
     footer="Feito por AngelF."),
 "it": dict(
+    msstore="Scarica da Microsoft Store",
     title="AngelF — App per studiare, misurare, pixel art e animazione 2D",
     description="App e programmi di AngelF: Studiario (studia i PDF con gli appunti, iPhone e iPad), IMG Misure (misura sulle foto), PixelApp (editor di pixel art) e SVG Character (animazione 2D con ossa).",
     lead="Creo app e programmi per studiare, misurare, disegnare e animare. Fatti con cura, in molte lingue, senza pubblicità e senza account.",
@@ -80,6 +84,7 @@ T = {
     svg_kw="animazione 2D,ossa,rigging,editor SVG,sprite sheet,Godot,Unity",
     footer="Creato da AngelF."),
 "fr": dict(
+    msstore="Télécharger dans le Microsoft Store",
     title="AngelF — Apps pour étudier, mesurer, pixel art et animation 2D",
     description="Apps et logiciels d’AngelF : Studiario (étudier ses PDF avec ses notes, iPhone et iPad), IMG Mesures (mesurer sur des photos), PixelApp (éditeur de pixel art) et SVG Character (animation 2D avec os).",
     lead="Je crée des apps et des logiciels pour étudier, mesurer, dessiner et animer. Faits avec soin, en plusieurs langues, sans pub et sans compte.",
@@ -95,6 +100,7 @@ T = {
     svg_kw="animation 2D,os,rigging,éditeur SVG,planche de sprites,Godot,Unity",
     footer="Créé par AngelF."),
 "de": dict(
+    msstore="Im Microsoft Store herunterladen",
     title="AngelF — Apps zum Lernen, Messen, Pixel Art und 2D-Animation",
     description="Apps und Programme von AngelF: Studiario (PDFs mit Notizen lernen, iPhone und iPad), IMG Maße (auf Fotos messen), PixelApp (Pixel-Art-Editor) und SVG Character (2D-Animation mit Knochen).",
     lead="Ich entwickle Apps und Programme zum Lernen, Messen, Zeichnen und Animieren. Mit Sorgfalt gemacht, in vielen Sprachen, ohne Werbung und ohne Konto.",
@@ -110,6 +116,7 @@ T = {
     svg_kw="2D-Animation,Knochen,Rigging,SVG-Editor,Spritesheet,Godot,Unity",
     footer="Gemacht von AngelF."),
 "nl": dict(
+    msstore="Downloaden uit de Microsoft Store",
     title="AngelF — Apps om te studeren, meten, pixel art en 2D-animatie",
     description="Apps en programma’s van AngelF: Studiario (pdf’s studeren met notities, iPhone en iPad), IMG Maten (meten op foto’s), PixelApp (pixel-art-editor) en SVG Character (2D-animatie met botten).",
     lead="Ik maak apps en programma’s om te studeren, meten, tekenen en animeren. Met zorg gemaakt, in veel talen, zonder advertenties en zonder account.",
@@ -125,6 +132,7 @@ T = {
     svg_kw="2D-animatie,botten,rigging,SVG-editor,spritesheet,Godot,Unity",
     footer="Gemaakt door AngelF."),
 "da": dict(
+    msstore="Hent i Microsoft Store",
     title="AngelF — Apps til at studere, måle, pixel art og 2D-animation",
     description="Apps og programmer af AngelF: Studiario (studér PDF’er med noter, iPhone og iPad), IMG Mål (mål på fotos), PixelApp (pixel art-editor) og SVG Character (2D-animation med knogler).",
     lead="Jeg laver apps og programmer til at studere, måle, tegne og animere. Lavet med omhu, på mange sprog, uden reklamer og uden konto.",
@@ -140,6 +148,7 @@ T = {
     svg_kw="2D-animation,knogler,rigging,SVG-editor,spritesheet,Godot,Unity",
     footer="Lavet af AngelF."),
 "nb": dict(
+    msstore="Last ned fra Microsoft Store",
     title="AngelF — Apper for å studere, måle, pikselkunst og 2D-animasjon",
     description="Apper og programmer av AngelF: Studiario (studer PDF-er med notater, iPhone og iPad), IMG Mål (mål på bilder), PixelApp (pikselkunst-editor) og SVG Character (2D-animasjon med bein).",
     lead="Jeg lager apper og programmer for å studere, måle, tegne og animere. Laget med omtanke, på mange språk, uten reklame og uten konto.",
@@ -155,6 +164,7 @@ T = {
     svg_kw="2D-animasjon,bein,rigging,SVG-editor,spritesheet,Godot,Unity",
     footer="Laget av AngelF."),
 "pl": dict(
+    msstore="Pobierz ze sklepu Microsoft Store",
     title="AngelF — Aplikacje do nauki, mierzenia, pixel artu i animacji 2D",
     description="Aplikacje i programy AngelF: Studiario (nauka z PDF i notatkami, iPhone i iPad), IMG Wymiary (pomiar na zdjęciach), PixelApp (edytor pixel artu) i SVG Character (animacja 2D z kośćmi).",
     lead="Tworzę aplikacje i programy do nauki, mierzenia, rysowania i animacji. Robione starannie, w wielu językach, bez reklam i bez kont.",
@@ -170,6 +180,7 @@ T = {
     svg_kw="animacja 2D,kości,rigging,edytor SVG,arkusz sprite’ów,Godot,Unity",
     footer="Stworzone przez AngelF."),
 "cs": dict(
+    msstore="Stáhnout z Microsoft Storu",
     title="AngelF — Aplikace pro studium, měření, pixel art a 2D animaci",
     description="Aplikace a programy od AngelF: Studiario (studium PDF s poznámkami, iPhone a iPad), IMG Rozměry (měření na fotkách), PixelApp (editor pixel artu) a SVG Character (2D animace s kostmi).",
     lead="Vytvářím aplikace a programy pro studium, měření, kreslení a animaci. Dělané s péčí, v mnoha jazycích, bez reklam a bez účtů.",
@@ -185,6 +196,7 @@ T = {
     svg_kw="2D animace,kosti,rigging,SVG editor,sprite sheet,Godot,Unity",
     footer="Vytvořil AngelF."),
 "ro": dict(
+    msstore="Descarcă din Microsoft Store",
     title="AngelF — Aplicații pentru studiu, măsurători, pixel art și animație 2D",
     description="Aplicații și programe de AngelF: Studiario (studiu din PDF cu notițe, iPhone și iPad), IMG Măsurători (măsori pe fotografii), PixelApp (editor de pixel art) și SVG Character (animație 2D cu oase).",
     lead="Creez aplicații și programe pentru studiu, măsurători, desen și animație. Făcute cu grijă, în multe limbi, fără reclame și fără conturi.",
@@ -200,6 +212,7 @@ T = {
     svg_kw="animație 2D,oase,rigging,editor SVG,sprite sheet,Godot,Unity",
     footer="Creat de AngelF."),
 "el": dict(
+    msstore="Λήψη από το Microsoft Store",
     title="AngelF — Εφαρμογές για μελέτη, μετρήσεις, pixel art και 2D animation",
     description="Εφαρμογές και προγράμματα του AngelF: Studiario (μελέτη PDF με σημειώσεις, iPhone και iPad), IMG Μετρήσεις (μετρήσεις σε φωτογραφίες), PixelApp (επεξεργαστής pixel art) και SVG Character (2D animation με οστά).",
     lead="Φτιάχνω εφαρμογές και προγράμματα για μελέτη, μετρήσεις, σχέδιο και animation. Με φροντίδα, σε πολλές γλώσσες, χωρίς διαφημίσεις και χωρίς λογαριασμούς.",
@@ -215,6 +228,7 @@ T = {
     svg_kw="2D animation,οστά,rigging,επεξεργαστής SVG,sprite sheet,Godot,Unity",
     footer="Δημιουργία: AngelF."),
 "ru": dict(
+    msstore="Скачать в Microsoft Store",
     title="AngelF — Приложения для учебы, измерений, пиксель-арта и 2D-анимации",
     description="Приложения и программы AngelF: Studiario (учеба по PDF с заметками, iPhone и iPad), IMG Замеры (измерения на фото), PixelApp (редактор пиксель-арта) и SVG Character (2D-анимация с костями).",
     lead="Я создаю приложения и программы для учебы, измерений, рисования и анимации. С вниманием к деталям, на многих языках, без рекламы и без аккаунтов.",
@@ -230,6 +244,7 @@ T = {
     svg_kw="2D-анимация,кости,риггинг,SVG-редактор,спрайт-лист,Godot,Unity",
     footer="Автор: AngelF."),
 "ja": dict(
+    msstore="Microsoft Storeから入手",
     title="AngelF — 勉強・採寸・ピクセルアート・2Dアニメーションのアプリ",
     description="AngelFのアプリとソフト：Studiario（PDFとノートで勉強、iPhone・iPad）、IMG 寸法（写真で測る）、PixelApp（ピクセルアートエディタ）、SVG Character（ボーンによる2Dアニメーション）。",
     lead="勉強・採寸・お絵かき・アニメーションのためのアプリとソフトを作っています。多言語対応、広告なし、アカウント不要です。",
@@ -245,6 +260,7 @@ T = {
     svg_kw="2Dアニメーション,ボーン,リギング,SVGエディタ,スプライトシート,Godot,Unity",
     footer="制作：AngelF"),
 "ko": dict(
+    msstore="Microsoft Store에서 받기",
     title="AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱",
     description="AngelF의 앱과 프로그램: Studiario(노트와 함께 PDF로 공부, iPhone·iPad), IMG 치수(사진으로 측정), PixelApp(픽셀 아트 편집기), SVG Character(뼈대를 이용한 2D 애니메이션).",
     lead="공부, 측정, 그림, 애니메이션을 위한 앱과 프로그램을 만듭니다. 정성껏 만들고, 여러 언어를 지원하며, 광고와 계정이 없습니다.",

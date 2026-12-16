@@ -55,7 +55,9 @@
 <meta name="twitter:title" content="AngelF — Apper for å studere, måle, pikselkunst og 2D-animasjon">
 <meta name="twitter:description" content="Apper og programmer av AngelF: Studiario (studer PDF-er med notater, iPhone og iPad), IMG Mål (mål på bilder), PixelApp (pikselkunst-editor) og SVG Character (2D-animasjon med bein).">
 <meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
-<meta name="theme-color" content="#e6f7f4">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -173,6 +175,10 @@
       "url": "https://angel909sh.itch.io/pixelapp",
       "downloadUrl": "https://angel909sh.itch.io/pixelapp",
       "keywords": "pikselkunst,pixel art,sprite-editor,animasjon,tileset,spillressurser",
+      "installUrl": "https://apps.microsoft.com/detail/9p7pl4x7h52p",
+      "sameAs": [
+       "https://apps.microsoft.com/detail/9p7pl4x7h52p"
+      ],
       "author": {
        "@id": "https://sh909.github.io/#me"
       }
@@ -202,18 +208,23 @@
  ]
 }
 </script>
+<script type="speculationrules">
+{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.pdf"}}, {"not": {"selector_matches": "[target=_blank]"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
-<nav class="bar">
-  <a class="brand" href="/nb/"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
-  <details class="lang">
-    <summary aria-label="Språk">Norsk</summary>
-    <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb" aria-current="page">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul>
-  </details>
+<nav class="bar" aria-label="AngelF">
+  <a class="brand" href="/nb/"><picture><source srcset="/img/avatar.avif" type="image/avif"><img class="mini" src="/img/avatar.png" alt="" width="28" height="28"></picture>AngelF</a>
+  <button class="lang-btn" type="button" popovertarget="langs" aria-label="Språk: Norsk">🌐 Norsk</button>
+  <div id="langs" class="lang-menu" popover><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb" aria-current="page">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul></div>
 </nav>
 <header class="hero">
+  <picture class="hero-bg">
+    <source type="image/avif" srcset="/img/banner-800.avif 800w, /img/banner-1600.avif 1600w, /img/banner-2048.avif 2048w" sizes="100vw">
+    <img src="/img/banner-1600.jpg" srcset="/img/banner-800.jpg 800w, /img/banner-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high">
+  </picture>
   <div class="hero-in">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    <picture><source srcset="/img/avatar.avif" type="image/avif"><img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128"></picture>
     <h1>AngelF</h1>
     <p class="lead">Jeg lager apper og programmer for å studere, måle, tegne og animere. Laget med omtanke, på mange språk, uten reklame og uten konto.</p>
     <p class="hero-links"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a></p>
@@ -224,7 +235,7 @@
     <h2>Apper for iPhone og iPad</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3>
         <p class="kind">Studer PDF-er med notater</p>
         <p class="platforms">iPhone · iPad</p>
@@ -235,7 +246,7 @@
         <ul class="tags"><li>#markere</li><li>#kort</li><li>#annotere</li><li>#epub</li><li>#matematikk</li><li>#likninger</li></ul>
       </article>
       <article class="card" id="img-medidas">
-        <img class="icon" src="/img/img-medidas.png" alt="IMG Mål: mål på bilder" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG Mål: mål på bilder" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>IMG Mål: mål på bilder</h3>
         <p class="kind">Avstander, arealer og vinkler</p>
         <p class="platforms">iPhone · iPad</p>
@@ -250,16 +261,16 @@
     <h2>Verktøy for skapere (Windows, Linux, Android)</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/pixelapp.avif" type="image/avif"><img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>PixelApp</h3>
         <p class="platforms">Windows · Linux · Android</p>
         <p class="desc">Editor for pikselkunst og animasjon til spillsprites, tiles, landskap og andre ressurser. Med en KI-chat (MCP) som kan bruke programmets verktøy for deg.</p>
         <ul class="chips"><li>Betal hva du vil</li><li>MCP</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">Last ned på itch.io ↗</a></p>
+        <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Last ned fra Microsoft Store ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">Last ned på itch.io ↗</a></p>
         <ul class="tags"><li>#pikselkunst</li><li>#pixelart</li><li>#sprite-editor</li><li>#animasjon</li><li>#tileset</li><li>#spillressurser</li></ul>
       </article>
       <article class="card" id="svg-character">
-        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy" decoding="async">
         <h3>SVG Character</h3>
         <p class="platforms">Windows · Linux</p>
         <p class="desc">Lag SVG-figurer, objekter og grensesnitt til spill, og animer dem med 2D-bein og mesh-deformasjon. Eksporterer GIF, PNG, WebP og spritesheets for Godot og Unity.</p>

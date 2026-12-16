@@ -55,7 +55,9 @@
 <meta name="twitter:title" content="AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱">
 <meta name="twitter:description" content="AngelF의 앱과 프로그램: Studiario(노트와 함께 PDF로 공부, iPhone·iPad), IMG 치수(사진으로 측정), PixelApp(픽셀 아트 편집기), SVG Character(뼈대를 이용한 2D 애니메이션).">
 <meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
-<meta name="theme-color" content="#e6f7f4">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -173,6 +175,10 @@
       "url": "https://angel909sh.itch.io/pixelapp",
       "downloadUrl": "https://angel909sh.itch.io/pixelapp",
       "keywords": "픽셀 아트,도트,스프라이트 편집기,애니메이션,타일셋,게임 리소스",
+      "installUrl": "https://apps.microsoft.com/detail/9p7pl4x7h52p",
+      "sameAs": [
+       "https://apps.microsoft.com/detail/9p7pl4x7h52p"
+      ],
       "author": {
        "@id": "https://sh909.github.io/#me"
       }
@@ -202,18 +208,23 @@
  ]
 }
 </script>
+<script type="speculationrules">
+{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.pdf"}}, {"not": {"selector_matches": "[target=_blank]"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
-<nav class="bar">
-  <a class="brand" href="/ko/"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
-  <details class="lang">
-    <summary aria-label="언어">한국어</summary>
-    <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li></ul>
-  </details>
+<nav class="bar" aria-label="AngelF">
+  <a class="brand" href="/ko/"><picture><source srcset="/img/avatar.avif" type="image/avif"><img class="mini" src="/img/avatar.png" alt="" width="28" height="28"></picture>AngelF</a>
+  <button class="lang-btn" type="button" popovertarget="langs" aria-label="언어: 한국어">🌐 한국어</button>
+  <div id="langs" class="lang-menu" popover><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li></ul></div>
 </nav>
 <header class="hero">
+  <picture class="hero-bg">
+    <source type="image/avif" srcset="/img/banner-800.avif 800w, /img/banner-1600.avif 1600w, /img/banner-2048.avif 2048w" sizes="100vw">
+    <img src="/img/banner-1600.jpg" srcset="/img/banner-800.jpg 800w, /img/banner-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high">
+  </picture>
   <div class="hero-in">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    <picture><source srcset="/img/avatar.avif" type="image/avif"><img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128"></picture>
     <h1>AngelF</h1>
     <p class="lead">공부, 측정, 그림, 애니메이션을 위한 앱과 프로그램을 만듭니다. 정성껏 만들고, 여러 언어를 지원하며, 광고와 계정이 없습니다.</p>
     <p class="hero-links"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a></p>
@@ -224,7 +235,7 @@
     <h2>iPhone·iPad 앱</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3>
         <p class="kind">노트와 함께 PDF로 공부하기</p>
         <p class="platforms">iPhone · iPad</p>
@@ -235,7 +246,7 @@
         <ul class="tags"><li>#형광펜</li><li>#플래시카드</li><li>#암기</li><li>#필기</li><li>#EPUB</li><li>#수학</li></ul>
       </article>
       <article class="card" id="img-medidas">
-        <img class="icon" src="/img/img-medidas.png" alt="IMG 치수 - 사진으로 측정" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG 치수 - 사진으로 측정" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>IMG 치수 - 사진으로 측정</h3>
         <p class="kind">거리·면적·각도·원근 측정</p>
         <p class="platforms">iPhone · iPad</p>
@@ -250,16 +261,16 @@
     <h2>크리에이터를 위한 도구(Windows, Linux, Android)</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/pixelapp.avif" type="image/avif"><img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>PixelApp</h3>
         <p class="platforms">Windows · Linux · Android</p>
         <p class="desc">게임 스프라이트, 타일, 풍경 등 다양한 리소스를 위한 픽셀 아트·애니메이션 편집기. 프로그램의 도구를 대신 사용할 수 있는 AI 채팅(MCP)이 들어 있습니다.</p>
         <ul class="chips"><li>원하는 만큼 지불</li><li>MCP</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">itch.io에서 다운로드 ↗</a></p>
+        <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Microsoft Store에서 받기 ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">itch.io에서 다운로드 ↗</a></p>
         <ul class="tags"><li>#픽셀아트</li><li>#도트</li><li>#스프라이트편집기</li><li>#애니메이션</li><li>#타일셋</li><li>#게임리소스</li></ul>
       </article>
       <article class="card" id="svg-character">
-        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy" decoding="async">
         <h3>SVG Character</h3>
         <p class="platforms">Windows · Linux</p>
         <p class="desc">게임용 SVG 캐릭터, 소품, UI를 만들고 2D 뼈대와 메시 변형으로 애니메이션을 만드세요. GIF, PNG, WebP와 Godot·Unity용 스프라이트 시트로 내보낼 수 있습니다.</p>

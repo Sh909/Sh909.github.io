@@ -55,7 +55,9 @@
 <meta name="twitter:title" content="AngelF — Aplikacje do nauki, mierzenia, pixel artu i animacji 2D">
 <meta name="twitter:description" content="Aplikacje i programy AngelF: Studiario (nauka z PDF i notatkami, iPhone i iPad), IMG Wymiary (pomiar na zdjęciach), PixelApp (edytor pixel artu) i SVG Character (animacja 2D z kośćmi).">
 <meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
-<meta name="theme-color" content="#e6f7f4">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -173,6 +175,10 @@
       "url": "https://angel909sh.itch.io/pixelapp",
       "downloadUrl": "https://angel909sh.itch.io/pixelapp",
       "keywords": "pixel art,edytor sprite’ów,animacja,tileset,zasoby do gier,gry indie",
+      "installUrl": "https://apps.microsoft.com/detail/9p7pl4x7h52p",
+      "sameAs": [
+       "https://apps.microsoft.com/detail/9p7pl4x7h52p"
+      ],
       "author": {
        "@id": "https://sh909.github.io/#me"
       }
@@ -202,18 +208,23 @@
  ]
 }
 </script>
+<script type="speculationrules">
+{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.pdf"}}, {"not": {"selector_matches": "[target=_blank]"}}]}, "eagerness": "moderate"}]}
+</script>
 </head>
 <body>
-<nav class="bar">
-  <a class="brand" href="/pl/"><img src="/img/avatar.png" alt="" width="28" height="28">AngelF</a>
-  <details class="lang">
-    <summary aria-label="Język">Polski</summary>
-    <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl" aria-current="page">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul>
-  </details>
+<nav class="bar" aria-label="AngelF">
+  <a class="brand" href="/pl/"><picture><source srcset="/img/avatar.avif" type="image/avif"><img class="mini" src="/img/avatar.png" alt="" width="28" height="28"></picture>AngelF</a>
+  <button class="lang-btn" type="button" popovertarget="langs" aria-label="Język: Polski">🌐 Polski</button>
+  <div id="langs" class="lang-menu" popover><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl" aria-current="page">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul></div>
 </nav>
 <header class="hero">
+  <picture class="hero-bg">
+    <source type="image/avif" srcset="/img/banner-800.avif 800w, /img/banner-1600.avif 1600w, /img/banner-2048.avif 2048w" sizes="100vw">
+    <img src="/img/banner-1600.jpg" srcset="/img/banner-800.jpg 800w, /img/banner-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high">
+  </picture>
   <div class="hero-in">
-    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128">
+    <picture><source srcset="/img/avatar.avif" type="image/avif"><img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128"></picture>
     <h1>AngelF</h1>
     <p class="lead">Tworzę aplikacje i programy do nauki, mierzenia, rysowania i animacji. Robione starannie, w wielu językach, bez reklam i bez kont.</p>
     <p class="hero-links"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a></p>
@@ -224,7 +235,7 @@
     <h2>Aplikacje na iPhone’a i iPada</h2>
     <div class="grid">
       <article class="card" id="studiario">
-        <img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3>
         <p class="kind">Ucz się z PDF i notatkami</p>
         <p class="platforms">iPhone · iPad</p>
@@ -235,7 +246,7 @@
         <ul class="tags"><li>#notatki</li><li>#nauka</li><li>#zakreślacz</li><li>#fiszki</li><li>#adnotacje</li><li>#epub</li></ul>
       </article>
       <article class="card" id="img-medidas">
-        <img class="icon" src="/img/img-medidas.png" alt="IMG Wymiary: pomiar na zdjęciu" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG Wymiary: pomiar na zdjęciu" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>IMG Wymiary: pomiar na zdjęciu</h3>
         <p class="kind">Odległości, pola i kąty</p>
         <p class="platforms">iPhone · iPad</p>
@@ -250,16 +261,16 @@
     <h2>Narzędzia dla twórców (Windows, Linux, Android)</h2>
     <div class="grid">
       <article class="card" id="pixelapp">
-        <img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy">
+        <picture><source srcset="/img/pixelapp.avif" type="image/avif"><img class="icon" src="/img/pixelapp.png" alt="PixelApp" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>PixelApp</h3>
         <p class="platforms">Windows · Linux · Android</p>
         <p class="desc">Edytor pixel artu i animacji do sprite’ów gier, kafelków, krajobrazów i innych zasobów. Zawiera czat z AI (MCP), który może używać narzędzi programu za Ciebie.</p>
         <ul class="chips"><li>Zapłać, ile chcesz</li><li>MCP</li></ul>
-        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">Pobierz z itch.io ↗</a></p>
+        <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Pobierz ze sklepu Microsoft Store ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">Pobierz z itch.io ↗</a></p>
         <ul class="tags"><li>#pixelart</li><li>#edytorsprite’ów</li><li>#animacja</li><li>#tileset</li><li>#zasobydogier</li><li>#gryindie</li></ul>
       </article>
       <article class="card" id="svg-character">
-        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy">
+        <img class="icon" src="/img/svg-character.svg" alt="SVG Character" width="96" height="96" loading="lazy" decoding="async">
         <h3>SVG Character</h3>
         <p class="platforms">Windows · Linux</p>
         <p class="desc">Twórz postacie, obiekty i interfejsy SVG do gier i animuj je kośćmi 2D i deformacją siatki. Eksport do GIF, PNG, WebP i arkuszy sprite’ów dla Godot i Unity.</p>
