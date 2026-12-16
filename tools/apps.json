@@ -1,0 +1,192 @@
+{
+ "studiario": {
+  "cs": {
+   "name": "Studiario",
+   "subtitle": "Studuj PDF s poznámkami",
+   "promo": "Zvýrazňuj PDF, piš poznámky na plátno propojené s každou stránkou, řeš rovnice a opakuj s chytrými kartičkami. Bez účtu a reklam: vše zůstává ve tvém zařízení.",
+   "keywords": "poznámky,studium,zvýrazňovač,kartičky,anotace,epub,matematika,rovnice,sešit,zkouška,maturita,tužka"
+  },
+  "da": {
+   "name": "Studiario",
+   "subtitle": "Studér PDF'er med noter",
+   "promo": "Markér dine PDF'er, tag noter på et lærred knyttet til hver side, løs ligninger og repetér med smarte kort. Ingen konto og ingen reklamer: alt bliver på din enhed.",
+   "keywords": "markere,kort,annotere,epub,matematik,ligninger,notesbog,eksamen,pen,lære,bog,gymnasium,læser"
+  },
+  "de": {
+   "name": "Studiario",
+   "subtitle": "PDFs lernen mit Notizen",
+   "promo": "Markiere PDFs, mach Notizen auf einer Leinwand zu jeder Seite, löse Gleichungen und lerne mit Karteikarten. Kein Konto, keine Werbung, alles bleibt lokal.",
+   "keywords": "markieren,karteikarten,annotieren,epub,mathe,gleichungen,heft,prüfung,stift,studium,buch,abitur"
+  },
+  "el": {
+   "name": "Studiario",
+   "subtitle": "Μελέτη PDF με σημειώσεις",
+   "promo": "Υπογράμμισε τα PDF σου, κράτα σημειώσεις σε καμβά συνδεδεμένο με κάθε σελίδα, λύσε εξισώσεις και κάνε επανάληψη με έξυπνες κάρτες. Χωρίς λογαριασμό ή διαφημίσεις.",
+   "keywords": "υπογράμμιση,κάρτες,epub,μαθηματικά,εξισώσεις,τετράδιο,εξετάσεις,βιβλίο,μολύβι,επανάληψη"
+  },
+  "en": {
+   "name": "Studiario",
+   "subtitle": "Study PDFs with linked notes",
+   "promo": "Highlight your PDFs, take notes on a canvas linked to every page, solve equations and review with smart flashcards. No account, no ads, everything stays on your device.",
+   "keywords": "highlight,flashcards,annotate,epub,math,equation,notebook,student,exam,pencil,textbook,handwriting"
+  },
+  "es": {
+   "name": "Studiario",
+   "subtitle": "Estudia PDF con apuntes",
+   "promo": "Resalta tus PDF, toma apuntes en un canvas unido a cada página, resuelve ecuaciones y repasa con tarjetas. Sin cuentas ni anuncios: todo queda en tu dispositivo.",
+   "keywords": "resaltar,subrayar,tarjetas,anotar,epub,matemáticas,ecuaciones,cuaderno,examen,lápiz,libro,repaso"
+  },
+  "fr": {
+   "name": "Studiario",
+   "subtitle": "Étudie tes PDF avec tes notes",
+   "promo": "Surligne tes PDF, prends des notes sur un canevas relié à chaque page, résous des équations et révise avec des fiches. Sans compte ni pub.",
+   "keywords": "surligner,souligner,fiches,annoter,epub,maths,équations,cahier,examen,révision,crayon,livre,cours"
+  },
+  "it": {
+   "name": "Studiario",
+   "subtitle": "Studia i PDF con gli appunti",
+   "promo": "Evidenzia i PDF, prendi appunti su un canvas collegato a ogni pagina, risolvi equazioni e ripassa con le schede. Niente account né pubblicità.",
+   "keywords": "evidenziare,sottolineare,schede,annotare,epub,matematica,equazioni,quaderno,esame,matita,libro"
+  },
+  "ja": {
+   "name": "Studiario",
+   "subtitle": "PDFとノートで学ぶ勉強アプリ",
+   "promo": "PDFにマーカーを引き、ページごとのキャンバスにノートを取り、方程式を解き、賢い単語カードで復習。アカウント不要・広告なし。データはすべて端末内に保存されます。",
+   "keywords": "マーカー,単語カード,暗記,注釈,EPUB,数学,方程式,試験,受験,手書き,ペンシル,教科書,参考書,資格,復習,ハイライト"
+  },
+  "ko": {
+   "name": "Studiario",
+   "subtitle": "노트와 함께 PDF로 공부하기",
+   "promo": "PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.",
+   "keywords": "형광펜,플래시카드,암기,필기,EPUB,수학,방정식,시험,수능,애플펜슬,교과서,문제집,복습,하이라이트,자격증"
+  },
+  "nb": {
+   "name": "Studiario",
+   "subtitle": "Studer PDF-er med notater",
+   "promo": "Marker PDF-ene dine, ta notater på et lerret knyttet til hver side, løs likninger og repeter med smarte kort. Ingen konto og ingen reklame: alt blir på enheten din.",
+   "keywords": "markere,kort,annotere,epub,matematikk,likninger,notatbok,eksamen,penn,lære,bok,leser,prøve"
+  },
+  "nl": {
+   "name": "Studiario",
+   "subtitle": "Studeer pdf's met notities",
+   "promo": "Markeer je pdf's, maak notities op een canvas bij elke pagina, los vergelijkingen op en herhaal met flashcards. Geen account, geen advertenties.",
+   "keywords": "markeren,flashcards,annoteren,epub,wiskunde,vergelijkingen,schrift,examen,boek,pen,samenvatting"
+  },
+  "pl": {
+   "name": "Studiario",
+   "subtitle": "Ucz się z PDF i notatkami",
+   "promo": "Zaznaczaj PDF-y, rób notatki na płótnie połączonym z każdą stroną, rozwiązuj równania i powtarzaj z fiszkami. Bez konta i reklam, wszystko na urządzeniu.",
+   "keywords": "notatki,nauka,zakreślacz,fiszki,adnotacje,epub,matematyka,równania,zeszyt,egzamin,rysik,matura"
+  },
+  "pt": {
+   "name": "Studiario",
+   "subtitle": "Estuda PDF com apontamentos",
+   "promo": "Sublinha os teus PDF, toma apontamentos num canvas ligado a cada página, resolve equações e revê com cartões. Sem conta nem anúncios: tudo fica no dispositivo.",
+   "keywords": "sublinhar,destacar,cartões,anotar,epub,matemática,equações,caderno,exame,lápis,livro,leitor,revisão"
+  },
+  "ro": {
+   "name": "Studiario",
+   "subtitle": "Învață din PDF cu notițe",
+   "promo": "Evidențiază PDF-urile, ia notițe pe o pânză legată de fiecare pagină, rezolvă ecuații și recapitulează cu carduri. Fără cont, fără reclame.",
+   "keywords": "studiu,evidențiere,carduri,adnotare,epub,matematică,ecuații,caiet,examen,creion,bacalaureat,carte"
+  }
+ },
+ "img": {
+  "en": {
+   "name": "IMG Measures: Photo Measure",
+   "subtitle": "Distances, areas and angles",
+   "promo": "Take a photo, mark something of known size and measure the rest: distances, areas, angles and perspective. No account, no internet.",
+   "keywords": "ruler,tape,measuring,dimensions,area,angle,perspective,floor plan,DIY,renovation,interior,furniture"
+  },
+  "es": {
+   "name": "IMG Medidas: medir en fotos",
+   "subtitle": "Distancias, áreas y ángulos",
+   "promo": "Haz una foto, marca algo de tamaño conocido y mide el resto: distancias, áreas, ángulos y perspectiva. Sin cuenta y sin internet.",
+   "keywords": "regla,metro,cinta métrica,medir,dimensiones,área,ángulo,perspectiva,plano,reformas,bricolaje,muebles"
+  },
+  "pt": {
+   "name": "IMG Medidas: medir em fotos",
+   "subtitle": "Distâncias, áreas e ângulos",
+   "promo": "Tire uma foto, marque algo de tamanho conhecido e meça o resto: distâncias, áreas, ângulos e perspetiva. Sem conta e sem internet.",
+   "keywords": "régua,fita métrica,medir,medição,dimensões,área,ângulo,perspetiva,planta,obras,bricolage,móveis"
+  },
+  "it": {
+   "name": "IMG Misure: misura sulle foto",
+   "subtitle": "Distanze, aree e angoli",
+   "promo": "Scatta una foto, segna qualcosa di misura nota e misura il resto: distanze, aree, angoli e prospettiva. Senza account e senza internet.",
+   "keywords": "righello,metro,misurare,dimensioni,area,angolo,prospettiva,planimetria,ristrutturazione,fai da te"
+  },
+  "fr": {
+   "name": "IMG Mesures : mesurer photos",
+   "subtitle": "Distances, surfaces et angles",
+   "promo": "Prenez une photo, marquez un objet de taille connue et mesurez le reste : distances, surfaces, angles et perspective. Sans compte ni internet.",
+   "keywords": "règle,mètre,ruban,mesurer,dimensions,surface,angle,perspective,plan,rénovation,bricolage,meubles"
+  },
+  "de": {
+   "name": "IMG Maße: Messen auf Fotos",
+   "subtitle": "Abstände, Flächen und Winkel",
+   "promo": "Foto aufnehmen, etwas mit bekannter Größe markieren und den Rest messen: Abstände, Flächen, Winkel und Perspektive. Ohne Konto, ohne Internet.",
+   "keywords": "Lineal,Maßband,Zollstock,messen,Abmessungen,Fläche,Winkel,Perspektive,Grundriss,Renovierung,Möbel"
+  },
+  "el": {
+   "name": "IMG Μετρήσεις σε φωτογραφίες",
+   "subtitle": "Αποστάσεις, εμβαδά, γωνίες",
+   "promo": "Τραβήξτε μια φωτογραφία, ορίστε κάτι γνωστού μεγέθους και μετρήστε τα υπόλοιπα: αποστάσεις, εμβαδά, γωνίες, προοπτική. Χωρίς λογαριασμό.",
+   "keywords": "χάρακας,μέτρο,μέτρηση,διαστάσεις,εμβαδόν,γωνία,προοπτική,κάτοψη,ανακαίνιση,έπιπλα"
+  },
+  "nl": {
+   "name": "IMG Maten: meten op foto's",
+   "subtitle": "Afstanden, oppervlak en hoeken",
+   "promo": "Maak een foto, markeer iets met een bekende maat en meet de rest: afstanden, oppervlakken, hoeken en perspectief. Geen account, geen internet.",
+   "keywords": "liniaal,meetlint,rolmaat,meten,afmetingen,oppervlakte,hoek,perspectief,plattegrond,verbouwing"
+  },
+  "da": {
+   "name": "IMG Mål: mål på fotos",
+   "subtitle": "Afstande, arealer og vinkler",
+   "promo": "Tag et foto, markér noget med en kendt størrelse og mål resten: afstande, arealer, vinkler og perspektiv. Ingen konto, intet internet.",
+   "keywords": "lineal,målebånd,tommestok,måling,dimensioner,areal,vinkel,perspektiv,plantegning,renovering,møbler"
+  },
+  "nb": {
+   "name": "IMG Mål: mål på bilder",
+   "subtitle": "Avstander, arealer og vinkler",
+   "promo": "Ta et bilde, marker noe med kjent størrelse og mål resten: avstander, arealer, vinkler og perspektiv. Ingen konto, ikke internett.",
+   "keywords": "linjal,målebånd,tommestokk,måling,dimensjoner,areal,vinkel,perspektiv,plantegning,oppussing,møbler"
+  },
+  "pl": {
+   "name": "IMG Wymiary: pomiar na zdjęciu",
+   "subtitle": "Odległości, pola i kąty",
+   "promo": "Zrób zdjęcie, zaznacz coś o znanym rozmiarze i zmierz resztę: odległości, powierzchnie, kąty i perspektywę. Bez konta i bez internetu.",
+   "keywords": "linijka,miarka,taśma,mierzenie,wymiary,powierzchnia,kąt,perspektywa,rzut,remont,meble,majsterkowanie"
+  },
+  "cs": {
+   "name": "IMG Rozměry: měření na fotce",
+   "subtitle": "Vzdálenosti, plochy a úhly",
+   "promo": "Vyfoťte, označte něco známé velikosti a změřte zbytek: vzdálenosti, plochy, úhly a perspektivu. Bez účtu a bez internetu.",
+   "keywords": "pravítko,metr,svinovací,měření,rozměry,plocha,úhel,perspektiva,půdorys,rekonstrukce,nábytek"
+  },
+  "ro": {
+   "name": "IMG Măsurători pe fotografii",
+   "subtitle": "Distanțe, arii și unghiuri",
+   "promo": "Fă o fotografie, marchează ceva de mărime cunoscută și măsoară restul: distanțe, arii, unghiuri și perspectivă. Fără cont, fără internet.",
+   "keywords": "riglă,ruletă,metru,măsurare,dimensiuni,arie,suprafață,unghi,perspectivă,plan,renovare,mobilă"
+  },
+  "ru": {
+   "name": "IMG Замеры: измерение на фото",
+   "subtitle": "Расстояния, площади и углы",
+   "promo": "Сделайте фото, отметьте предмет известного размера и измерьте остальное: расстояния, площади, углы и перспективу. Без аккаунта и интернета.",
+   "keywords": "линейка,рулетка,измерение,размеры,площадь,угол,перспектива,план,ремонт,мебель,дизайн"
+  },
+  "ja": {
+   "name": "IMG 寸法 - 写真で測る",
+   "subtitle": "距離・面積・角度・遠近を計測",
+   "promo": "写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。",
+   "keywords": "定規,メジャー,採寸,計測,寸法,面積,角度,遠近,間取り,リフォーム,DIY,家具,インテリア"
+  },
+  "ko": {
+   "name": "IMG 치수 - 사진으로 측정",
+   "subtitle": "거리·면적·각도·원근 측정",
+   "promo": "사진을 찍고 크기를 아는 물체를 기준으로 표시하면 나머지를 모두 잴 수 있습니다. 거리, 면적, 각도, 원근 보정. 계정과 인터넷이 필요 없습니다.",
+   "keywords": "자,줄자,측정,치수,면적,각도,원근,평면도,인테리어,리모델링,DIY,가구"
+  }
+ }
+}

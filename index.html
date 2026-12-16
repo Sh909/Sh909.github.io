@@ -1,136 +1,272 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AngelF — Apps y proyectos</title>
-<meta name="description" content="Apps y programas de AngelF: Studiario, IMG Medidas, PixelApp y SVG Character.">
-<link rel="icon" href="img/studiario.png">
-<style>
-  :root{--bg:#f6f7fb;--card:#fff;--text:#1d1d1f;--muted:#6e6e73;--line:#e3e5ec;--accent:#2563eb;--chip:#eef1f8}
-  @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#171a21;--text:#eceef3;--muted:#9aa0ab;--line:#272b35;--accent:#7aa7ff;--chip:#222734}}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-  .wrap{max-width:980px;margin:0 auto;padding:48px 20px 64px}
-  header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-  h1{margin:0;font-size:2rem;letter-spacing:-.02em}
-  .lead{margin:6px 0 0;color:var(--muted);max-width:560px}
-  .lang{display:flex;gap:4px;background:var(--chip);border-radius:999px;padding:4px}
-  .lang button{border:0;background:none;color:var(--muted);font:inherit;font-size:.85rem;padding:4px 12px;border-radius:999px;cursor:pointer}
-  .lang button[aria-pressed=true]{background:var(--card);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.12)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:36px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px}
-  .top{display:flex;gap:14px;align-items:center}
-  .top img{width:64px;height:64px;border-radius:15px;flex:none}
-  h2{margin:0;font-size:1.15rem}
-  .kind{color:var(--muted);font-size:.85rem}
-  .card p{margin:0;font-size:.95rem}
-  .chips{display:flex;flex-wrap:wrap;gap:6px}
-  .chips span{background:var(--chip);border-radius:999px;padding:2px 10px;font-size:.78rem;color:var(--muted)}
-  .links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:4px}
-  a{color:var(--accent);text-decoration:none;font-weight:500;font-size:.92rem}
-  a:hover{text-decoration:underline}
-  .soon{color:var(--muted);font-size:.92rem}
-  footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:8px 20px}
-  [data-en]{display:none}
-  html[lang=en] [data-es]{display:none}
-  html[lang=en] [data-en]{display:revert}
-</style>
+<title>AngelF — Apps for studying, measuring, pixel art and 2D animation</title>
+<meta name="description" content="Apps and programs by AngelF: Studiario (study PDFs with notes, iPhone and iPad), IMG Measures (measure on photos), PixelApp (pixel art editor) and SVG Character (2D bone animation).">
+<meta name="keywords" content="highlight,flashcards,annotate,epub,math,equation,ruler,tape,measuring,dimensions,area,angle,pixel art,sprite editor,animation,tileset,2D animation,bones,rigging,SVG editor">
+<meta name="author" content="AngelF">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://sh909.github.io/">
+<link rel="alternate" hreflang="en" href="https://sh909.github.io/">
+<link rel="alternate" hreflang="es" href="https://sh909.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://sh909.github.io/pt/">
+<link rel="alternate" hreflang="it" href="https://sh909.github.io/it/">
+<link rel="alternate" hreflang="fr" href="https://sh909.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://sh909.github.io/de/">
+<link rel="alternate" hreflang="nl" href="https://sh909.github.io/nl/">
+<link rel="alternate" hreflang="da" href="https://sh909.github.io/da/">
+<link rel="alternate" hreflang="nb" href="https://sh909.github.io/nb/">
+<link rel="alternate" hreflang="pl" href="https://sh909.github.io/pl/">
+<link rel="alternate" hreflang="cs" href="https://sh909.github.io/cs/">
+<link rel="alternate" hreflang="ro" href="https://sh909.github.io/ro/">
+<link rel="alternate" hreflang="el" href="https://sh909.github.io/el/">
+<link rel="alternate" hreflang="ru" href="https://sh909.github.io/ru/">
+<link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/">
+<link rel="alternate" hreflang="x-default" href="https://sh909.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AngelF">
+<meta property="og:title" content="AngelF — Apps for studying, measuring, pixel art and 2D animation">
+<meta property="og:description" content="Apps and programs by AngelF: Studiario (study PDFs with notes, iPhone and iPad), IMG Measures (measure on photos), PixelApp (pixel art editor) and SVG Character (2D bone animation).">
+<meta property="og:url" content="https://sh909.github.io/">
+<meta property="og:image" content="https://sh909.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="AngelF">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="da_DK">
+<meta property="og:locale:alternate" content="nb_NO">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AngelF — Apps for studying, measuring, pixel art and 2D animation">
+<meta name="twitter:description" content="Apps and programs by AngelF: Studiario (study PDFs with notes, iPhone and iPad), IMG Measures (measure on photos), PixelApp (pixel art editor) and SVG Character (2D bone animation).">
+<meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
+<meta name="theme-color" content="#21bfae">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://sh909.github.io/#site",
+   "name": "AngelF",
+   "url": "https://sh909.github.io/",
+   "inLanguage": [
+    "en",
+    "es",
+    "pt",
+    "it",
+    "fr",
+    "de",
+    "nl",
+    "da",
+    "nb",
+    "pl",
+    "cs",
+    "ro",
+    "el",
+    "ru",
+    "ja",
+    "ko"
+   ],
+   "publisher": {
+    "@id": "https://sh909.github.io/#me"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://sh909.github.io/#page",
+   "url": "https://sh909.github.io/",
+   "name": "AngelF — Apps for studying, measuring, pixel art and 2D animation",
+   "description": "Apps and programs by AngelF: Studiario (study PDFs with notes, iPhone and iPad), IMG Measures (measure on photos), PixelApp (pixel art editor) and SVG Character (2D bone animation).",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://sh909.github.io/#site"
+   },
+   "about": {
+    "@id": "https://sh909.github.io/#me"
+   },
+   "primaryImageOfPage": "https://sh909.github.io/img/og.jpg",
+   "dateModified": "2026-12-16"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://sh909.github.io/#me",
+   "name": "AngelF",
+   "url": "https://sh909.github.io/",
+   "image": "https://sh909.github.io/img/avatar.png",
+   "sameAs": [
+    "https://angel909sh.itch.io",
+    "https://github.com/Sh909"
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "All my projects",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "MobileApplication",
+      "name": "Studiario",
+      "alternateName": "Study PDFs with linked notes",
+      "description": "Highlight your PDFs, take notes on a canvas linked to every page, solve equations and review with smart flashcards. No account, no ads, everything stays on your device.",
+      "operatingSystem": "iOS 17, iPadOS 17",
+      "applicationCategory": "EducationalApplication",
+      "image": "https://sh909.github.io/img/studiario.png",
+      "url": "https://sh909.github.io/studiario/",
+      "installUrl": "https://testflight.apple.com/join/ndDvgDE2",
+      "keywords": "highlight,flashcards,annotate,epub,math,equation,notebook,student,exam,pencil,textbook,handwriting",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      },
+      "privacyPolicy": "https://sh909.github.io/studiario/privacy.html"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "MobileApplication",
+      "name": "IMG Measures: Photo Measure",
+      "alternateName": "IMG Measures",
+      "description": "Take a photo, mark something of known size and measure the rest: distances, areas, angles and perspective. No account, no internet.",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "UtilitiesApplication",
+      "image": "https://sh909.github.io/img/img-medidas.png",
+      "url": "https://apps.apple.com/app/id6837045210",
+      "installUrl": "https://apps.apple.com/app/id6837045210",
+      "keywords": "ruler,tape,measuring,dimensions,area,angle,perspective,floor plan,DIY,renovation,interior,furniture",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "PixelApp",
+      "description": "Pixel art and animation editor for game sprites, tiles, landscapes and other assets. It includes an AI chat (MCP) that can use the program's tools for you.",
+      "operatingSystem": "Windows, Linux, Android",
+      "applicationCategory": "DesignApplication",
+      "image": "https://sh909.github.io/img/pixelapp.png",
+      "url": "https://angel909sh.itch.io/pixelapp",
+      "downloadUrl": "https://angel909sh.itch.io/pixelapp",
+      "keywords": "pixel art,sprite editor,animation,tileset,game assets,indie game",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "SVG Character",
+      "description": "Create SVG characters, props and UI for video games and animate them with 2D bones and mesh deformation. Exports GIF, PNG, WebP and sprite sheets for Godot and Unity.",
+      "operatingSystem": "Windows, Linux",
+      "applicationCategory": "DesignApplication",
+      "image": "https://sh909.github.io/img/svg-character.svg",
+      "url": "https://angel909sh.itch.io/svg-character",
+      "downloadUrl": "https://angel909sh.itch.io/svg-character",
+      "codeRepository": "https://github.com/Sh909/SVG-Character",
+      "keywords": "2D animation,bones,rigging,SVG editor,sprite sheet,Godot,Unity",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div>
+<header class="hero">
+  <div class="banner"><img src="/img/banner.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
+  <div class="intro">
+    <img class="avatar" src="/img/avatar.png" alt="AngelF" width="160" height="160">
+    <div class="who">
       <h1>AngelF</h1>
-      <p class="lead">
-        <span data-es>Apps y programas que hago: para estudiar, medir, dibujar y animar.</span>
-        <span data-en>Apps and programs I make: for studying, measuring, drawing and animating.</span>
-      </p>
+      <p class="lead">I make apps and programs for studying, measuring, drawing and animating. Made with care, in many languages, with no ads and no accounts.</p>
     </div>
-    <div class="lang" role="group" aria-label="Idioma / Language">
-      <button type="button" data-set="es" aria-pressed="true">Español</button>
-      <button type="button" data-set="en" aria-pressed="false">English</button>
+    <details class="lang">
+      <summary aria-label="Language">🌐 English</summary>
+      <ul><li><a href="/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul>
+    </details>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>iPhone and iPad apps</h2>
+    <div class="grid">
+      <article class="card" id="studiario">
+        <div class="top"><img src="/img/studiario.png" alt="Studiario" width="72" height="72" loading="lazy">
+          <div><h3>Studiario</h3><p class="kind">Study PDFs with linked notes · iPhone · iPad</p></div></div>
+        <p>Highlight your PDFs, take notes on a canvas linked to every page, solve equations and review with smart flashcards. No account, no ads, everything stays on your device.</p>
+        <ul class="chips"><li class="hot">Public beta on TestFlight</li><li>No accounts</li><li>15 languages</li><li>iOS 17+</li></ul>
+        <ul class="tags"><li>#highlight</li><li>#flashcards</li><li>#annotate</li><li>#epub</li><li>#math</li><li>#equation</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Join the beta</a>
+          <a href="/studiario/">Support</a> <a href="/studiario/privacy.html">Privacy</a></p>
+      </article>
+      <article class="card" id="img-medidas">
+        <div class="top"><img src="/img/img-medidas.png" alt="IMG Measures: Photo Measure" width="72" height="72" loading="lazy">
+          <div><h3>IMG Measures: Photo Measure</h3><p class="kind">Distances, areas and angles · iPhone · iPad</p></div></div>
+        <p>Take a photo, mark something of known size and measure the rest: distances, areas, angles and perspective. No account, no internet.</p>
+        <ul class="chips"><li>15 tools</li><li>Works offline</li><li>16 languages</li></ul>
+        <ul class="tags"><li>#ruler</li><li>#tape</li><li>#measuring</li><li>#dimensions</li><li>#area</li><li>#angle</li></ul>
+        <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">View on the App Store</a></p>
+      </article>
     </div>
-  </header>
-
-  <main class="grid">
-    <article class="card">
-      <div class="top">
-        <img src="img/studiario.png" alt="">
-        <div><h2>Studiario</h2><div class="kind">iPhone · iPad</div></div>
-      </div>
-      <p data-es>Estudia tus PDF y EPUB con lienzos de notas enlazados a cada ejercicio, resaltados, tarjetas de repaso y ecuaciones.</p>
-      <p data-en>Study your PDFs and EPUBs with note canvases linked to each exercise, highlights, review cards and equations.</p>
-      <div class="chips"><span>iOS 17+</span><span data-es>Sin cuentas</span><span data-en>No accounts</span><span data-es>15 idiomas</span><span data-en>15 languages</span></div>
-      <div class="links">
-        <span class="soon" data-es>Próximamente en la App Store</span>
-        <span class="soon" data-en>Coming soon to the App Store</span>
-        <a href="studiario/"><span data-es>Soporte</span><span data-en>Support</span></a>
-        <a href="studiario/privacidad.html" data-es>Privacidad</a>
-        <a href="studiario/privacy.html" data-en>Privacy</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="top">
-        <img src="img/img-medidas.png" alt="">
-        <div><h2 data-es>IMG Medidas</h2><h2 data-en>IMG Measures</h2><div class="kind">iPhone · iPad</div></div>
-      </div>
-      <p data-es>Mide sobre tus fotos: distancias, áreas, ángulos y perspectiva, en la unidad que quieras. Ideal para reformas, muebles y planos.</p>
-      <p data-en>Measure on your photos: distances, areas, angles and perspective, in any unit. Great for renovations, furniture and plans.</p>
-      <div class="chips"><span data-es>15 herramientas</span><span data-en>15 tools</span><span data-es>Sin conexión</span><span data-en>Works offline</span></div>
-      <div class="links">
-        <a href="https://apps.apple.com/app/id6837045210"><span data-es>Ver en la App Store</span><span data-en>View on the App Store</span></a>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="top">
-        <img src="img/pixelapp.png" alt="">
-        <div><h2>PixelApp</h2><div class="kind">Windows · Linux · Android</div></div>
-      </div>
-      <p data-es>Editor de pixel art y animación para sprites de videojuegos, paisajes y otros recursos. Incluye un chat con IA que puede usar las herramientas del programa.</p>
-      <p data-en>Pixel art and animation editor for game sprites, landscapes and other assets. Includes an AI chat that can use the program's tools.</p>
-      <div class="chips"><span data-es>Paga lo que quieras</span><span data-en>Pay what you want</span><span>MCP</span></div>
-      <div class="links">
-        <a href="https://angel909sh.itch.io/pixelapp"><span data-es>Descargar en itch.io</span><span data-en>Download on itch.io</span></a>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="top">
-        <img src="img/svg-character.svg" alt="">
-        <div><h2>SVG Character</h2><div class="kind">Windows · Linux</div></div>
-      </div>
-      <p data-es>Crea personajes y recursos SVG para videojuegos y anímalos con huesos y deformación de malla. Exporta GIF, PNG, WebP y hojas de sprites para Godot y Unity.</p>
-      <p data-en>Create SVG characters and game assets and animate them with bones and mesh deformation. Exports GIF, PNG, WebP and sprite sheets for Godot and Unity.</p>
-      <div class="chips"><span data-es>Código abierto</span><span data-en>Open source</span><span data-es>16 idiomas</span><span data-en>16 languages</span></div>
-      <div class="links">
-        <a href="https://angel909sh.itch.io/svg-character"><span data-es>Descargar en itch.io</span><span data-en>Download on itch.io</span></a>
-        <a href="https://github.com/Sh909/SVG-Character"><span data-es>Código en GitHub</span><span data-en>Code on GitHub</span></a>
-      </div>
-    </article>
-  </main>
-
-  <footer>
-    <a href="https://angel909sh.itch.io">itch.io</a>
-    <a href="https://github.com/Sh909">GitHub</a>
-    <a href="mailto:angelfernandez94.af@gmail.com"><span data-es>Contacto</span><span data-en>Contact</span></a>
-  </footer>
-</div>
-<script>
-  (function () {
-    var buttons = document.querySelectorAll('.lang button');
-    function set(lang) {
-      document.documentElement.lang = lang;
-      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === lang); });
-      try { localStorage.setItem('lang', lang); } catch (e) {}
-    }
-    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
-    var saved = null;
-    try { saved = localStorage.getItem('lang'); } catch (e) {}
-    set(saved || ((navigator.language || 'es').slice(0, 2) === 'es' ? 'es' : 'en'));
-  })();
-</script>
+  </section>
+  <section>
+    <h2>Tools for creators (Windows, Linux, Android)</h2>
+    <div class="grid">
+      <article class="card" id="pixelapp">
+        <div class="top"><img src="/img/pixelapp.png" alt="PixelApp" width="72" height="72" loading="lazy">
+          <div><h3>PixelApp</h3><p class="kind">Windows · Linux · Android</p></div></div>
+        <p>Pixel art and animation editor for game sprites, tiles, landscapes and other assets. It includes an AI chat (MCP) that can use the program&#x27;s tools for you.</p>
+        <ul class="chips"><li>Pay what you want</li><li>MCP</li></ul>
+        <ul class="tags"><li>#pixelart</li><li>#spriteeditor</li><li>#animation</li><li>#tileset</li><li>#gameassets</li><li>#indiegame</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/pixelapp">Download on itch.io</a></p>
+      </article>
+      <article class="card" id="svg-character">
+        <div class="top"><img src="/img/svg-character.svg" alt="SVG Character" width="72" height="72" loading="lazy">
+          <div><h3>SVG Character</h3><p class="kind">Windows · Linux</p></div></div>
+        <p>Create SVG characters, props and UI for video games and animate them with 2D bones and mesh deformation. Exports GIF, PNG, WebP and sprite sheets for Godot and Unity.</p>
+        <ul class="chips"><li>Open source</li><li>16 languages</li></ul>
+        <ul class="tags"><li>#2Danimation</li><li>#bones</li><li>#rigging</li><li>#SVGeditor</li><li>#spritesheet</li><li>#Godot</li></ul>
+        <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character">Download on itch.io</a> <a href="https://github.com/Sh909/SVG-Character">Code on GitHub</a></p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="social"><a href="https://angel909sh.itch.io" rel="me">itch.io</a> <a href="https://github.com/Sh909" rel="me">GitHub</a> <a href="/studiario/#contact">Contact</a></p>
+  <nav aria-label="Language"><ul class="langs"><li><a href="/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li></ul></nav>
+  <p class="small">Made by AngelF.</p>
+</footer>
 </body>
 </html>
