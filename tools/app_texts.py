@@ -1,42 +1,58 @@
 """Textos de las páginas propias de cada app.
-UI: textos sueltos de la página. PIXEL y SVG: descripción completa de PixelApp y SVG Character
+UI: textos sueltos de la página. PIXEL, SVG y PV: descripción completa de PixelApp, SVG Character y PhoneVision
 (mismo formato que las fichas de la App Store: párrafos separados por línea en blanco; un bloque
 que empieza con un título seguido de líneas «• » se muestra como sección con lista).
 STUDIARIO_RU_DESC: descripción de Studiario en ruso (la ficha de la App Store no tiene ruso)."""
 
 UI = {
     "en": {"learn_more": "More about the app", "more_apps": "More apps", "get": "Download",
-           "pixel_sub": "Pixel art and sprite animation editor", "svg_sub": "2D bone animation for SVG game art"},
+           "pixel_sub": "Pixel art and sprite animation editor", "svg_sub": "2D bone animation for SVG game art",
+           "pv_sub": "iPhone camera and live studio for the Mac"},
     "es": {"learn_more": "Más sobre la app", "more_apps": "Más apps", "get": "Descarga",
-           "pixel_sub": "Editor de pixel art y animación de sprites", "svg_sub": "Animación 2D con huesos para gráficos SVG de juegos"},
+           "pixel_sub": "Editor de pixel art y animación de sprites", "svg_sub": "Animación 2D con huesos para gráficos SVG de juegos",
+           "pv_sub": "Cámara del iPhone y estudio en directo para Mac"},
     "pt": {"learn_more": "Mais sobre a app", "more_apps": "Mais apps", "get": "Transferir",
-           "pixel_sub": "Editor de pixel art e animação de sprites", "svg_sub": "Animação 2D com ossos para gráficos SVG de jogos"},
+           "pixel_sub": "Editor de pixel art e animação de sprites", "svg_sub": "Animação 2D com ossos para gráficos SVG de jogos",
+           "pv_sub": "Câmara do iPhone e estúdio em direto para Mac"},
     "it": {"learn_more": "Scopri l’app", "more_apps": "Altre app", "get": "Scarica",
-           "pixel_sub": "Editor di pixel art e animazione di sprite", "svg_sub": "Animazione 2D con ossa per grafica SVG dei videogiochi"},
+           "pixel_sub": "Editor di pixel art e animazione di sprite", "svg_sub": "Animazione 2D con ossa per grafica SVG dei videogiochi",
+           "pv_sub": "Fotocamera dell’iPhone e studio live per Mac"},
     "fr": {"learn_more": "En savoir plus", "more_apps": "Autres apps", "get": "Télécharger",
-           "pixel_sub": "Éditeur de pixel art et d’animation de sprites", "svg_sub": "Animation 2D par os pour les graphismes SVG de jeux"},
+           "pixel_sub": "Éditeur de pixel art et d’animation de sprites", "svg_sub": "Animation 2D par os pour les graphismes SVG de jeux",
+           "pv_sub": "La caméra de l’iPhone et un studio live pour Mac"},
     "de": {"learn_more": "Mehr zur App", "more_apps": "Weitere Apps", "get": "Download",
-           "pixel_sub": "Editor für Pixel-Art und Sprite-Animation", "svg_sub": "2D-Knochenanimation für SVG-Spielgrafik"},
+           "pixel_sub": "Editor für Pixel-Art und Sprite-Animation", "svg_sub": "2D-Knochenanimation für SVG-Spielgrafik",
+           "pv_sub": "iPhone-Kamera und Live-Studio für den Mac"},
     "nl": {"learn_more": "Meer over de app", "more_apps": "Meer apps", "get": "Downloaden",
-           "pixel_sub": "Editor voor pixelart en sprite-animatie", "svg_sub": "2D-botanimatie voor SVG-gamegraphics"},
+           "pixel_sub": "Editor voor pixelart en sprite-animatie", "svg_sub": "2D-botanimatie voor SVG-gamegraphics",
+           "pv_sub": "iPhone-camera en livestudio voor de Mac"},
     "da": {"learn_more": "Mere om appen", "more_apps": "Flere apps", "get": "Download",
-           "pixel_sub": "Editor til pixelkunst og sprite-animation", "svg_sub": "2D-knogleanimation til SVG-spilgrafik"},
+           "pixel_sub": "Editor til pixelkunst og sprite-animation", "svg_sub": "2D-knogleanimation til SVG-spilgrafik",
+           "pv_sub": "iPhone-kamera og livestudie til Mac"},
     "nb": {"learn_more": "Mer om appen", "more_apps": "Flere apper", "get": "Last ned",
-           "pixel_sub": "Editor for pikselkunst og sprite-animasjon", "svg_sub": "2D-beinanimasjon for SVG-spillgrafikk"},
+           "pixel_sub": "Editor for pikselkunst og sprite-animasjon", "svg_sub": "2D-beinanimasjon for SVG-spillgrafikk",
+           "pv_sub": "iPhone-kamera og livestudio for Mac"},
     "pl": {"learn_more": "Więcej o aplikacji", "more_apps": "Więcej aplikacji", "get": "Pobierz",
-           "pixel_sub": "Edytor pixel artu i animacji sprite’ów", "svg_sub": "Animacja 2D z kośćmi dla grafiki SVG do gier"},
+           "pixel_sub": "Edytor pixel artu i animacji sprite’ów", "svg_sub": "Animacja 2D z kośćmi dla grafiki SVG do gier",
+           "pv_sub": "Aparat iPhone’a i studio na żywo dla Maca"},
     "cs": {"learn_more": "Více o aplikaci", "more_apps": "Další aplikace", "get": "Stáhnout",
-           "pixel_sub": "Editor pixel artu a animace spritů", "svg_sub": "2D animace pomocí kostí pro herní grafiku SVG"},
+           "pixel_sub": "Editor pixel artu a animace spritů", "svg_sub": "2D animace pomocí kostí pro herní grafiku SVG",
+           "pv_sub": "Fotoaparát iPhonu a živé studio pro Mac"},
     "ro": {"learn_more": "Mai multe despre aplicație", "more_apps": "Alte aplicații", "get": "Descarcă",
-           "pixel_sub": "Editor de pixel art și animație de sprite-uri", "svg_sub": "Animație 2D cu oase pentru grafică SVG de jocuri"},
+           "pixel_sub": "Editor de pixel art și animație de sprite-uri", "svg_sub": "Animație 2D cu oase pentru grafică SVG de jocuri",
+           "pv_sub": "Camera iPhone-ului și studio live pentru Mac"},
     "el": {"learn_more": "Περισσότερα για την εφαρμογή", "more_apps": "Περισσότερες εφαρμογές", "get": "Λήψη",
-           "pixel_sub": "Επεξεργαστής pixel art και κίνησης sprite", "svg_sub": "Κίνηση 2D με οστά για γραφικά SVG παιχνιδιών"},
+           "pixel_sub": "Επεξεργαστής pixel art και κίνησης sprite", "svg_sub": "Κίνηση 2D με οστά για γραφικά SVG παιχνιδιών",
+           "pv_sub": "Κάμερα iPhone και ζωντανό στούντιο για Mac"},
     "ru": {"learn_more": "Подробнее о приложении", "more_apps": "Другие приложения", "get": "Скачать",
-           "pixel_sub": "Редактор пиксель-арта и анимации спрайтов", "svg_sub": "2D-анимация костями для SVG-графики игр"},
+           "pixel_sub": "Редактор пиксель-арта и анимации спрайтов", "svg_sub": "2D-анимация костями для SVG-графики игр",
+           "pv_sub": "Камера iPhone и студия трансляций для Mac"},
     "ja": {"learn_more": "アプリの詳細", "more_apps": "その他のアプリ", "get": "ダウンロード",
-           "pixel_sub": "ドット絵とスプライトアニメーションのエディタ", "svg_sub": "ゲーム用SVGグラフィックの2Dボーンアニメーション"},
+           "pixel_sub": "ドット絵とスプライトアニメーションのエディタ", "svg_sub": "ゲーム用SVGグラフィックの2Dボーンアニメーション",
+           "pv_sub": "MacのためのiPhoneカメラとライブスタジオ"},
     "ko": {"learn_more": "앱 자세히 보기", "more_apps": "다른 앱", "get": "다운로드",
-           "pixel_sub": "픽셀 아트와 스프라이트 애니메이션 편집기", "svg_sub": "게임용 SVG 그래픽을 위한 2D 본 애니메이션"},
+           "pixel_sub": "픽셀 아트와 스프라이트 애니메이션 편집기", "svg_sub": "게임용 SVG 그래픽을 위한 2D 본 애니메이션",
+           "pv_sub": "Mac용 iPhone 카메라와 라이브 스튜디오"},
 }
 
 PIXEL = {
@@ -779,6 +795,361 @@ AI와 자동화
 • 열어 둔 문서를 AI가 편집하는 모습을 볼 수 있는 실시간 연결(선택)
 
 8가지 테마, 16개 언어, 모든 도구에 대한 내장 설명서.""",
+}
+
+PV = {
+    "en": """PhoneVision turns your iPhone into a high-quality camera for your Mac, and the Mac into a small live studio. It is open source (MIT) and runs on iPhone and Mac.
+
+THE IPHONE CAMERA ON THE MAC
+• Live preview over USB cable or Wi-Fi, encrypted and paired with a PIN
+• Remote control of lens, zoom, focus, exposure and white balance
+• Full-resolution photos and recording on the Mac or the iPhone
+
+LIVE STUDIO
+• Scenes with cut or fade, picture in picture and studio mode
+• Screen capture, images, animated GIFs and text on top
+• Blurred or replaced background and chroma key
+
+AUDIO
+• iPhone or Mac microphone, screen audio and a mixer with meters
+• Noise gate, compressor and limiter for the microphone
+
+OUTPUTS
+• Virtual webcam for FaceTime, Zoom, Meet and OBS
+• Live streaming to YouTube or Twitch (RTMP/RTMPS)
+• Instant replay of the last seconds
+
+15 languages and an illustrated guide inside the app. Build it with Xcode from the source code on GitHub.""",
+    "es": """PhoneVision convierte el iPhone en una cámara de alta calidad para la Mac, y la Mac en un pequeño estudio en directo. Es de código abierto (MIT) y funciona en iPhone y Mac.
+
+LA CÁMARA DEL IPHONE EN LA MAC
+• Vista previa en vivo por cable USB o Wi-Fi, cifrada y emparejada con un PIN
+• Control a distancia de lente, zoom, enfoque, exposición y balance de blancos
+• Fotos a resolución completa y grabación en la Mac o en el iPhone
+
+ESTUDIO EN DIRECTO
+• Escenas con corte o fundido, imagen en imagen y modo estudio
+• Captura de pantalla, imágenes, GIF animados y textos encima
+• Fondo desenfocado o reemplazado y llave de croma
+
+AUDIO
+• Micrófono del iPhone o de la Mac, audio de la pantalla y mezclador con medidores
+• Puerta de ruido, compresor y limitador para el micrófono
+
+SALIDAS
+• Webcam virtual para FaceTime, Zoom, Meet y OBS
+• Emisión en directo a YouTube o Twitch (RTMP/RTMPS)
+• Repetición instantánea de los últimos segundos
+
+15 idiomas y una guía con imágenes dentro de la app. Se compila con Xcode a partir del código en GitHub.""",
+    "pt": """O PhoneVision transforma o iPhone numa câmara de alta qualidade para o Mac, e o Mac num pequeno estúdio em direto. É de código aberto (MIT) e funciona em iPhone e Mac.
+
+A CÂMARA DO IPHONE NO MAC
+• Pré-visualização em direto por cabo USB ou Wi-Fi, encriptada e emparelhada com um PIN
+• Controlo remoto de lente, zoom, focagem, exposição e equilíbrio de brancos
+• Fotografias em resolução total e gravação no Mac ou no iPhone
+
+ESTÚDIO EM DIRETO
+• Cenas com corte ou transição, imagem na imagem e modo estúdio
+• Captura de ecrã, imagens, GIF animados e texto por cima
+• Fundo desfocado ou substituído e chroma key
+
+ÁUDIO
+• Microfone do iPhone ou do Mac, áudio do ecrã e misturador com medidores
+• Noise gate, compressor e limitador para o microfone
+
+SAÍDAS
+• Webcam virtual para FaceTime, Zoom, Meet e OBS
+• Transmissão em direto para o YouTube ou Twitch (RTMP/RTMPS)
+• Repetição instantânea dos últimos segundos
+
+15 idiomas e um guia com imagens dentro da app. Compila-se com o Xcode a partir do código no GitHub.""",
+    "it": """PhoneVision trasforma l’iPhone in una fotocamera di alta qualità per il Mac, e il Mac in un piccolo studio live. È open source (MIT) e funziona su iPhone e Mac.
+
+LA FOTOCAMERA DELL’IPHONE SUL MAC
+• Anteprima dal vivo via cavo USB o Wi-Fi, cifrata e abbinata con un PIN
+• Controllo a distanza di obiettivo, zoom, messa a fuoco, esposizione e bilanciamento del bianco
+• Foto a piena risoluzione e registrazione sul Mac o sull’iPhone
+
+STUDIO LIVE
+• Scene con stacco o dissolvenza, picture in picture e modalità studio
+• Cattura dello schermo, immagini, GIF animate e testi in sovrimpressione
+• Sfondo sfocato o sostituito e chroma key
+
+AUDIO
+• Microfono dell’iPhone o del Mac, audio dello schermo e mixer con indicatori
+• Noise gate, compressore e limiter per il microfono
+
+USCITE
+• Webcam virtuale per FaceTime, Zoom, Meet e OBS
+• Diretta su YouTube o Twitch (RTMP/RTMPS)
+• Replay istantaneo degli ultimi secondi
+
+15 lingue e una guida illustrata nell’app. Si compila con Xcode dal codice su GitHub.""",
+    "fr": """PhoneVision transforme l’iPhone en caméra de haute qualité pour le Mac, et le Mac en petit studio live. Il est open source (MIT) et fonctionne sur iPhone et Mac.
+
+LA CAMÉRA DE L’IPHONE SUR LE MAC
+• Aperçu en direct par câble USB ou Wi-Fi, chiffré et jumelé avec un code PIN
+• Contrôle à distance de l’objectif, du zoom, de la mise au point, de l’exposition et de la balance des blancs
+• Photos en pleine résolution et enregistrement sur le Mac ou l’iPhone
+
+STUDIO LIVE
+• Scènes avec coupe ou fondu, image dans l’image et mode studio
+• Capture d’écran, images, GIF animés et textes en incrustation
+• Arrière-plan flou ou remplacé et chroma key
+
+AUDIO
+• Micro de l’iPhone ou du Mac, son de l’écran et mixeur avec vumètres
+• Noise gate, compresseur et limiteur pour le micro
+
+SORTIES
+• Webcam virtuelle pour FaceTime, Zoom, Meet et OBS
+• Diffusion en direct sur YouTube ou Twitch (RTMP/RTMPS)
+• Relecture instantanée des dernières secondes
+
+15 langues et un guide illustré dans l’app. Se compile avec Xcode à partir du code sur GitHub.""",
+    "de": """PhoneVision macht dein iPhone zu einer hochwertigen Kamera für den Mac und den Mac zu einem kleinen Live-Studio. Es ist Open Source (MIT) und läuft auf iPhone und Mac.
+
+DIE IPHONE-KAMERA AM MAC
+• Live-Vorschau per USB-Kabel oder WLAN, verschlüsselt und per PIN gekoppelt
+• Fernsteuerung von Objektiv, Zoom, Fokus, Belichtung und Weißabgleich
+• Fotos in voller Auflösung und Aufnahme auf dem Mac oder dem iPhone
+
+LIVE-STUDIO
+• Szenen mit Schnitt oder Überblendung, Bild im Bild und Studiomodus
+• Bildschirmaufnahme, Bilder, animierte GIFs und Texte als Einblendung
+• Hintergrund weichzeichnen oder ersetzen und Chroma-Key
+
+AUDIO
+• Mikrofon von iPhone oder Mac, Bildschirmton und Mixer mit Pegelanzeigen
+• Noise-Gate, Kompressor und Limiter für das Mikrofon
+
+AUSGÄNGE
+• Virtuelle Webcam für FaceTime, Zoom, Meet und OBS
+• Livestream zu YouTube oder Twitch (RTMP/RTMPS)
+• Sofortwiederholung der letzten Sekunden
+
+15 Sprachen und eine bebilderte Anleitung in der App. Wird mit Xcode aus dem Code auf GitHub gebaut.""",
+    "nl": """PhoneVision maakt van je iPhone een camera van hoge kwaliteit voor je Mac, en van de Mac een kleine livestudio. Het is open source (MIT) en werkt op iPhone en Mac.
+
+DE IPHONE-CAMERA OP DE MAC
+• Livevoorvertoning via USB-kabel of wifi, versleuteld en gekoppeld met een pincode
+• Bediening op afstand van lens, zoom, scherpstelling, belichting en witbalans
+• Foto’s op volledige resolutie en opnemen op de Mac of de iPhone
+
+LIVESTUDIO
+• Scènes met harde overgang of overvloeier, beeld-in-beeld en studiomodus
+• Schermopname, afbeeldingen, geanimeerde gifs en tekst eroverheen
+• Achtergrond vervagen of vervangen en chroma key
+
+AUDIO
+• Microfoon van iPhone of Mac, schermgeluid en mixer met meters
+• Noise gate, compressor en limiter voor de microfoon
+
+UITVOER
+• Virtuele webcam voor FaceTime, Zoom, Meet en OBS
+• Livestreamen naar YouTube of Twitch (RTMP/RTMPS)
+• Directe herhaling van de laatste seconden
+
+15 talen en een geïllustreerde handleiding in de app. Je bouwt hem met Xcode uit de code op GitHub.""",
+    "da": """PhoneVision gør din iPhone til et kamera i høj kvalitet til din Mac og din Mac til et lille livestudie. Den er open source (MIT) og kører på iPhone og Mac.
+
+IPHONE-KAMERAET PÅ MAC
+• Live-visning via USB-kabel eller Wi-Fi, krypteret og parret med en pinkode
+• Fjernstyring af objektiv, zoom, fokus, eksponering og hvidbalance
+• Fotos i fuld opløsning og optagelse på Mac eller iPhone
+
+LIVESTUDIE
+• Scener med klip eller overtoning, billede i billede og studietilstand
+• Skærmoptagelse, billeder, animerede GIF’er og tekst ovenpå
+• Sløret eller udskiftet baggrund og chroma key
+
+LYD
+• Mikrofon fra iPhone eller Mac, skærmlyd og mixer med målere
+• Noise gate, kompressor og limiter til mikrofonen
+
+UDGANGE
+• Virtuelt webcam til FaceTime, Zoom, Meet og OBS
+• Livestreaming til YouTube eller Twitch (RTMP/RTMPS)
+• Øjeblikkelig genafspilning af de sidste sekunder
+
+15 sprog og en illustreret guide i appen. Bygges med Xcode ud fra koden på GitHub.""",
+    "nb": """PhoneVision gjør iPhonen til et kamera av høy kvalitet for Macen, og Macen til et lite livestudio. Den er åpen kildekode (MIT) og kjører på iPhone og Mac.
+
+IPHONE-KAMERAET PÅ MACEN
+• Direkte forhåndsvisning via USB-kabel eller Wi-Fi, kryptert og paret med en PIN-kode
+• Fjernstyring av objektiv, zoom, fokus, eksponering og hvitbalanse
+• Bilder i full oppløsning og opptak på Macen eller iPhonen
+
+LIVESTUDIO
+• Scener med kutt eller overtoning, bilde-i-bilde og studiomodus
+• Skjermopptak, bilder, animerte GIF-er og tekst oppå
+• Uskarp eller erstattet bakgrunn og chroma key
+
+LYD
+• Mikrofon fra iPhone eller Mac, skjermlyd og mikser med målere
+• Noise gate, kompressor og limiter for mikrofonen
+
+UTGANGER
+• Virtuelt webkamera for FaceTime, Zoom, Meet og OBS
+• Direktesending til YouTube eller Twitch (RTMP/RTMPS)
+• Øyeblikkelig reprise av de siste sekundene
+
+15 språk og en illustrert veiledning i appen. Bygges med Xcode fra koden på GitHub.""",
+    "pl": """PhoneVision zmienia iPhone’a w wysokiej jakości kamerę dla Maca, a Maca w małe studio na żywo. Jest open source (MIT) i działa na iPhonie i Macu.
+
+APARAT IPHONE’A NA MACU
+• Podgląd na żywo przez kabel USB lub Wi-Fi, szyfrowany i parowany kodem PIN
+• Zdalne sterowanie obiektywem, zoomem, ostrością, ekspozycją i balansem bieli
+• Zdjęcia w pełnej rozdzielczości i nagrywanie na Macu lub iPhonie
+
+STUDIO NA ŻYWO
+• Sceny z cięciem lub przenikaniem, obraz w obrazie i tryb studia
+• Przechwytywanie ekranu, obrazy, animowane GIF-y i tekst na wierzchu
+• Rozmyte lub zastąpione tło i kluczowanie koloru
+
+DŹWIĘK
+• Mikrofon iPhone’a lub Maca, dźwięk ekranu i mikser ze wskaźnikami
+• Bramka szumów, kompresor i limiter dla mikrofonu
+
+WYJŚCIA
+• Wirtualna kamera dla FaceTime, Zoom, Meet i OBS
+• Transmisja na żywo na YouTube lub Twitch (RTMP/RTMPS)
+• Natychmiastowa powtórka ostatnich sekund
+
+15 języków i ilustrowany przewodnik w aplikacji. Kompiluje się w Xcode z kodu na GitHubie.""",
+    "cs": """PhoneVision promění iPhone v kvalitní kameru pro Mac a Mac v malé živé studio. Je open source (MIT) a běží na iPhonu a Macu.
+
+FOTOAPARÁT IPHONU NA MACU
+• Živý náhled přes kabel USB nebo Wi-Fi, šifrovaný a spárovaný kódem PIN
+• Dálkové ovládání objektivu, zoomu, ostření, expozice a vyvážení bílé
+• Fotky v plném rozlišení a nahrávání na Macu nebo iPhonu
+
+ŽIVÉ STUDIO
+• Scény se střihem nebo prolínačkou, obraz v obraze a režim studia
+• Záznam obrazovky, obrázky, animované GIFy a texty navrchu
+• Rozmazané nebo nahrazené pozadí a klíčování barvy
+
+ZVUK
+• Mikrofon iPhonu nebo Macu, zvuk obrazovky a mixér s měřiči
+• Šumová brána, kompresor a limiter pro mikrofon
+
+VÝSTUPY
+• Virtuální webkamera pro FaceTime, Zoom, Meet a OBS
+• Živé vysílání na YouTube nebo Twitch (RTMP/RTMPS)
+• Okamžité opakování posledních sekund
+
+15 jazyků a ilustrovaný průvodce v aplikaci. Sestavuje se v Xcode ze zdrojového kódu na GitHubu.""",
+    "ro": """PhoneVision transformă iPhone-ul într-o cameră de înaltă calitate pentru Mac, iar Mac-ul într-un mic studio live. Este open source (MIT) și funcționează pe iPhone și Mac.
+
+CAMERA IPHONE-ULUI PE MAC
+• Previzualizare live prin cablu USB sau Wi-Fi, criptată și asociată cu un PIN
+• Control de la distanță pentru obiectiv, zoom, focalizare, expunere și balansul de alb
+• Fotografii la rezoluție completă și înregistrare pe Mac sau pe iPhone
+
+STUDIO LIVE
+• Scene cu tăietură sau estompare, imagine în imagine și mod studio
+• Captură de ecran, imagini, GIF-uri animate și text deasupra
+• Fundal estompat sau înlocuit și chroma key
+
+AUDIO
+• Microfonul iPhone-ului sau al Mac-ului, sunetul ecranului și mixer cu indicatoare
+• Noise gate, compresor și limitator pentru microfon
+
+IEȘIRI
+• Cameră web virtuală pentru FaceTime, Zoom, Meet și OBS
+• Transmisie live pe YouTube sau Twitch (RTMP/RTMPS)
+• Reluare instantanee a ultimelor secunde
+
+15 limbi și un ghid ilustrat în aplicație. Se compilează cu Xcode din codul de pe GitHub.""",
+    "el": """Το PhoneVision μετατρέπει το iPhone σε κάμερα υψηλής ποιότητας για το Mac, και το Mac σε ένα μικρό ζωντανό στούντιο. Είναι ανοιχτού κώδικα (MIT) και λειτουργεί σε iPhone και Mac.
+
+Η ΚΑΜΕΡΑ ΤΟΥ IPHONE ΣΤΟ MAC
+• Ζωντανή προεπισκόπηση μέσω καλωδίου USB ή Wi-Fi, κρυπτογραφημένη και με σύζευξη μέσω PIN
+• Απομακρυσμένος έλεγχος φακού, ζουμ, εστίασης, έκθεσης και ισορροπίας λευκού
+• Φωτογραφίες σε πλήρη ανάλυση και εγγραφή στο Mac ή στο iPhone
+
+ΖΩΝΤΑΝΟ ΣΤΟΥΝΤΙΟ
+• Σκηνές με κοπή ή διάλυση, εικόνα σε εικόνα και λειτουργία στούντιο
+• Λήψη οθόνης, εικόνες, κινούμενα GIF και κείμενο από πάνω
+• Θολό ή αντικατεστημένο φόντο και chroma key
+
+ΗΧΟΣ
+• Μικρόφωνο iPhone ή Mac, ήχος οθόνης και μίκτης με μετρητές
+• Πύλη θορύβου, συμπιεστής και περιοριστής για το μικρόφωνο
+
+ΕΞΟΔΟΙ
+• Εικονική κάμερα web για FaceTime, Zoom, Meet και OBS
+• Ζωντανή μετάδοση σε YouTube ή Twitch (RTMP/RTMPS)
+• Άμεση επανάληψη των τελευταίων δευτερολέπτων
+
+15 γλώσσες και εικονογραφημένος οδηγός μέσα στην εφαρμογή. Μεταγλωττίζεται με το Xcode από τον κώδικα στο GitHub.""",
+    "ru": """PhoneVision превращает iPhone в качественную камеру для Mac, а Mac — в небольшую студию трансляций. Программа с открытым исходным кодом (MIT), работает на iPhone и Mac.
+
+КАМЕРА IPHONE НА MAC
+• Просмотр в реальном времени по кабелю USB или Wi-Fi, с шифрованием и привязкой по PIN-коду
+• Удалённое управление объективом, зумом, фокусом, экспозицией и балансом белого
+• Фото в полном разрешении и запись на Mac или iPhone
+
+СТУДИЯ ТРАНСЛЯЦИЙ
+• Сцены со склейкой или плавным переходом, картинка в картинке и режим студии
+• Захват экрана, изображения, анимированные GIF и текст поверх видео
+• Размытый или заменённый фон и хромакей
+
+ЗВУК
+• Микрофон iPhone или Mac, звук экрана и микшер с индикаторами
+• Шумовой гейт, компрессор и лимитер для микрофона
+
+ВЫХОДЫ
+• Виртуальная веб-камера для FaceTime, Zoom, Meet и OBS
+• Прямые трансляции на YouTube или Twitch (RTMP/RTMPS)
+• Мгновенный повтор последних секунд
+
+15 языков (русского пока нет) и иллюстрированное руководство в приложении. Собирается в Xcode из исходного кода на GitHub.""",
+    "ja": """PhoneVisionは、iPhoneをMac用の高画質カメラに、Macを小さなライブスタジオに変えます。オープンソース（MIT）で、iPhoneとMacで動作します。
+
+iPhoneのカメラをMacで
+• USBケーブルまたはWi-Fiでライブプレビュー。暗号化され、PINでペアリング
+• レンズ、ズーム、フォーカス、露出、ホワイトバランスをリモート操作
+• フル解像度の写真と、MacまたはiPhoneでの録画
+
+ライブスタジオ
+• カットやフェードで切り替えるシーン、ピクチャ・イン・ピクチャ、スタジオモード
+• 画面キャプチャ、画像、アニメーションGIF、テキストの重ね合わせ
+• 背景のぼかしや置き換え、クロマキー
+
+オーディオ
+• iPhoneまたはMacのマイク、画面の音声、メーター付きミキサー
+• マイク用のノイズゲート、コンプレッサー、リミッター
+
+出力
+• FaceTime、Zoom、Meet、OBSで使える仮想Webカメラ
+• YouTubeやTwitchへのライブ配信（RTMP/RTMPS）
+• 直前の数秒間のインスタントリプレイ
+
+15言語に対応し、図解付きのガイドをアプリ内に収録。GitHubのソースコードからXcodeでビルドします。""",
+    "ko": """PhoneVision은 iPhone을 Mac용 고화질 카메라로, Mac을 작은 라이브 스튜디오로 바꿔 줍니다. 오픈 소스(MIT)이며 iPhone과 Mac에서 실행됩니다.
+
+Mac에서 쓰는 iPhone 카메라
+• USB 케이블 또는 Wi-Fi로 실시간 미리보기, 암호화되며 PIN으로 페어링
+• 렌즈, 줌, 초점, 노출, 화이트 밸런스 원격 제어
+• 최대 해상도 사진과 Mac 또는 iPhone에서 녹화
+
+라이브 스튜디오
+• 컷 또는 페이드로 전환하는 장면, 화면 속 화면, 스튜디오 모드
+• 화면 캡처, 이미지, 움직이는 GIF, 텍스트 오버레이
+• 배경 흐림 또는 교체와 크로마 키
+
+오디오
+• iPhone 또는 Mac 마이크, 화면 오디오, 미터가 있는 믹서
+• 마이크용 노이즈 게이트, 컴프레서, 리미터
+
+출력
+• FaceTime, Zoom, Meet, OBS용 가상 웹캠
+• YouTube 또는 Twitch로 라이브 방송(RTMP/RTMPS)
+• 마지막 몇 초의 인스턴트 리플레이
+
+15개 언어와 그림이 있는 앱 내 가이드. GitHub의 소스 코드로 Xcode에서 빌드합니다.""",
 }
 
 STUDIARIO_RU_DESC = """Studiario превращает ваши PDF и EPUB в полноценное пространство для учёбы: читайте, выделяйте, делайте заметки и повторяйте — всё в одном месте.

@@ -9,7 +9,7 @@ import re
 from html import escape
 from pathlib import Path
 from content import LANGS, NATIVE, LOCALE, STUDIARIO_RU, T
-from app_texts import UI, PIXEL, SVG, STUDIARIO_RU_DESC
+from app_texts import UI, PIXEL, SVG, PV, STUDIARIO_RU_DESC
 
 SITE = "https://sh909.github.io"
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,14 +20,15 @@ IMG_STORE = "https://apps.apple.com/app/id6837045210"
 PIXEL_ITCH = "https://angel909sh.itch.io/pixelapp"
 SVG_ITCH = "https://angel909sh.itch.io/svg-character"
 SVG_GITHUB = "https://github.com/Sh909/SVG-Character"
+PV_GITHUB = "https://github.com/Sh909/PhoneVision"
 PIXEL_MS = "https://apps.microsoft.com/detail/9p7pl4x7h52p"
 ITCH = "https://angel909sh.itch.io"
 GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
 EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otra pestaña
-UPDATED = "2026-12-16"
-ORDER = ["studiario", "img", "pixel", "svg"]
-SLUG = {"studiario": "studiario", "img": "img-medidas", "pixel": "pixelapp", "svg": "svg-character"}
+UPDATED = "2026-12-17"
+ORDER = ["studiario", "img", "phonevision", "pixel", "svg"]
+SLUG = {"studiario": "studiario", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
 _verify = ROOT / "tools/google-site-verification.txt"
 VERIFY = (f'\n<meta name="google-site-verification" content="{_verify.read_text().strip()}">'
           if _verify.exists() and _verify.read_text().strip() else "")
@@ -85,6 +86,14 @@ def info(app, lang):
             chips=[t["tools15"], t["offline"], t["languages_n"].format(n=16)], hot=None,
             buttons=[(t["appstore"], IMG_STORE, False, "btn")], more=[],
             ld={"alternateName": [s["subtitle"], "IMG Measures"], "installUrl": IMG_STORE, "sameAs": [IMG_STORE]})
+    if app == "phonevision":
+        return dict(
+            name="PhoneVision", subtitle=u["pv_sub"], promo=t["pv"], keywords=kw(t["pv_kw"], 12),
+            desc=PV[lang], icon="phonevision", platforms="iPhone · Mac", type="SoftwareApplication",
+            os="iOS 27, macOS 27", category="MultimediaApplication",
+            chips=[t["open_source"], t["languages_n"].format(n=15), "iOS 27 · macOS 27"], hot=None,
+            buttons=[(t["github"] + " ↗", PV_GITHUB, True, "btn")],
+            more=[], ld={"codeRepository": PV_GITHUB, "sameAs": [PV_GITHUB]})
     if app == "pixel":
         return dict(
             name="PixelApp", subtitle=u["pixel_sub"], promo=t["pixel"], keywords=kw(t["pixel_kw"], 12),
@@ -263,7 +272,7 @@ def person_node():
 
 def card(app, lang):
     a, u = info(app, lang), UI[lang]
-    kind = f'\n        <p class="kind">{escape(a["subtitle"])}</p>' if app in ("studiario", "img") else ""
+    kind = f'\n        <p class="kind">{escape(a["subtitle"])}</p>' if app in ("studiario", "img", "phonevision") else ""
     more = f'<a href="{path(lang, app)}">{escape(u["learn_more"])} ›</a>' + more_links(a)
     return f"""      <article class="card" id="{SLUG[app]}">
         <a class="card-head" href="{path(lang, app)}">{pic(a["icon"], a["name"], 96)}
@@ -308,6 +317,7 @@ def home(lang):
     <div class="grid">
 {card("studiario", lang)}
 {card("img", lang)}
+{card("phonevision", lang)}
     </div>
   </section>
   <section>
