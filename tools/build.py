@@ -29,7 +29,7 @@ GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
 EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otra pestaña
 UPDATED = "2026-12-20"
-PRIVACY_UPDATED = "2026-12-17"  # las páginas de privacidad, que no salen de aquí
+PRIVACY_UPDATED = "2026-12-19"  # las páginas de privacidad, que no salen de aquí
 ORDER = ["studiario", "img", "phonevision", "pixel", "svg"]
 SLUG = {"studiario": "studiario", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
 _verify = ROOT / "tools/google-site-verification.txt"
