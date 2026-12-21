@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Studiario — Estudia PDF con apuntes | AngelF</title>
+<title>Studiario: estudiar, subrayar y anotar PDF en iPad y iPhone</title>
 <meta name="description" content="Resalta tus PDF, toma apuntes en un canvas unido a cada página, resuelve ecuaciones y repasa con tarjetas. Sin cuentas ni anuncios: todo queda en tu dispositivo.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/studiario/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/studiario/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/studiario/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="Studiario — Estudia PDF con apuntes | AngelF">
+<meta property="og:title" content="Studiario: estudiar, subrayar y anotar PDF en iPad y iPhone">
 <meta property="og:description" content="Resalta tus PDF, toma apuntes en un canvas unido a cada página, resuelve ecuaciones y repasa con tarjetas. Sin cuentas ni anuncios: todo queda en tu dispositivo.">
 <meta property="og:url" content="https://sh909.github.io/es/studiario/">
 <meta property="og:image" content="https://sh909.github.io/img/studiario.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Studiario — Estudia PDF con apuntes | AngelF">
+<meta name="twitter:title" content="Studiario: estudiar, subrayar y anotar PDF en iPad y iPhone">
 <meta name="twitter:description" content="Resalta tus PDF, toma apuntes en un canvas unido a cada página, resuelve ecuaciones y repasa con tarjetas. Sin cuentas ni anuncios: todo queda en tu dispositivo.">
 <meta name="twitter:image" content="https://sh909.github.io/img/studiario.png">
 <meta name="twitter:image:alt" content="Studiario">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/es/studiario/#page",
    "url": "https://sh909.github.io/es/studiario/",
-   "name": "Studiario — Estudia PDF con apuntes | AngelF",
+   "name": "Studiario: estudiar, subrayar y anotar PDF en iPad y iPhone",
    "description": "Resalta tus PDF, toma apuntes en un canvas unido a cada página, resuelve ecuaciones y repasa con tarjetas. Sin cuentas ni anuncios: todo queda en tu dispositivo.",
    "inLanguage": "es",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/es/studiario/#crumbs"
    },
@@ -184,8 +198,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/es/">AngelF</a> › <span aria-current="page">Studiario</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon lg" src="/img/studiario.png" alt="Studiario" width="128" height="128"></picture>
-    <h1>Studiario</h1>
-    <p class="kind">Estudia PDF con apuntes</p>
+    <h1>Studiario <span class="kind">Estudiar, subrayar y anotar PDF en iPad y iPhone</span></h1>
     <p class="platforms">iPhone · iPad</p>
     <ul class="chips"><li class="hot">Beta pública en TestFlight</li><li>Sin cuentas</li><li>15 idiomas</li><li>iOS 17+</li></ul>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Únete a la beta</a></p>
@@ -200,7 +213,7 @@
     <h2>Descarga</h2>
     <p class="desc">Resalta tus PDF, toma apuntes en un canvas unido a cada página, resuelve ecuaciones y repasa con tarjetas. Sin cuentas ni anuncios: todo queda en tu dispositivo.</p>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Únete a la beta</a></p>
-    <ul class="tags"><li>#resaltar</li><li>#subrayar</li><li>#tarjetas</li><li>#anotar</li><li>#epub</li><li>#matemáticas</li><li>#ecuaciones</li><li>#cuaderno</li><li>#examen</li><li>#lápiz</li><li>#libro</li><li>#repaso</li></ul>
+    <ul class="tags"><li>resaltar</li><li>subrayar</li><li>tarjetas</li><li>anotar</li><li>epub</li><li>matemáticas</li><li>ecuaciones</li><li>cuaderno</li><li>examen</li><li>lápiz</li><li>libro</li><li>repaso</li></ul>
   </section>
   <section class="others">
     <h2>Más apps</h2>

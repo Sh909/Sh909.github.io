@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Studiario — Μελέτη PDF με σημειώσεις | AngelF</title>
+<title>Studiario: μελέτη, υπογράμμιση και σημειώσεις σε PDF για iPad, iPhone</title>
 <meta name="description" content="Υπογράμμισε τα PDF σου, κράτα σημειώσεις σε καμβά συνδεδεμένο με κάθε σελίδα, λύσε εξισώσεις και κάνε επανάληψη με έξυπνες κάρτες. Χωρίς λογαριασμό ή διαφημίσεις.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/studiario/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/studiario/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/studiario/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="Studiario — Μελέτη PDF με σημειώσεις | AngelF">
+<meta property="og:title" content="Studiario: μελέτη, υπογράμμιση και σημειώσεις σε PDF για iPad, iPhone">
 <meta property="og:description" content="Υπογράμμισε τα PDF σου, κράτα σημειώσεις σε καμβά συνδεδεμένο με κάθε σελίδα, λύσε εξισώσεις και κάνε επανάληψη με έξυπνες κάρτες. Χωρίς λογαριασμό ή διαφημίσεις.">
 <meta property="og:url" content="https://sh909.github.io/el/studiario/">
 <meta property="og:image" content="https://sh909.github.io/img/studiario.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Studiario — Μελέτη PDF με σημειώσεις | AngelF">
+<meta name="twitter:title" content="Studiario: μελέτη, υπογράμμιση και σημειώσεις σε PDF για iPad, iPhone">
 <meta name="twitter:description" content="Υπογράμμισε τα PDF σου, κράτα σημειώσεις σε καμβά συνδεδεμένο με κάθε σελίδα, λύσε εξισώσεις και κάνε επανάληψη με έξυπνες κάρτες. Χωρίς λογαριασμό ή διαφημίσεις.">
 <meta name="twitter:image" content="https://sh909.github.io/img/studiario.png">
 <meta name="twitter:image:alt" content="Studiario">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/el/studiario/#page",
    "url": "https://sh909.github.io/el/studiario/",
-   "name": "Studiario — Μελέτη PDF με σημειώσεις | AngelF",
+   "name": "Studiario: μελέτη, υπογράμμιση και σημειώσεις σε PDF για iPad, iPhone",
    "description": "Υπογράμμισε τα PDF σου, κράτα σημειώσεις σε καμβά συνδεδεμένο με κάθε σελίδα, λύσε εξισώσεις και κάνε επανάληψη με έξυπνες κάρτες. Χωρίς λογαριασμό ή διαφημίσεις.",
    "inLanguage": "el",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/el/studiario/#crumbs"
    },
@@ -184,8 +198,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/el/">AngelF</a> › <span aria-current="page">Studiario</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon lg" src="/img/studiario.png" alt="Studiario" width="128" height="128"></picture>
-    <h1>Studiario</h1>
-    <p class="kind">Μελέτη PDF με σημειώσεις</p>
+    <h1>Studiario <span class="kind">Μελέτη, υπογράμμιση και σημειώσεις σε PDF για iPad, iPhone</span></h1>
     <p class="platforms">iPhone · iPad</p>
     <ul class="chips"><li class="hot">Δημόσια beta στο TestFlight</li><li>Χωρίς λογαριασμό</li><li>15 γλώσσες</li><li>iOS 17+</li></ul>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Συμμετοχή στη beta</a></p>
@@ -200,7 +213,7 @@
     <h2>Λήψη</h2>
     <p class="desc">Υπογράμμισε τα PDF σου, κράτα σημειώσεις σε καμβά συνδεδεμένο με κάθε σελίδα, λύσε εξισώσεις και κάνε επανάληψη με έξυπνες κάρτες. Χωρίς λογαριασμό ή διαφημίσεις.</p>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Συμμετοχή στη beta</a></p>
-    <ul class="tags"><li>#υπογράμμιση</li><li>#κάρτες</li><li>#epub</li><li>#μαθηματικά</li><li>#εξισώσεις</li><li>#τετράδιο</li><li>#εξετάσεις</li><li>#βιβλίο</li><li>#μολύβι</li><li>#επανάληψη</li></ul>
+    <ul class="tags"><li>υπογράμμιση</li><li>κάρτες</li><li>epub</li><li>μαθηματικά</li><li>εξισώσεις</li><li>τετράδιο</li><li>εξετάσεις</li><li>βιβλίο</li><li>μολύβι</li><li>επανάληψη</li></ul>
   </section>
   <section class="others">
     <h2>Περισσότερες εφαρμογές</h2>

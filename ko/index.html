@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱</title>
-<meta name="description" content="AngelF의 앱과 프로그램: Studiario(노트와 함께 PDF로 공부, iPhone·iPad), IMG 치수(사진으로 측정), PhoneVision(Mac용 iPhone 카메라와 라이브 스튜디오), PixelApp(픽셀 아트 편집기), SVG Character(뼈대를 이용한 2D 애니메이션).">
+<title>PDF 공부, 사진으로 길이 측정, 도트 그래픽 앱 | AngelF</title>
+<meta name="description" content="AngelF의 앱: iPad에서 PDF에 형광펜을 긋고 공부하기, 사진으로 길이 재기, iPhone을 Mac 웹캠으로 쓰기, 픽셀 아트 그리기, SVG 캐릭터 2D 애니메이션.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="google-site-verification" content="i0T9fQYWMLDKxOExRIm7Xxik9NTr9XBPGeObelZRYCw">
@@ -26,16 +26,30 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱">
-<meta property="og:description" content="AngelF의 앱과 프로그램: Studiario(노트와 함께 PDF로 공부, iPhone·iPad), IMG 치수(사진으로 측정), PhoneVision(Mac용 iPhone 카메라와 라이브 스튜디오), PixelApp(픽셀 아트 편집기), SVG Character(뼈대를 이용한 2D 애니메이션).">
+<meta property="og:title" content="PDF 공부, 사진으로 길이 측정, 도트 그래픽 앱 | AngelF">
+<meta property="og:description" content="AngelF의 앱: iPad에서 PDF에 형광펜을 긋고 공부하기, 사진으로 길이 재기, iPhone을 Mac 웹캠으로 쓰기, 픽셀 아트 그리기, SVG 캐릭터 2D 애니메이션.">
 <meta property="og:url" content="https://sh909.github.io/ko/">
 <meta property="og:image" content="https://sh909.github.io/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱">
+<meta property="og:image:alt" content="PDF 공부, 사진으로 길이 측정, 도트 그래픽 앱 | AngelF">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
@@ -53,10 +67,10 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱">
-<meta name="twitter:description" content="AngelF의 앱과 프로그램: Studiario(노트와 함께 PDF로 공부, iPhone·iPad), IMG 치수(사진으로 측정), PhoneVision(Mac용 iPhone 카메라와 라이브 스튜디오), PixelApp(픽셀 아트 편집기), SVG Character(뼈대를 이용한 2D 애니메이션).">
+<meta name="twitter:title" content="PDF 공부, 사진으로 길이 측정, 도트 그래픽 앱 | AngelF">
+<meta name="twitter:description" content="AngelF의 앱: iPad에서 PDF에 형광펜을 긋고 공부하기, 사진으로 길이 재기, iPhone을 Mac 웹캠으로 쓰기, 픽셀 아트 그리기, SVG 캐릭터 2D 애니메이션.">
 <meta name="twitter:image" content="https://sh909.github.io/img/og.jpg">
-<meta name="twitter:image:alt" content="AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱">
+<meta name="twitter:image:alt" content="PDF 공부, 사진으로 길이 측정, 도트 그래픽 앱 | AngelF">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
@@ -75,8 +89,8 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/ko/#page",
    "url": "https://sh909.github.io/ko/",
-   "name": "AngelF — 공부, 측정, 픽셀 아트, 2D 애니메이션 앱",
-   "description": "AngelF의 앱과 프로그램: Studiario(노트와 함께 PDF로 공부, iPhone·iPad), IMG 치수(사진으로 측정), PhoneVision(Mac용 iPhone 카메라와 라이브 스튜디오), PixelApp(픽셀 아트 편집기), SVG Character(뼈대를 이용한 2D 애니메이션).",
+   "name": "PDF 공부, 사진으로 길이 측정, 도트 그래픽 앱 | AngelF",
+   "description": "AngelF의 앱: iPad에서 PDF에 형광펜을 긋고 공부하기, 사진으로 길이 재기, iPhone을 Mac 웹캠으로 쓰기, 픽셀 아트 그리기, SVG 캐릭터 2D 애니메이션.",
    "inLanguage": "ko",
    "isPartOf": {
     "@id": "https://sh909.github.io/#site"
@@ -90,7 +104,7 @@
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-17"
+   "dateModified": "2026-12-20"
   },
   {
    "@type": "Person",
@@ -254,7 +268,7 @@
   </picture>
   <div class="hero-in">
     <picture><source srcset="/img/avatar.avif" type="image/avif"><img class="avatar" src="/img/avatar.png" alt="AngelF" width="128" height="128"></picture>
-    <h1>AngelF</h1>
+    <h1>AngelF <span class="tagline">PDF 공부, 사진으로 길이 측정, 도트 그래픽 앱</span></h1>
     <p class="lead">공부, 측정, 그림, 애니메이션을 위한 앱과 프로그램을 만듭니다. 정성껏 만들고, 여러 언어를 지원하며, 광고와 계정이 없습니다.</p>
     <p class="hero-links"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a></p>
   </div>
@@ -272,7 +286,7 @@
         <ul class="chips"><li class="hot">TestFlight 공개 베타</li><li>계정 불필요</li><li>15개 언어</li><li>iOS 17+</li></ul>
         <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">베타 참여하기</a></p>
         <p class="more"><a href="/ko/studiario/">앱 자세히 보기 ›</a><a href="/studiario/#support">지원 ›</a><a href="/studiario/privacy.html">개인정보 ›</a></p>
-        <ul class="tags"><li>#형광펜</li><li>#플래시카드</li><li>#암기</li><li>#필기</li><li>#EPUB</li><li>#수학</li></ul>
+        <ul class="tags"><li>형광펜</li><li>플래시카드</li><li>암기</li><li>필기</li><li>EPUB</li><li>수학</li></ul>
       </article>
       <article class="card" id="img-medidas">
         <a class="card-head" href="/ko/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG 치수 - 사진으로 측정" width="96" height="96" loading="lazy" decoding="async"></picture>
@@ -283,7 +297,7 @@
         <ul class="chips"><li>도구 15종</li><li>오프라인 사용</li><li>16개 언어</li></ul>
         <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">App Store에서 보기</a></p>
         <p class="more"><a href="/ko/img-medidas/">앱 자세히 보기 ›</a></p>
-        <ul class="tags"><li>#자</li><li>#줄자</li><li>#측정</li><li>#치수</li><li>#면적</li><li>#각도</li></ul>
+        <ul class="tags"><li>자</li><li>줄자</li><li>측정</li><li>치수</li><li>면적</li><li>각도</li></ul>
       </article>
       <article class="card" id="phonevision">
         <a class="card-head" href="/ko/phonevision/"><picture><source srcset="/img/phonevision.avif" type="image/avif"><img class="icon" src="/img/phonevision.png" alt="PhoneVision" width="96" height="96" loading="lazy" decoding="async"></picture>
@@ -294,7 +308,7 @@
         <ul class="chips"><li>오픈 소스</li><li>15개 언어</li><li>iOS 27 · macOS 27</li></ul>
         <p class="links"><a class="btn" href="https://github.com/Sh909/PhoneVision" target="_blank" rel="noopener">GitHub에서 코드 보기 ↗</a></p>
         <p class="more"><a href="/ko/phonevision/">앱 자세히 보기 ›</a></p>
-        <ul class="tags"><li>#iPhone웹캠</li><li>#Mac카메라</li><li>#라이브스트리밍</li><li>#가상웹캠</li><li>#OBS</li><li>#화면녹화</li></ul>
+        <ul class="tags"><li>iPhone 웹캠</li><li>Mac 카메라</li><li>라이브 스트리밍</li><li>가상 웹캠</li><li>OBS</li><li>화면 녹화</li></ul>
       </article>
     </div>
   </section>
@@ -309,7 +323,7 @@
         <ul class="chips"><li>원하는 만큼 지불</li><li>MCP</li><li>15개 언어</li></ul>
         <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Microsoft Store에서 받기 ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">itch.io에서 다운로드 ↗</a></p>
         <p class="more"><a href="/ko/pixelapp/">앱 자세히 보기 ›</a></p>
-        <ul class="tags"><li>#픽셀아트</li><li>#도트</li><li>#스프라이트편집기</li><li>#애니메이션</li><li>#타일셋</li><li>#게임리소스</li></ul>
+        <ul class="tags"><li>픽셀 아트</li><li>도트</li><li>스프라이트 편집기</li><li>애니메이션</li><li>타일셋</li><li>게임 리소스</li></ul>
       </article>
       <article class="card" id="svg-character">
         <a class="card-head" href="/ko/svg-character/"><picture><source srcset="/img/svg-character.avif" type="image/avif"><img class="icon" src="/img/svg-character.png" alt="SVG Character" width="96" height="96" loading="lazy" decoding="async"></picture>
@@ -319,7 +333,7 @@
         <ul class="chips"><li>오픈 소스</li><li>16개 언어</li></ul>
         <p class="links"><a class="btn" href="https://angel909sh.itch.io/svg-character" target="_blank" rel="noopener">itch.io에서 다운로드 ↗</a> <a class="btn alt" href="https://github.com/Sh909/SVG-Character" target="_blank" rel="noopener">GitHub에서 코드 보기 ↗</a></p>
         <p class="more"><a href="/ko/svg-character/">앱 자세히 보기 ›</a></p>
-        <ul class="tags"><li>#2D애니메이션</li><li>#뼈대</li><li>#리깅</li><li>#SVG편집기</li><li>#스프라이트시트</li><li>#Godot</li></ul>
+        <ul class="tags"><li>2D 애니메이션</li><li>뼈대</li><li>리깅</li><li>SVG 편집기</li><li>스프라이트 시트</li><li>Godot</li></ul>
       </article>
     </div>
   </section>

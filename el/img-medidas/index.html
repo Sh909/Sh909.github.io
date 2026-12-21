@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IMG Μετρήσεις σε φωτογραφίες — Αποστάσεις, εμβαδά, γωνίες | AngelF</title>
+<title>IMG Μετρήσεις: μέτρηση αποστάσεων και εμβαδών σε φωτογραφία</title>
 <meta name="description" content="Τραβήξτε μια φωτογραφία, ορίστε κάτι γνωστού μεγέθους και μετρήστε τα υπόλοιπα: αποστάσεις, εμβαδά, γωνίες, προοπτική. Χωρίς λογαριασμό.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/img-medidas/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/img-medidas/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/img-medidas/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="IMG Μετρήσεις σε φωτογραφίες — Αποστάσεις, εμβαδά, γωνίες | AngelF">
+<meta property="og:title" content="IMG Μετρήσεις: μέτρηση αποστάσεων και εμβαδών σε φωτογραφία">
 <meta property="og:description" content="Τραβήξτε μια φωτογραφία, ορίστε κάτι γνωστού μεγέθους και μετρήστε τα υπόλοιπα: αποστάσεις, εμβαδά, γωνίες, προοπτική. Χωρίς λογαριασμό.">
 <meta property="og:url" content="https://sh909.github.io/el/img-medidas/">
 <meta property="og:image" content="https://sh909.github.io/img/img-medidas.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="IMG Μετρήσεις σε φωτογραφίες — Αποστάσεις, εμβαδά, γωνίες | AngelF">
+<meta name="twitter:title" content="IMG Μετρήσεις: μέτρηση αποστάσεων και εμβαδών σε φωτογραφία">
 <meta name="twitter:description" content="Τραβήξτε μια φωτογραφία, ορίστε κάτι γνωστού μεγέθους και μετρήστε τα υπόλοιπα: αποστάσεις, εμβαδά, γωνίες, προοπτική. Χωρίς λογαριασμό.">
 <meta name="twitter:image" content="https://sh909.github.io/img/img-medidas.png">
 <meta name="twitter:image:alt" content="IMG Μετρήσεις σε φωτογραφίες">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/el/img-medidas/#page",
    "url": "https://sh909.github.io/el/img-medidas/",
-   "name": "IMG Μετρήσεις σε φωτογραφίες — Αποστάσεις, εμβαδά, γωνίες | AngelF",
+   "name": "IMG Μετρήσεις: μέτρηση αποστάσεων και εμβαδών σε φωτογραφία",
    "description": "Τραβήξτε μια φωτογραφία, ορίστε κάτι γνωστού μεγέθους και μετρήστε τα υπόλοιπα: αποστάσεις, εμβαδά, γωνίες, προοπτική. Χωρίς λογαριασμό.",
    "inLanguage": "el",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/el/img-medidas/#crumbs"
    },
@@ -194,8 +208,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/el/">AngelF</a> › <span aria-current="page">IMG Μετρήσεις σε φωτογραφίες</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon lg" src="/img/img-medidas.png" alt="IMG Μετρήσεις σε φωτογραφίες" width="128" height="128"></picture>
-    <h1>IMG Μετρήσεις σε φωτογραφίες</h1>
-    <p class="kind">Αποστάσεις, εμβαδά, γωνίες</p>
+    <h1>IMG Μετρήσεις σε φωτογραφίες <span class="kind">Αποστάσεις, εμβαδά, γωνίες</span></h1>
     <p class="platforms">iPhone · iPad</p>
     <ul class="chips"><li>15 εργαλεία</li><li>Λειτουργεί εκτός σύνδεσης</li><li>16 γλώσσες</li></ul>
     <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">Δείτε το στο App Store</a></p>
@@ -209,7 +222,7 @@
     <h2>Λήψη</h2>
     <p class="desc">Τραβήξτε μια φωτογραφία, ορίστε κάτι γνωστού μεγέθους και μετρήστε τα υπόλοιπα: αποστάσεις, εμβαδά, γωνίες, προοπτική. Χωρίς λογαριασμό.</p>
     <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">Δείτε το στο App Store</a></p>
-    <ul class="tags"><li>#χάρακας</li><li>#μέτρο</li><li>#μέτρηση</li><li>#διαστάσεις</li><li>#εμβαδόν</li><li>#γωνία</li><li>#προοπτική</li><li>#κάτοψη</li><li>#ανακαίνιση</li><li>#έπιπλα</li></ul>
+    <ul class="tags"><li>χάρακας</li><li>μέτρο</li><li>μέτρηση</li><li>διαστάσεις</li><li>εμβαδόν</li><li>γωνία</li><li>προοπτική</li><li>κάτοψη</li><li>ανακαίνιση</li><li>έπιπλα</li></ul>
   </section>
   <section class="others">
     <h2>Περισσότερες εφαρμογές</h2>

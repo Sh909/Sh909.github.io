@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Studiario — Studuj PDF s poznámkami | AngelF</title>
+<title>Studiario: studium, zvýrazňování a poznámky v PDF na iPadu a iPhonu</title>
 <meta name="description" content="Zvýrazňuj PDF, piš poznámky na plátno propojené s každou stránkou, řeš rovnice a opakuj s chytrými kartičkami. Bez účtu a reklam: vše zůstává ve tvém zařízení.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/studiario/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/studiario/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/studiario/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="Studiario — Studuj PDF s poznámkami | AngelF">
+<meta property="og:title" content="Studiario: studium, zvýrazňování a poznámky v PDF na iPadu a iPhonu">
 <meta property="og:description" content="Zvýrazňuj PDF, piš poznámky na plátno propojené s každou stránkou, řeš rovnice a opakuj s chytrými kartičkami. Bez účtu a reklam: vše zůstává ve tvém zařízení.">
 <meta property="og:url" content="https://sh909.github.io/cs/studiario/">
 <meta property="og:image" content="https://sh909.github.io/img/studiario.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Studiario — Studuj PDF s poznámkami | AngelF">
+<meta name="twitter:title" content="Studiario: studium, zvýrazňování a poznámky v PDF na iPadu a iPhonu">
 <meta name="twitter:description" content="Zvýrazňuj PDF, piš poznámky na plátno propojené s každou stránkou, řeš rovnice a opakuj s chytrými kartičkami. Bez účtu a reklam: vše zůstává ve tvém zařízení.">
 <meta name="twitter:image" content="https://sh909.github.io/img/studiario.png">
 <meta name="twitter:image:alt" content="Studiario">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/cs/studiario/#page",
    "url": "https://sh909.github.io/cs/studiario/",
-   "name": "Studiario — Studuj PDF s poznámkami | AngelF",
+   "name": "Studiario: studium, zvýrazňování a poznámky v PDF na iPadu a iPhonu",
    "description": "Zvýrazňuj PDF, piš poznámky na plátno propojené s každou stránkou, řeš rovnice a opakuj s chytrými kartičkami. Bez účtu a reklam: vše zůstává ve tvém zařízení.",
    "inLanguage": "cs",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/cs/studiario/#crumbs"
    },
@@ -184,8 +198,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/cs/">AngelF</a> › <span aria-current="page">Studiario</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon lg" src="/img/studiario.png" alt="Studiario" width="128" height="128"></picture>
-    <h1>Studiario</h1>
-    <p class="kind">Studuj PDF s poznámkami</p>
+    <h1>Studiario <span class="kind">Studium, zvýrazňování a poznámky v PDF na iPadu a iPhonu</span></h1>
     <p class="platforms">iPhone · iPad</p>
     <ul class="chips"><li class="hot">Veřejná beta v TestFlightu</li><li>Bez účtu</li><li>Jazyky: 15</li><li>iOS 17+</li></ul>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Připojit se k betě</a></p>
@@ -200,7 +213,7 @@
     <h2>Stáhnout</h2>
     <p class="desc">Zvýrazňuj PDF, piš poznámky na plátno propojené s každou stránkou, řeš rovnice a opakuj s chytrými kartičkami. Bez účtu a reklam: vše zůstává ve tvém zařízení.</p>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Připojit se k betě</a></p>
-    <ul class="tags"><li>#poznámky</li><li>#studium</li><li>#zvýrazňovač</li><li>#kartičky</li><li>#anotace</li><li>#epub</li><li>#matematika</li><li>#rovnice</li><li>#sešit</li><li>#zkouška</li><li>#maturita</li><li>#tužka</li></ul>
+    <ul class="tags"><li>poznámky</li><li>studium</li><li>zvýrazňovač</li><li>kartičky</li><li>anotace</li><li>epub</li><li>matematika</li><li>rovnice</li><li>sešit</li><li>zkouška</li><li>maturita</li><li>tužka</li></ul>
   </section>
   <section class="others">
     <h2>Další aplikace</h2>

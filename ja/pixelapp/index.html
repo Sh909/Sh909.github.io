@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PixelApp — ドット絵とスプライトアニメーションのエディタ | AngelF</title>
+<title>PixelApp：ドット絵エディタ（Windows・Linux・Android）</title>
 <meta name="description" content="ゲームのスプライト、タイル、背景などを作るピクセルアート＆アニメーションエディタ。プログラムのツールを代わりに操作できるAIチャット（MCP）付き。">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/pixelapp/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/pixelapp/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/pixelapp/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="PixelApp — ドット絵とスプライトアニメーションのエディタ | AngelF">
+<meta property="og:title" content="PixelApp：ドット絵エディタ（Windows・Linux・Android）">
 <meta property="og:description" content="ゲームのスプライト、タイル、背景などを作るピクセルアート＆アニメーションエディタ。プログラムのツールを代わりに操作できるAIチャット（MCP）付き。">
 <meta property="og:url" content="https://sh909.github.io/ja/pixelapp/">
 <meta property="og:image" content="https://sh909.github.io/img/pixelapp.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="PixelApp — ドット絵とスプライトアニメーションのエディタ | AngelF">
+<meta name="twitter:title" content="PixelApp：ドット絵エディタ（Windows・Linux・Android）">
 <meta name="twitter:description" content="ゲームのスプライト、タイル、背景などを作るピクセルアート＆アニメーションエディタ。プログラムのツールを代わりに操作できるAIチャット（MCP）付き。">
 <meta name="twitter:image" content="https://sh909.github.io/img/pixelapp.png">
 <meta name="twitter:image:alt" content="PixelApp">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/ja/pixelapp/#page",
    "url": "https://sh909.github.io/ja/pixelapp/",
-   "name": "PixelApp — ドット絵とスプライトアニメーションのエディタ | AngelF",
+   "name": "PixelApp：ドット絵エディタ（Windows・Linux・Android）",
    "description": "ゲームのスプライト、タイル、背景などを作るピクセルアート＆アニメーションエディタ。プログラムのツールを代わりに操作できるAIチャット（MCP）付き。",
    "inLanguage": "ja",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/ja/pixelapp/#crumbs"
    },
@@ -182,8 +196,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/ja/">AngelF</a> › <span aria-current="page">PixelApp</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/pixelapp.avif" type="image/avif"><img class="icon lg" src="/img/pixelapp.png" alt="PixelApp" width="128" height="128"></picture>
-    <h1>PixelApp</h1>
-    <p class="kind">ドット絵とスプライトアニメーションのエディタ</p>
+    <h1>PixelApp <span class="kind">ドット絵エディタ（Windows・Linux・Android）</span></h1>
     <p class="platforms">Windows · Linux · Android</p>
     <ul class="chips"><li>価格は自由</li><li>MCP</li><li>15言語</li></ul>
     <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Microsoft Storeから入手 ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">itch.ioでダウンロード ↗</a></p>
@@ -197,7 +210,7 @@
     <h2>ダウンロード</h2>
     <p class="desc">ゲームのスプライト、タイル、背景などを作るピクセルアート＆アニメーションエディタ。プログラムのツールを代わりに操作できるAIチャット（MCP）付き。</p>
     <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Microsoft Storeから入手 ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">itch.ioでダウンロード ↗</a></p>
-    <ul class="tags"><li>#ピクセルアート</li><li>#ドット絵</li><li>#スプライトエディタ</li><li>#アニメーション</li><li>#タイルセット</li><li>#ゲーム素材</li></ul>
+    <ul class="tags"><li>ピクセルアート</li><li>ドット絵</li><li>スプライトエディタ</li><li>アニメーション</li><li>タイルセット</li><li>ゲーム素材</li></ul>
   </section>
   <section class="others">
     <h2>その他のアプリ</h2>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Studiario — 노트와 함께 PDF로 공부하기 | AngelF</title>
+<title>Studiario: iPad·iPhone PDF 필기와 형광펜 공부 앱</title>
 <meta name="description" content="PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/studiario/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/studiario/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/studiario/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="Studiario — 노트와 함께 PDF로 공부하기 | AngelF">
+<meta property="og:title" content="Studiario: iPad·iPhone PDF 필기와 형광펜 공부 앱">
 <meta property="og:description" content="PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.">
 <meta property="og:url" content="https://sh909.github.io/ko/studiario/">
 <meta property="og:image" content="https://sh909.github.io/img/studiario.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Studiario — 노트와 함께 PDF로 공부하기 | AngelF">
+<meta name="twitter:title" content="Studiario: iPad·iPhone PDF 필기와 형광펜 공부 앱">
 <meta name="twitter:description" content="PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.">
 <meta name="twitter:image" content="https://sh909.github.io/img/studiario.png">
 <meta name="twitter:image:alt" content="Studiario">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/ko/studiario/#page",
    "url": "https://sh909.github.io/ko/studiario/",
-   "name": "Studiario — 노트와 함께 PDF로 공부하기 | AngelF",
+   "name": "Studiario: iPad·iPhone PDF 필기와 형광펜 공부 앱",
    "description": "PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.",
    "inLanguage": "ko",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/ko/studiario/#crumbs"
    },
@@ -184,8 +198,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/ko/">AngelF</a> › <span aria-current="page">Studiario</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon lg" src="/img/studiario.png" alt="Studiario" width="128" height="128"></picture>
-    <h1>Studiario</h1>
-    <p class="kind">노트와 함께 PDF로 공부하기</p>
+    <h1>Studiario <span class="kind">iPad·iPhone PDF 필기와 형광펜 공부 앱</span></h1>
     <p class="platforms">iPhone · iPad</p>
     <ul class="chips"><li class="hot">TestFlight 공개 베타</li><li>계정 불필요</li><li>15개 언어</li><li>iOS 17+</li></ul>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">베타 참여하기</a></p>
@@ -200,7 +213,7 @@
     <h2>다운로드</h2>
     <p class="desc">PDF에 형광펜을 긋고, 페이지마다 연결된 캔버스에 노트를 쓰고, 방정식을 풀고, 똑똑한 플래시카드로 복습하세요. 계정과 광고 없이 모든 데이터는 기기에 저장됩니다.</p>
     <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">베타 참여하기</a></p>
-    <ul class="tags"><li>#형광펜</li><li>#플래시카드</li><li>#암기</li><li>#필기</li><li>#EPUB</li><li>#수학</li><li>#방정식</li><li>#시험</li><li>#수능</li><li>#애플펜슬</li><li>#교과서</li><li>#문제집</li></ul>
+    <ul class="tags"><li>형광펜</li><li>플래시카드</li><li>암기</li><li>필기</li><li>EPUB</li><li>수학</li><li>방정식</li><li>시험</li><li>수능</li><li>애플펜슬</li><li>교과서</li><li>문제집</li></ul>
   </section>
   <section class="others">
     <h2>다른 앱</h2>

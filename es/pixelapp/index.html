@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PixelApp — Editor de pixel art y animación de sprites | AngelF</title>
+<title>PixelApp: editor de pixel art para Windows, Linux y Android</title>
 <meta name="description" content="Editor de pixel art y animación para sprites de videojuegos, tiles, paisajes y otros recursos. Incluye un chat con IA (MCP) que puede usar las herramientas del programa por ti.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/pixelapp/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/pixelapp/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/pixelapp/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="PixelApp — Editor de pixel art y animación de sprites | AngelF">
+<meta property="og:title" content="PixelApp: editor de pixel art para Windows, Linux y Android">
 <meta property="og:description" content="Editor de pixel art y animación para sprites de videojuegos, tiles, paisajes y otros recursos. Incluye un chat con IA (MCP) que puede usar las herramientas del programa por ti.">
 <meta property="og:url" content="https://sh909.github.io/es/pixelapp/">
 <meta property="og:image" content="https://sh909.github.io/img/pixelapp.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="PixelApp — Editor de pixel art y animación de sprites | AngelF">
+<meta name="twitter:title" content="PixelApp: editor de pixel art para Windows, Linux y Android">
 <meta name="twitter:description" content="Editor de pixel art y animación para sprites de videojuegos, tiles, paisajes y otros recursos. Incluye un chat con IA (MCP) que puede usar las herramientas del programa por ti.">
 <meta name="twitter:image" content="https://sh909.github.io/img/pixelapp.png">
 <meta name="twitter:image:alt" content="PixelApp">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/es/pixelapp/#page",
    "url": "https://sh909.github.io/es/pixelapp/",
-   "name": "PixelApp — Editor de pixel art y animación de sprites | AngelF",
+   "name": "PixelApp: editor de pixel art para Windows, Linux y Android",
    "description": "Editor de pixel art y animación para sprites de videojuegos, tiles, paisajes y otros recursos. Incluye un chat con IA (MCP) que puede usar las herramientas del programa por ti.",
    "inLanguage": "es",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/es/pixelapp/#crumbs"
    },
@@ -182,8 +196,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/es/">AngelF</a> › <span aria-current="page">PixelApp</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/pixelapp.avif" type="image/avif"><img class="icon lg" src="/img/pixelapp.png" alt="PixelApp" width="128" height="128"></picture>
-    <h1>PixelApp</h1>
-    <p class="kind">Editor de pixel art y animación de sprites</p>
+    <h1>PixelApp <span class="kind">Editor de pixel art para Windows, Linux y Android</span></h1>
     <p class="platforms">Windows · Linux · Android</p>
     <ul class="chips"><li>Paga lo que quieras</li><li>MCP</li><li>15 idiomas</li></ul>
     <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Obtener en Microsoft Store ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">Descargar en itch.io ↗</a></p>
@@ -197,7 +210,7 @@
     <h2>Descarga</h2>
     <p class="desc">Editor de pixel art y animación para sprites de videojuegos, tiles, paisajes y otros recursos. Incluye un chat con IA (MCP) que puede usar las herramientas del programa por ti.</p>
     <p class="links"><a class="btn" href="https://apps.microsoft.com/detail/9p7pl4x7h52p" target="_blank" rel="noopener">Obtener en Microsoft Store ↗</a> <a class="btn alt" href="https://angel909sh.itch.io/pixelapp" target="_blank" rel="noopener">Descargar en itch.io ↗</a></p>
-    <ul class="tags"><li>#pixelart</li><li>#editordesprites</li><li>#animación</li><li>#tileset</li><li>#recursosparajuegos</li><li>#videojuegosindie</li></ul>
+    <ul class="tags"><li>pixel art</li><li>editor de sprites</li><li>animación</li><li>tileset</li><li>recursos para juegos</li><li>videojuegos indie</li></ul>
   </section>
   <section class="others">
     <h2>Más apps</h2>

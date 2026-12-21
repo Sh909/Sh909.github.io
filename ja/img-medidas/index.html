@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IMG 寸法 - 写真で測る — 距離・面積・角度・遠近を計測 | AngelF</title>
+<title>IMG 寸法：写真で長さ・面積・角度を測るアプリ</title>
 <meta name="description" content="写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/img-medidas/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/img-medidas/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/img-medidas/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="IMG 寸法 - 写真で測る — 距離・面積・角度・遠近を計測 | AngelF">
+<meta property="og:title" content="IMG 寸法：写真で長さ・面積・角度を測るアプリ">
 <meta property="og:description" content="写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。">
 <meta property="og:url" content="https://sh909.github.io/ja/img-medidas/">
 <meta property="og:image" content="https://sh909.github.io/img/img-medidas.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="IMG 寸法 - 写真で測る — 距離・面積・角度・遠近を計測 | AngelF">
+<meta name="twitter:title" content="IMG 寸法：写真で長さ・面積・角度を測るアプリ">
 <meta name="twitter:description" content="写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。">
 <meta name="twitter:image" content="https://sh909.github.io/img/img-medidas.png">
 <meta name="twitter:image:alt" content="IMG 寸法 - 写真で測る">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/ja/img-medidas/#page",
    "url": "https://sh909.github.io/ja/img-medidas/",
-   "name": "IMG 寸法 - 写真で測る — 距離・面積・角度・遠近を計測 | AngelF",
+   "name": "IMG 寸法：写真で長さ・面積・角度を測るアプリ",
    "description": "写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。",
    "inLanguage": "ja",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/ja/img-medidas/#crumbs"
    },
@@ -194,8 +208,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/ja/">AngelF</a> › <span aria-current="page">IMG 寸法 - 写真で測る</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon lg" src="/img/img-medidas.png" alt="IMG 寸法 - 写真で測る" width="128" height="128"></picture>
-    <h1>IMG 寸法 - 写真で測る</h1>
-    <p class="kind">距離・面積・角度・遠近を計測</p>
+    <h1>IMG 寸法 - 写真で測る <span class="kind">距離・面積・角度・遠近を計測</span></h1>
     <p class="platforms">iPhone · iPad</p>
     <ul class="chips"><li>15種類のツール</li><li>オフラインで使える</li><li>16言語</li></ul>
     <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">App Storeで見る</a></p>
@@ -209,7 +222,7 @@
     <h2>ダウンロード</h2>
     <p class="desc">写真を撮って、大きさの分かるものを基準にすれば、残りはすべて測れます。距離、面積、角度、遠近補正に対応。アカウント不要、オフラインで動作。</p>
     <p class="links"><a class="btn" href="https://apps.apple.com/app/id6837045210">App Storeで見る</a></p>
-    <ul class="tags"><li>#定規</li><li>#メジャー</li><li>#採寸</li><li>#計測</li><li>#寸法</li><li>#面積</li><li>#角度</li><li>#遠近</li><li>#間取り</li><li>#リフォーム</li><li>#DIY</li><li>#家具</li></ul>
+    <ul class="tags"><li>定規</li><li>メジャー</li><li>採寸</li><li>計測</li><li>寸法</li><li>面積</li><li>角度</li><li>遠近</li><li>間取り</li><li>リフォーム</li><li>DIY</li><li>家具</li></ul>
   </section>
   <section class="others">
     <h2>その他のアプリ</h2>

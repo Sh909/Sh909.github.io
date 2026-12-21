@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PhoneVision — iPhone camera and live studio for the Mac | AngelF</title>
+<title>PhoneVision: use your iPhone as a webcam for Mac</title>
 <meta name="description" content="Use your iPhone as a camera for your Mac, with a small live studio: scenes, screen capture, overlays, chroma key, audio mixer, virtual webcam and streaming to YouTube or Twitch.">
 <meta name="author" content="AngelF">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -26,9 +26,23 @@
 <link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/phonevision/">
 <link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/phonevision/">
 <link rel="alternate" hreflang="x-default" href="https://sh909.github.io/phonevision/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
-<meta property="og:title" content="PhoneVision — iPhone camera and live studio for the Mac | AngelF">
+<meta property="og:title" content="PhoneVision: use your iPhone as a webcam for Mac">
 <meta property="og:description" content="Use your iPhone as a camera for your Mac, with a small live studio: scenes, screen capture, overlays, chroma key, audio mixer, virtual webcam and streaming to YouTube or Twitch.">
 <meta property="og:url" content="https://sh909.github.io/phonevision/">
 <meta property="og:image" content="https://sh909.github.io/img/phonevision.png">
@@ -53,7 +67,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="PhoneVision — iPhone camera and live studio for the Mac | AngelF">
+<meta name="twitter:title" content="PhoneVision: use your iPhone as a webcam for Mac">
 <meta name="twitter:description" content="Use your iPhone as a camera for your Mac, with a small live studio: scenes, screen capture, overlays, chroma key, audio mixer, virtual webcam and streaming to YouTube or Twitch.">
 <meta name="twitter:image" content="https://sh909.github.io/img/phonevision.png">
 <meta name="twitter:image:alt" content="PhoneVision">
@@ -75,7 +89,7 @@
    "@type": "WebPage",
    "@id": "https://sh909.github.io/phonevision/#page",
    "url": "https://sh909.github.io/phonevision/",
-   "name": "PhoneVision — iPhone camera and live studio for the Mac | AngelF",
+   "name": "PhoneVision: use your iPhone as a webcam for Mac",
    "description": "Use your iPhone as a camera for your Mac, with a small live studio: scenes, screen capture, overlays, chroma key, audio mixer, virtual webcam and streaming to YouTube or Twitch.",
    "inLanguage": "en",
    "isPartOf": {
@@ -87,7 +101,7 @@
    "author": {
     "@id": "https://sh909.github.io/#me"
    },
-   "dateModified": "2026-12-17",
+   "dateModified": "2026-12-20",
    "breadcrumb": {
     "@id": "https://sh909.github.io/phonevision/#crumbs"
    },
@@ -178,8 +192,7 @@
   <nav class="crumbs" aria-label="breadcrumb"><a href="/">AngelF</a> › <span aria-current="page">PhoneVision</span></nav>
   <header class="app-hero">
     <picture><source srcset="/img/phonevision.avif" type="image/avif"><img class="icon lg" src="/img/phonevision.png" alt="PhoneVision" width="128" height="128"></picture>
-    <h1>PhoneVision</h1>
-    <p class="kind">iPhone camera and live studio for the Mac</p>
+    <h1>PhoneVision <span class="kind">Use your iPhone as a webcam for Mac</span></h1>
     <p class="platforms">iPhone · Mac</p>
     <ul class="chips"><li>Open source</li><li>15 languages</li><li>iOS 27 · macOS 27</li></ul>
     <p class="links"><a class="btn" href="https://github.com/Sh909/PhoneVision" target="_blank" rel="noopener">Code on GitHub ↗</a></p>
@@ -193,7 +206,7 @@
     <h2>Download</h2>
     <p class="desc">Use your iPhone as a camera for your Mac, with a small live studio: scenes, screen capture, overlays, chroma key, audio mixer, virtual webcam and streaming to YouTube or Twitch.</p>
     <p class="links"><a class="btn" href="https://github.com/Sh909/PhoneVision" target="_blank" rel="noopener">Code on GitHub ↗</a></p>
-    <ul class="tags"><li>#iPhonewebcam</li><li>#Maccamera</li><li>#livestreaming</li><li>#virtualwebcam</li><li>#OBS</li><li>#screenrecording</li><li>#chromakey</li><li>#livestudio</li></ul>
+    <ul class="tags"><li>iPhone webcam</li><li>Mac camera</li><li>live streaming</li><li>virtual webcam</li><li>OBS</li><li>screen recording</li><li>chroma key</li><li>live studio</li></ul>
   </section>
   <section class="others">
     <h2>More apps</h2>

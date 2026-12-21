@@ -9,6 +9,7 @@ import re
 from html import escape
 from pathlib import Path
 from content import LANGS, NATIVE, LOCALE, STUDIARIO_RU, T
+from seo import SEO
 from app_texts import UI, PIXEL, SVG, PV, STUDIARIO_RU_DESC
 
 SITE = "https://sh909.github.io"
@@ -26,12 +27,16 @@ ITCH = "https://angel909sh.itch.io"
 GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
 EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otra pestaña
-UPDATED = "2026-12-17"
+UPDATED = "2026-12-20"
+PRIVACY_UPDATED = "2026-12-17"  # las páginas de privacidad, que no salen de aquí
 ORDER = ["studiario", "img", "phonevision", "pixel", "svg"]
 SLUG = {"studiario": "studiario", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
 _verify = ROOT / "tools/google-site-verification.txt"
 VERIFY = (f'\n<meta name="google-site-verification" content="{_verify.read_text().strip()}">'
           if _verify.exists() and _verify.read_text().strip() else "")
+# Detección de idioma: solo actúa en las páginas en inglés (x-default) y sin «#sección». Respeta el idioma que
+# el visitante elija en el menú. Los demás idiomas no redirigen nunca, para que enlaces y buscadores lleguen a cada uno.
+LANG_JS = (ROOT / "tools/lang.js").read_text().strip()
 SPECULATION = ('{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.pdf"}}, '
                '{"not": {"selector_matches": "[target=_blank]"}}]}, "eagerness": "moderate"}]}')
 
@@ -127,7 +132,7 @@ def chips(items, hot=None):
 
 
 def tags(items):
-    return "".join(f"<li>#{escape(i.replace(' ', ''))}</li>" for i in items)
+    return "".join(f"<li>{escape(i)}</li>" for i in items)
 
 
 def buttons(a):
@@ -186,6 +191,7 @@ def head(lang, app, title, desc, image, image_w, image_h, image_type, image_alt,
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">{VERIFY}
 <link rel="canonical" href="{url(lang, app)}">
 {alternates}
+<script>{LANG_JS}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AngelF">
 <meta property="og:title" content="{escape(title)}">
@@ -288,9 +294,10 @@ def card(app, lang):
 
 def home(lang):
     t = T[lang]
+    title, desc = f"{SEO[lang]['home']} | AngelF", SEO[lang]["desc"]
     apps = [app_ld(app, lang, info(app, lang)) for app in ORDER]
-    ld = [{"@type": "WebPage", "@id": url(lang) + "#page", "url": url(lang), "name": t["title"],
-           "description": t["description"], "inLanguage": lang, "isPartOf": {"@id": f"{SITE}/#site"}, "about": ME,
+    ld = [{"@type": "WebPage", "@id": url(lang) + "#page", "url": url(lang), "name": title,
+           "description": desc, "inLanguage": lang, "isPartOf": {"@id": f"{SITE}/#site"}, "about": ME,
            "primaryImageOfPage": {"@type": "ImageObject", "url": f"{SITE}/img/og.jpg", "width": 1200, "height": 630},
            "dateModified": UPDATED},
           person_node(),
@@ -298,7 +305,7 @@ def home(lang):
            "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": a} for i, a in enumerate(apps)]}]
     if lang == "en":
         ld.insert(0, site_node())  # Nombre del sitio en Google: solo cuenta en la portada raíz.
-    return head(lang, None, t["title"], t["description"], "og.jpg", 1200, 630, "image/jpeg", t["title"],
+    return head(lang, None, title, desc, "og.jpg", 1200, 630, "image/jpeg", title,
                 "summary_large_image", ld) + f"""<header class="hero">
   <picture class="hero-bg">
     <source type="image/avif" srcset="/img/banner-800.avif 800w, /img/banner-1600.avif 1600w, /img/banner-2048.avif 2048w" sizes="100vw">
@@ -306,7 +313,7 @@ def home(lang):
   </picture>
   <div class="hero-in">
     {pic("avatar", "AngelF", 128, "avatar", lazy=False)}
-    <h1>AngelF</h1>
+    <h1>AngelF <span class="tagline">{escape(SEO[lang]["home"])}</span></h1>
     <p class="lead">{escape(t["lead"])}</p>
     <p class="hero-links"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a></p>
   </div>
@@ -336,7 +343,10 @@ def home(lang):
 def app_page(app, lang):
     t, u, a = T[lang], UI[lang], info(app, lang)
     body, intro, features = describe(a["desc"])
-    title = f"{a['name']} — {a['subtitle']} | AngelF"
+    phrase = SEO[lang][app]
+    sep = "：" if lang == "ja" else " : " if lang == "fr" else ": "
+    title = phrase if app == "img" else f"{a['name']}{sep}{phrase}"
+    tagline = a["subtitle"] if app == "img" else phrase[0].upper() + phrase[1:] if not phrase.startswith("iP") else phrase
     ld = [{"@type": "WebPage", "@id": url(lang, app) + "#page", "url": url(lang, app), "name": title,
            "description": a["promo"], "inLanguage": lang, "isPartOf": {"@id": f"{SITE}/#site"},
            "about": {"@id": url(lang, app) + "#app"}, "author": ME, "dateModified": UPDATED,
@@ -358,8 +368,7 @@ def app_page(app, lang):
   <nav class="crumbs" aria-label="breadcrumb"><a href="{path(lang)}">AngelF</a> › <span aria-current="page">{escape(a["name"])}</span></nav>
   <header class="app-hero">
     {pic(a["icon"], a["name"], 128, "icon lg", lazy=False)}
-    <h1>{escape(a["name"])}</h1>
-    <p class="kind">{escape(a["subtitle"])}</p>
+    <h1>{escape(a["name"])} <span class="kind">{escape(tagline)}</span></h1>
     <p class="platforms">{a["platforms"]}</p>
     <ul class="chips">{chips(a["chips"], a["hot"])}</ul>
     <p class="links">{buttons(a)}</p>""" + (f'\n    <p class="more">{more}</p>' if more else "") + f"""
@@ -392,7 +401,7 @@ def sitemap():
     st_alt = (f'\n    <xhtml:link rel="alternate" hreflang="en" href="{SITE}/studiario/privacy.html"/>'
               f'\n    <xhtml:link rel="alternate" hreflang="es" href="{SITE}/studiario/privacidad.html"/>')
     for p in ("privacy.html", "privacidad.html"):
-        entries.append(f"  <url>\n    <loc>{SITE}/studiario/{p}</loc>\n    <lastmod>{UPDATED}</lastmod>{st_alt}\n  </url>")
+        entries.append(f"  <url>\n    <loc>{SITE}/studiario/{p}</loc>\n    <lastmod>{PRIVACY_UPDATED}</lastmod>{st_alt}\n  </url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(entries) + "\n</urlset>\n")
