@@ -221,7 +221,7 @@ def head(lang, app, title, desc, image, image_w, image_h, image_type, image_alt,
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
 <meta name="application-name" content="AngelF">
 <meta name="apple-mobile-web-app-title" content="AngelF">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
