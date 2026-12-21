@@ -280,7 +280,9 @@ def person_node():
 def card(app, lang):
     a, u = info(app, lang), UI[lang]
     kind = f'\n        <p class="kind">{escape(a["subtitle"])}</p>' if app in ("studiario", "img", "phonevision") else ""
-    more = f'<a href="{path(lang, app)}">{escape(u["learn_more"])} ›</a>' + more_links(a)
+    # El enlace nombra la app: Google pide textos de enlace que se entiendan por sí solos.
+    sep, short = {"ja": "：", "fr": " : "}.get(lang, ": "), SEO[lang][app].split(" | ")[1]
+    more = f'<a href="{path(lang, app)}">{escape(u["learn_more"] + sep + short)} ›</a>' + more_links(a)
     return f"""      <article class="card" id="{SLUG[app]}">
         <a class="card-head" href="{path(lang, app)}">{pic(a["icon"], a["name"], 96)}
         <h3>{escape(a["name"])}</h3></a>{kind}
