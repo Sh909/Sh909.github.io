@@ -29,7 +29,7 @@ GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
 EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otra pestaña
 UPDATED = "2026-12-20"
-PRIVACY_UPDATED = "2026-12-19"  # las páginas de privacidad, que no salen de aquí
+PRIVACY_UPDATED = "2026-12-20"  # las páginas de privacidad: las escribe make_privacy.py, en el proyecto de Studiario
 ORDER = ["studiario", "img", "phonevision", "pixel", "svg"]
 SLUG = {"studiario": "studiario", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
 _verify = ROOT / "tools/google-site-verification.txt"
@@ -53,6 +53,12 @@ def url(lang, app=None):
     return SITE + path(lang, app)
 
 
+def privacy_page(lang):
+    """Política de privacidad de Studiario: en los 15 idiomas de la app (en ruso, la inglesa)."""
+    return {"en": "studiario/privacy.html", "ru": "studiario/privacy.html",
+            "es": "studiario/privacidad.html"}.get(lang, f"{lang}/studiario/privacy.html")
+
+
 def out_file(lang, app=None):
     return ROOT / path(lang, app).lstrip("/") / "index.html"
 
@@ -74,7 +80,7 @@ def info(app, lang):
     t, u = T[lang], UI[lang]
     if app == "studiario":
         s = store(app, lang)
-        privacy = "/studiario/privacidad.html" if lang == "es" else "/studiario/privacy.html"
+        privacy = "/" + privacy_page(lang)
         return dict(
             name=s["name"], subtitle=s["subtitle"], promo=s["promo"], keywords=kw(s["keywords"], 12),
             desc=s["description"], icon="studiario", platforms="iPhone · iPad", type="MobileApplication",
@@ -410,10 +416,10 @@ def sitemap():
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l, app)}"/>' for l in LANGS)
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url("en", app)}"/>'
         entries += [f"  <url>\n    <loc>{url(l, app)}</loc>\n    <lastmod>{UPDATED}</lastmod>{alts}\n  </url>" for l in LANGS]
-    st_alt = (f'\n    <xhtml:link rel="alternate" hreflang="en" href="{SITE}/studiario/privacy.html"/>'
-              f'\n    <xhtml:link rel="alternate" hreflang="es" href="{SITE}/studiario/privacidad.html"/>')
-    for p in ("privacy.html", "privacidad.html"):
-        entries.append(f"  <url>\n    <loc>{SITE}/studiario/{p}</loc>\n    <lastmod>{PRIVACY_UPDATED}</lastmod>{st_alt}\n  </url>")
+    langs = [l for l in LANGS if l != "ru"]
+    alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}/{privacy_page(l)}"/>'
+                   for h, l in [(l, l) for l in langs] + [("x-default", "en")])
+    entries += [f"  <url>\n    <loc>{SITE}/{privacy_page(l)}</loc>\n    <lastmod>{PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in langs]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(entries) + "\n</urlset>\n")
