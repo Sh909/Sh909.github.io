@@ -9,6 +9,7 @@ import re
 from html import escape
 from pathlib import Path
 from content import LANGS, NATIVE, LOCALE, STUDIARIO_RU, T
+from faq import FAQ
 from seo import SEO
 from app_texts import UI, PIXEL, SVG, PV, STUDIARIO_RU_DESC
 
@@ -87,7 +88,7 @@ def info(app, lang):
         return dict(
             name=s["name"], subtitle=s["subtitle"], promo=s["promo"], keywords=kw(s["keywords"], 12),
             desc=s["description"], icon="img-medidas", platforms="iPhone · iPad", type="MobileApplication",
-            os="iOS, iPadOS", category="UtilitiesApplication",
+            os="iOS 27.2, iPadOS 27.2", category="UtilitiesApplication",
             chips=[t["tools15"], t["offline"], t["languages_n"].format(n=16)], hot=None,
             buttons=[(t["appstore"], IMG_STORE, False, "btn")], more=[],
             ld={"alternateName": [s["subtitle"], "IMG Measures"], "installUrl": IMG_STORE, "sameAs": [IMG_STORE]})
@@ -176,7 +177,7 @@ def lang_links(lang, app=None):
                    + f">{NATIVE[l]}</a></li>" for l in LANGS)
 
 
-def head(lang, app, title, desc, image, image_w, image_h, image_type, image_alt, card, ld):
+def head(lang, app, title, desc, image, image_w, image_h, image_type, image_alt, card, ld, extra=""):
     alternates = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, app)}">' for l in LANGS)
     alternates += f'\n<link rel="alternate" hreflang="x-default" href="{url("en", app)}">'
     alt_locales = "\n".join(f'<meta property="og:locale:alternate" content="{LOCALE[l]}">' for l in LANGS if l != lang)
@@ -209,7 +210,7 @@ def head(lang, app, title, desc, image, image_w, image_h, image_type, image_alt,
 <meta name="twitter:description" content="{escape(desc)}">
 <meta name="twitter:image" content="{SITE}/img/{image}">
 <meta name="twitter:image:alt" content="{escape(image_alt)}">
-<meta name="color-scheme" content="light dark">
+{extra}<meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
 <meta name="application-name" content="AngelF">
@@ -344,14 +345,19 @@ def app_page(app, lang):
     t, u, a = T[lang], UI[lang], info(app, lang)
     body, intro, features = describe(a["desc"])
     phrase = SEO[lang][app]
-    sep = "：" if lang == "ja" else " : " if lang == "fr" else ": "
-    title = phrase if app == "img" else f"{a['name']}{sep}{phrase}"
-    tagline = a["subtitle"] if app == "img" else phrase[0].upper() + phrase[1:] if not phrase.startswith("iP") else phrase
+    size = 256 if app == "phonevision" else 512  # píxeles del PNG de img/
+    desc = SEO[lang][f"{app}_desc"]
+    alt = f"{a['name']}: {a['subtitle']}"
+    # Safari en iPhone y iPad muestra arriba el icono de la app y el botón para abrir la App Store.
+    banner = f'<meta name="apple-itunes-app" content="app-id={IMG_STORE.rsplit("id", 1)[1]}">\n' if app == "img" else ""
+    faq = "".join(f"<h3>{escape(q)}</h3><p>{escape(x)}</p>" for q, x in FAQ[lang][app])
+    title = SEO[lang][app]
+    tagline = a["subtitle"] if app == "img" else title.split(" | ")[0]
     ld = [{"@type": "WebPage", "@id": url(lang, app) + "#page", "url": url(lang, app), "name": title,
-           "description": a["promo"], "inLanguage": lang, "isPartOf": {"@id": f"{SITE}/#site"},
+           "description": desc, "inLanguage": lang, "isPartOf": {"@id": f"{SITE}/#site"},
            "about": {"@id": url(lang, app) + "#app"}, "author": ME, "dateModified": UPDATED,
            "breadcrumb": {"@id": url(lang, app) + "#crumbs"},
-           "primaryImageOfPage": {"@type": "ImageObject", "url": f"{SITE}/img/{a['icon']}.png", "width": 256, "height": 256}},
+           "primaryImageOfPage": {"@type": "ImageObject", "url": f"{SITE}/img/{a['icon']}.png", "width": size, "height": size}},
           {"@type": "BreadcrumbList", "@id": url(lang, app) + "#crumbs", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "AngelF", "item": url(lang)},
               {"@type": "ListItem", "position": 2, "name": a["name"], "item": url(lang, app)}]},
@@ -364,10 +370,10 @@ def app_page(app, lang):
     guide = ('<a href="/studiario/Studiario%20User%20Guide.pdf">User guide (PDF) ›</a>'
              if (app, lang) == ("studiario", "en") else "")
     more = more_links(a) + guide
-    return head(lang, app, title, a["promo"], f"{a['icon']}.png", 256, 256, "image/png", a["name"], "summary", ld) + f"""<main class="app">
+    return head(lang, app, title, desc, f"{a['icon']}.png", size, size, "image/png", alt, "summary", ld, banner) + f"""<main class="app">
   <nav class="crumbs" aria-label="breadcrumb"><a href="{path(lang)}">AngelF</a> › <span aria-current="page">{escape(a["name"])}</span></nav>
   <header class="app-hero">
-    {pic(a["icon"], a["name"], 128, "icon lg", lazy=False)}
+    {pic(a["icon"], alt, 128, "icon lg", lazy=False)}
     <h1>{escape(a["name"])} <span class="kind">{escape(tagline)}</span></h1>
     <p class="platforms">{a["platforms"]}</p>
     <ul class="chips">{chips(a["chips"], a["hot"])}</ul>
@@ -376,6 +382,10 @@ def app_page(app, lang):
   <article class="about">
 {body}
   </article>
+  <section class="faq">
+    <h2>{escape(FAQ[lang]["h"])}</h2>
+    {faq}
+  </section>
   <section class="get">
     <h2>{escape(u["get"])}</h2>
     <p class="desc">{escape(a["promo"])}</p>
