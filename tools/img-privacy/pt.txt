@@ -1,0 +1,34 @@
+IMG Medidas — Política de privacidade (Para iPhone e iPad)
+Última atualização: 23 de dezembro de 2026
+
+Resumo
+O IMG Medidas não recolhe, não guarda em servidores, não partilha nem vende quaisquer dados pessoais. As suas fotos e medidas não são enviadas ao programador nem a mais ninguém, a não ser que as partilhe. A app não inclui publicidade, análises nem serviços de rastreio e só usa a internet para comunicar com a App Store.
+
+Dados no seu dispositivo
+As fotos que tira ou importa, as suas medidas, pastas e definições são guardadas apenas no armazenamento próprio da app no seu iPhone ou iPad. Dos metadados da foto, a app só lê a orientação, para mostrar a imagem direita, e, quando uma foto importada não tem um nome útil, a data em que foi tirada, para dar nome ao ficheiro. Não lê a localização nem quaisquer outros metadados.
+
+Permissões
+- Câmara: a app pede acesso à câmara apenas para tirar fotos dentro da app.
+- Fotos: são importadas com o seletor de fotos do sistema, por isso a app só recebe as fotos que escolher e não precisa de acesso à sua fototeca.
+- Adicionar a Fotos: só é pedido quando guarda uma foto com medidas na app Fotos; a app adiciona a foto sem ler a sua fototeca. Se já deu ao IMG Medidas acesso total a Fotos, este só é usado para encontrar ou criar o álbum “IMG_Measures”. Pode alterar estas permissões a qualquer momento na app Definições.
+
+Exportar e partilhar
+As fotos só são guardadas na app Fotos, os PDF só são guardados no Ficheiros e os ficheiros só são partilhados com outras apps através do menu Partilhar quando o decide. A partir daí, são tratados pela app ou serviço que escolher, segundo a respetiva política de privacidade.
+
+Teste grátis e compra (a partir da versão 1.1)
+A Apple gere o teste grátis e a compra com a sua conta Apple, segundo a sua própria política de privacidade. A app só comunica com a App Store para mostrar o preço, iniciar o teste, fazer ou restaurar a compra e verificar o que já obteve. A Apple indica à app que compras da app tem, a data em que iniciou o teste e a versão com que obteve a app pela primeira vez. A app usa estes dados apenas no seu dispositivo, para saber se está desbloqueada. Não recebe o seu nome, o seu e-mail nem os seus dados de pagamento.
+
+Cópias de segurança
+Se a cópia de segurança em iCloud ou no computador estiver ativada, as fotos, medidas e pastas da app podem ser incluídas nessa cópia e restauradas num novo dispositivo. Este processo é gerido pela Apple; pode desativá-lo na app Definições.
+
+Apagar os seus dados
+Pode apagar fotos, medidas e pastas na app a qualquer momento. O que apaga fica 30 dias no lixo da app, no seu dispositivo; pode esvaziá-lo antes. Ao apagar a app do seu iPhone ou iPad, tudo o que guardou no dispositivo é eliminado.
+
+Menores
+A app não recolhe dados pessoais de ninguém, incluindo menores.
+
+Alterações
+Se esta política mudar, a nova versão será publicada nesta página com a data atualizada.
+
+Contacto
+Ángel Fernández · angelfernandez94.af@gmail.com

@@ -3,7 +3,9 @@
   /<app>/           página de la app (inglés)  /<código>/<app>/        página de la app en otro idioma
 Uso: python3 tools/build.py   (después de cambiar tools/content.py, tools/app_texts.py o tools/apps.json).
 La página inglesa de Studiario (/studiario/) es también la web de soporte: su parte de preguntas,
-contacto, privacidad y guía sale de tools/studiario-support.en.html, que se edita a mano."""
+contacto, privacidad y guía sale de tools/studiario-support.en.html, que se edita a mano.
+La política de privacidad de IMG Medidas (/img-medidas/privacy.html y /<código>/img-medidas/privacy.html)
+sale de tools/img-privacy/<código>.txt: ahí se cambian el texto y su fecha."""
 import json
 import re
 from html import escape
@@ -30,6 +32,7 @@ CONTACT = "/studiario/#contact"
 EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otra pestaña
 UPDATED = "2026-12-20"
 PRIVACY_UPDATED = "2026-12-20"  # las páginas de privacidad: las escribe make_privacy.py, en el proyecto de Studiario
+IMG_PRIVACY_UPDATED = "2026-12-23"  # sitemap; la fecha visible está en tools/img-privacy/*.txt
 ORDER = ["studiario", "img", "phonevision", "pixel", "svg"]
 SLUG = {"studiario": "studiario", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
 _verify = ROOT / "tools/google-site-verification.txt"
@@ -96,7 +99,7 @@ def info(app, lang):
             desc=s["description"], icon="img-medidas", platforms="iPhone · iPad", type="MobileApplication",
             os="iOS 27.2, iPadOS 27.2", category="UtilitiesApplication",
             chips=[t["tools15"], t["offline"], t["languages_n"].format(n=16)], hot=None,
-            buttons=[(t["appstore"], IMG_STORE, False, "btn")], more=[],
+            buttons=[(t["appstore"], IMG_STORE, False, "btn")], more=[(t["privacy"], path(lang, "img") + "privacy.html")],
             ld={"alternateName": [s["subtitle"], "IMG Measures"], "installUrl": IMG_STORE, "sameAs": [IMG_STORE]})
     if app == "phonevision":
         return dict(
@@ -408,6 +411,44 @@ def app_page(app, lang):
 """ + footer(lang, app)
 
 
+# ---------- política de privacidad de IMG Medidas
+
+IMG_PRIVACY_CSS = """body{font-family:-apple-system,system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1d1d1f}.n{font-size:.9em}.n a{margin-inline-end:1em;display:inline-block}a{color:#0b6b5e}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}.u{color:#a5a5aa}a{color:#6fd6c5}}h1{font-size:clamp(1.5em,8vw,2em);line-height:1.2;hyphens:auto;overflow-wrap:anywhere}h2{margin-top:1.6em;font-size:1.2em}li{margin:.4em 0}.u{color:#6e6e73}"""
+
+
+def img_privacy(lang):
+    """Página a partir de tools/img-privacy/<código>.txt: apartados separados por una línea en blanco, con el
+    título en la primera línea; las líneas que empiezan por «- » forman una lista."""
+    blocks = [b.split("\n") for b in (ROOT / f"tools/img-privacy/{lang}.txt").read_text().strip().split("\n\n")]
+    (heading, updated), sections = blocks[0], blocks[1:]
+    title = re.sub(r"\s*\(.*\)$", "", heading)
+    app = title.split(" — ")[0]
+    desc = re.split(r"(?<=[.。])\s*", sections[0][1])[0]
+
+    def rich(text):
+        return re.sub(r"[\w.]+@[\w.]+\w", lambda m: f'<a href="mailto:{m[0]}">{m[0]}</a>', escape(text))
+
+    def item(line):
+        label, colon, rest = re.match(r"- (.*?)( ?[:：])(.*)", line).groups()
+        return f"<li><b>{escape(label)}{colon}</b>{rich(rest)}</li>"
+
+    body = ""
+    for name, *lines in sections:
+        body += f"<h2>{escape(name)}</h2>\n"
+        items = [x for x in lines if x.startswith("- ")]
+        body += "<ul>" + "".join(map(item, items)) + "</ul>\n" if items else "".join(f"<p>{rich(x)}</p>\n" for x in lines)
+    page = {l: url(l, "img") + "privacy.html" for l in LANGS}
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{page[l]}">' for l in LANGS)
+    langs = "".join(f'<a href="{path(l, "img")}privacy.html" hreflang="{l}" lang="{l}">{NATIVE[l]}</a>' for l in LANGS if l != lang)
+    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{page[lang]}">{alts}<link rel="alternate" hreflang="x-default" href="{page["en"]}"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="AngelF"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{page[lang]}"><meta property="og:image" content="{SITE}/img/img-medidas.png"><meta property="og:locale" content="{LOCALE[lang]}"><meta name="color-scheme" content="light dark"><meta name="twitter:card" content="summary"><style>{IMG_PRIVACY_CSS}</style></head><body>
+<p class="n"><a href="{path(lang, "img")}">‹ {escape(app)}</a></p>
+<h1>{escape(title)}</h1>
+<p class="u">{escape(updated)} · iPhone · iPad</p>
+{body}<hr><p class="n">{langs}</p>
+</body></html>
+"""
+
+
 # ---------- sitemap
 
 def sitemap():
@@ -420,6 +461,9 @@ def sitemap():
     alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}/{privacy_page(l)}"/>'
                    for h, l in [(l, l) for l in langs] + [("x-default", "en")])
     entries += [f"  <url>\n    <loc>{SITE}/{privacy_page(l)}</loc>\n    <lastmod>{PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in langs]
+    alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{url(l, "img")}privacy.html"/>'
+                   for h, l in [(l, l) for l in LANGS] + [("x-default", "en")])
+    entries += [f"  <url>\n    <loc>{url(l, 'img')}privacy.html</loc>\n    <lastmod>{IMG_PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in LANGS]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(entries) + "\n</urlset>\n")
@@ -437,6 +481,8 @@ for lang in LANGS:
     for app in ORDER:
         write(out_file(lang, app), app_page(app, lang))
         n += 1
+    write(ROOT / path(lang, "img").lstrip("/") / "privacy.html", img_privacy(lang))
+    n += 1
 write(ROOT / "sitemap.xml", sitemap())
 write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n")
 print(f"{n} páginas, sitemap.xml y robots.txt")

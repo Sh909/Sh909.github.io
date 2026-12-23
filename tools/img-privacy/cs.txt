@@ -1,0 +1,34 @@
+IMG Rozměry — Zásady ochrany osobních údajů (Pro iPhone a iPad)
+Poslední aktualizace: 23. prosince 2026
+
+Shrnutí
+IMG Rozměry neshromažďuje, neukládá na servery, nesdílí ani neprodává žádné osobní údaje. Vaše fotky a rozměry se neposílají vývojáři ani nikomu jinému, pokud je sami nesdílíte. Aplikace neobsahuje reklamy, analytiku ani sledovací služby a internet používá jen ke komunikaci s App Storem.
+
+Data ve vašem zařízení
+Fotky, které pořídíte nebo importujete, vaše rozměry, složky a nastavení se ukládají jen do vlastního úložiště aplikace ve vašem iPhonu nebo iPadu. Z metadat fotky aplikace čte jen orientaci, aby obrázek zobrazila správně, a pokud importovaná fotka nemá použitelný název, datum pořízení, aby soubor pojmenovala. Polohu ani jiná metadata nečte.
+
+Oprávnění
+- Fotoaparát: aplikace žádá o přístup k fotoaparátu jen kvůli focení v aplikaci.
+- Fotky: importují se systémovým výběrem fotek, takže aplikace dostane jen fotky, které vyberete, a nepotřebuje přístup k vaší knihovně.
+- Přidání do Fotek: žádost se zobrazí jen při uložení fotky s rozměry do aplikace Fotky; aplikace fotku přidá, aniž by četla vaši knihovnu. Pokud jste aplikaci IMG Rozměry už dříve udělili plný přístup k Fotkám, používá se jen k nalezení nebo vytvoření alba „IMG_Measures“. Tato oprávnění můžete kdykoli změnit v aplikaci Nastavení.
+
+Export a sdílení
+Fotky se ukládají do aplikace Fotky, soubory PDF do aplikace Soubory a soubory se sdílejí s jinými aplikacemi přes nabídku Sdílet jen tehdy, když se tak rozhodnete. Od té chvíle s nimi nakládá zvolená aplikace nebo služba podle svých vlastních zásad ochrany soukromí.
+
+Bezplatná zkušební doba a nákup (od verze 1.1)
+Bezplatnou zkušební dobu a nákup zajišťuje Apple prostřednictvím vašeho účtu Apple podle svých vlastních zásad ochrany soukromí. Aplikace komunikuje s App Storem jen proto, aby zobrazila cenu, zahájila zkušební dobu, provedla nebo obnovila nákup a ověřila, co už máte. Apple aplikaci sdělí, které její nákupy vlastníte, kdy jste zahájili zkušební dobu a s jakou verzí jste aplikaci poprvé získali. Aplikace tyto údaje používá jen ve vašem zařízení, aby věděla, zda je odemčená. Nedostává vaše jméno, e-mail ani platební údaje.
+
+Zálohy
+Pokud máte zapnutou zálohu na iCloud nebo do počítače, mohou být fotky, rozměry a složky aplikace součástí zálohy a obnoveny v novém zařízení. Tento proces spravuje Apple; můžete ho vypnout v aplikaci Nastavení.
+
+Smazání dat
+Fotky, rozměry a složky můžete v aplikaci kdykoli smazat. To, co smažete, zůstane 30 dní v koši aplikace ve vašem zařízení; můžete ho vyprázdnit dříve. Smazáním aplikace z iPhonu nebo iPadu se odstraní vše, co v zařízení uložila.
+
+Děti
+Aplikace neshromažďuje osobní údaje od nikoho, ani od dětí.
+
+Změny
+Pokud se tyto zásady změní, nová verze bude zveřejněna na této stránce s aktualizovaným datem.
+
+Kontakt
+Ángel Fernández · angelfernandez94.af@gmail.com

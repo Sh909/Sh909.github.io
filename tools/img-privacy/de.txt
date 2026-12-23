@@ -1,0 +1,34 @@
+IMG Maße — Datenschutzerklärung (Für iPhone und iPad)
+Zuletzt aktualisiert: 23. Dezember 2026
+
+Zusammenfassung
+IMG Maße erhebt keine personenbezogenen Daten, speichert sie nicht auf Servern, gibt sie nicht weiter und verkauft sie nicht. Ihre Fotos und Maße werden weder an den Entwickler noch an andere gesendet, es sei denn, Sie teilen sie selbst. Die App enthält keine Werbung, keine Analyse- und keine Tracking-Dienste und nutzt das Internet nur, um mit dem App Store zu kommunizieren.
+
+Daten auf Ihrem Gerät
+Die Fotos, die Sie aufnehmen oder importieren, Ihre Maße, Ordner und Einstellungen werden nur im eigenen Speicher der App auf Ihrem iPhone oder iPad gespeichert. Aus den Metadaten des Fotos liest die App nur die Ausrichtung, um das Bild richtig herum anzuzeigen, und – wenn ein importiertes Foto keinen brauchbaren Namen hat – das Aufnahmedatum, um die Datei zu benennen. Standort und andere Metadaten werden nicht gelesen.
+
+Berechtigungen
+- Kamera: Die App fragt nur nach Kamerazugriff, um Fotos in der App aufzunehmen.
+- Fotos: Sie werden über die Fotoauswahl des Systems importiert, die App erhält also nur die Fotos, die Sie auswählen, und braucht keinen Zugriff auf Ihre Mediathek.
+- Zu Fotos hinzufügen: wird nur angefragt, wenn Sie ein Foto mit Maßen in der Fotos-App sichern; die App fügt das Foto hinzu, ohne Ihre Mediathek zu lesen. Wenn Sie IMG Maße bereits vollen Zugriff auf Fotos gewährt haben, wird er nur genutzt, um das Album „IMG_Measures“ zu finden oder anzulegen. Sie können diese Berechtigungen jederzeit in der App „Einstellungen“ ändern.
+
+Exportieren und Teilen
+Fotos werden nur dann in der Fotos-App gesichert, PDF-Dateien nur dann in der Dateien-App gespeichert und Dateien nur dann über das Teilen-Menü mit anderen Apps geteilt, wenn Sie das möchten. Danach werden sie von der gewählten App oder dem gewählten Dienst gemäß dessen eigener Datenschutzerklärung verarbeitet.
+
+Kostenloser Test und Kauf (ab Version 1.1)
+Apple wickelt den kostenlosen Test und den Kauf über Ihren Apple Account gemäß der eigenen Datenschutzerklärung ab. Die App kommuniziert nur mit dem App Store, um den Preis anzuzeigen, den Test zu starten, den Kauf durchzuführen oder wiederherzustellen und zu prüfen, was Sie bereits erworben haben. Apple teilt der App mit, welche ihrer Käufe Sie besitzen, wann Sie den Test gestartet haben und mit welcher Version Sie die App erstmals geladen haben. Die App nutzt diese Angaben nur auf Ihrem Gerät, um zu wissen, ob sie freigeschaltet ist. Ihren Namen, Ihre E-Mail-Adresse und Ihre Zahlungsdaten erhält sie nicht.
+
+Sicherungen
+Wenn das iCloud-Backup oder ein Backup auf Ihrem Computer aktiviert ist, können die Fotos, Maße und Ordner der App in dieses Backup aufgenommen und auf einem neuen Gerät wiederhergestellt werden. Dieser Vorgang wird von Apple verwaltet; Sie können ihn in der App „Einstellungen“ deaktivieren.
+
+Ihre Daten löschen
+Sie können Fotos, Maße und Ordner jederzeit in der App löschen. Was Sie löschen, bleibt 30 Tage im Papierkorb der App auf Ihrem Gerät; Sie können ihn vorher leeren. Wenn Sie die App von Ihrem iPhone oder iPad löschen, wird alles entfernt, was sie auf dem Gerät gespeichert hat.
+
+Kinder
+Die App erhebt von niemandem personenbezogene Daten, auch nicht von Kindern.
+
+Änderungen
+Wenn sich diese Erklärung ändert, wird die neue Fassung auf dieser Seite mit aktualisiertem Datum veröffentlicht.
+
+Kontakt
+Ángel Fernández · angelfernandez94.af@gmail.com

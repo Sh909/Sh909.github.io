@@ -1,0 +1,34 @@
+IMG Mesures — Politique de confidentialité (Pour iPhone et iPad)
+Dernière mise à jour : 23 décembre 2026
+
+En bref
+IMG Mesures ne collecte, ne stocke sur des serveurs, ne partage ni ne vend aucune donnée personnelle. Vos photos et vos mesures ne sont envoyées ni au développeur ni à qui que ce soit d'autre, sauf si vous les partagez. L'application ne contient ni publicité, ni outils d'analyse, ni services de suivi, et n'utilise internet que pour communiquer avec l'App Store.
+
+Données sur votre appareil
+Les photos que vous prenez ou importez, vos mesures, dossiers et réglages sont enregistrés uniquement dans le stockage propre de l'application sur votre iPhone ou iPad. Parmi les métadonnées de la photo, l'application ne lit que l'orientation, pour afficher l'image à l'endroit, et, lorsqu'une photo importée n'a pas de nom exploitable, sa date de prise de vue, pour nommer le fichier. Elle ne lit ni la position ni aucune autre métadonnée.
+
+Autorisations
+- Appareil photo : l'application demande l'accès à l'appareil photo uniquement pour prendre des photos dans l'application.
+- Photos : elles sont importées avec le sélecteur de photos du système, l'application ne reçoit donc que les photos que vous choisissez et n'a pas besoin d'accéder à votre photothèque.
+- Ajout à Photos : demandé uniquement lorsque vous enregistrez une photo annotée dans l'app Photos ; l'application ajoute la photo sans lire votre photothèque. Si vous avez déjà accordé à IMG Mesures l'accès complet à Photos, il sert uniquement à trouver ou créer son album « IMG_Measures ». Vous pouvez modifier ces autorisations à tout moment dans l'app Réglages.
+
+Exporter et partager
+Les photos ne sont enregistrées dans l'app Photos, les PDF dans Fichiers, et les fichiers ne sont partagés avec d'autres applications via le menu Partager que lorsque vous le décidez. Ensuite, ils sont gérés par l'application ou le service choisi, selon sa propre politique de confidentialité.
+
+Essai gratuit et achat (à partir de la version 1.1)
+Apple gère l'essai gratuit et l'achat avec votre compte Apple, selon sa propre politique de confidentialité. L'application ne communique avec l'App Store que pour afficher le prix, commencer l'essai, effectuer ou restaurer l'achat et vérifier ce que vous avez déjà obtenu. Apple indique à l'application lesquels de ses achats vous possédez, la date de début de votre essai et la version avec laquelle vous avez obtenu l'application pour la première fois. L'application utilise ces informations uniquement sur votre appareil, pour savoir si elle est débloquée. Elle ne reçoit ni votre nom, ni votre adresse e-mail, ni vos informations de paiement.
+
+Sauvegardes
+Si la sauvegarde iCloud ou la sauvegarde sur ordinateur est activée, les photos, mesures et dossiers de l'application peuvent être inclus dans cette sauvegarde et restaurés sur un nouvel appareil. Ce processus est géré par Apple ; vous pouvez le désactiver dans l'app Réglages.
+
+Supprimer vos données
+Vous pouvez supprimer à tout moment photos, mesures et dossiers dans l'application. Ce que vous supprimez reste 30 jours dans la corbeille de l'application, sur votre appareil ; vous pouvez la vider avant. Supprimer l'application de votre iPhone ou iPad efface tout ce qu'elle a enregistré sur l'appareil.
+
+Enfants
+L'application ne collecte aucune donnée personnelle, y compris auprès des enfants.
+
+Modifications
+Si cette politique change, la nouvelle version sera publiée sur cette page avec la date mise à jour.
+
+Contact
+Ángel Fernández · angelfernandez94.af@gmail.com

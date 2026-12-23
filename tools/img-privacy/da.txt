@@ -1,0 +1,34 @@
+IMG Mål — Privatlivspolitik (Til iPhone og iPad)
+Senest opdateret: 23. december 2026
+
+Kort fortalt
+IMG Mål indsamler ikke personoplysninger, gemmer dem ikke på servere, deler dem ikke og sælger dem ikke. Dine fotos og mål sendes hverken til udvikleren eller til andre, medmindre du selv deler dem. Appen indeholder ingen reklamer, analyser eller sporingstjenester og bruger kun internettet til at kontakte App Store.
+
+Data på din enhed
+De fotos, du tager eller importerer, dine mål, mapper og indstillinger gemmes kun i appens eget lager på din iPhone eller iPad. Af fotoets metadata læser appen kun retningen, så billedet vises rigtigt, og, når et importeret foto ikke har et brugbart navn, optagelsesdatoen, så filen kan navngives. Appen læser ikke placeringen eller andre metadata.
+
+Tilladelser
+- Kamera: appen beder kun om adgang til kameraet for at tage fotos i appen.
+- Fotos: de importeres med systemets fotovælger, så appen kun modtager de fotos, du vælger, og ikke behøver adgang til dit bibliotek.
+- Føj til Fotos: anmodes kun, når du gemmer et foto med mål i appen Fotos; appen tilføjer fotoet uden at læse dit bibliotek. Hvis du allerede har givet IMG Mål fuld adgang til Fotos, bruges den kun til at finde eller oprette albummet “IMG_Measures”. Du kan altid ændre disse tilladelser i appen Indstillinger.
+
+Eksport og deling
+Fotos gemmes kun i appen Fotos, PDF-filer kun i Arkiver, og filer deles kun med andre apps via delingsmenuen, når du vælger det. Derefter håndteres de af den app eller tjeneste, du vælger, i henhold til dens egen privatlivspolitik.
+
+Gratis prøveperiode og køb (fra version 1.1)
+Apple håndterer den gratis prøveperiode og købet via din Apple-konto i henhold til sin egen privatlivspolitik. Appen kontakter kun App Store for at vise prisen, starte prøveperioden, gennemføre eller gendanne købet og kontrollere, hvad du allerede har fået. Apple oplyser appen om, hvilke af dens køb du har, hvilken dato du startede prøveperioden, og hvilken version du først fik appen med. Appen bruger kun oplysningerne på din enhed for at vide, om den er låst op. Den modtager ikke dit navn, din e-mail eller dine betalingsoplysninger.
+
+Sikkerhedskopier
+Hvis iCloud-backup eller backup til din computer er slået til, kan appens fotos, mål og mapper indgå i din backup og gendannes på en ny enhed. Apple styrer denne proces; du kan slå den fra i appen Indstillinger.
+
+Sletning af dine data
+Du kan til enhver tid slette fotos, mål og mapper i appen. Det, du sletter, bliver i appens papirkurv på din enhed i 30 dage; du kan tømme den før. Når du sletter appen fra din iPhone eller iPad, fjernes alt, hvad den har gemt på enheden.
+
+Børn
+Appen indsamler ikke personoplysninger fra nogen, heller ikke fra børn.
+
+Ændringer
+Hvis denne politik ændres, offentliggøres den nye version på denne side med en opdateret dato.
+
+Kontakt
+Ángel Fernández · angelfernandez94.af@gmail.com

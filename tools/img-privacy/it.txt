@@ -1,0 +1,34 @@
+IMG Misure — Informativa sulla privacy (Per iPhone e iPad)
+Ultimo aggiornamento: 23 dicembre 2026
+
+In sintesi
+IMG Misure non raccoglie, non salva su server, non condivide e non vende alcun dato personale. Le tue foto e le tue misure non vengono inviate allo sviluppatore né a nessun altro, a meno che non sia tu a condividerle. L'app non contiene pubblicità, analisi o servizi di tracciamento e usa internet solo per comunicare con l'App Store.
+
+Dati sul tuo dispositivo
+Le foto che scatti o importi, le misure, le cartelle e le impostazioni vengono salvate solo nella memoria dell'app sul tuo iPhone o iPad. Dai metadati della foto l'app legge solo l'orientamento, per mostrare l'immagine dritta, e, quando una foto importata non ha un nome utile, la data di scatto, per dare un nome al file. Non legge la posizione né altri metadati.
+
+Autorizzazioni
+- Fotocamera: l'app chiede l'accesso alla fotocamera solo per scattare foto al suo interno.
+- Foto: vengono importate con il selettore di foto del sistema, quindi l'app riceve solo le foto che scegli e non ha bisogno di accedere alla tua libreria.
+- Aggiunta a Foto: viene richiesta solo quando salvi una foto con le misure nell'app Foto; l'app aggiunge la foto senza leggere la tua libreria. Se hai già dato a IMG Misure l'accesso completo a Foto, viene usato solo per trovare o creare il suo album “IMG_Measures”. Puoi modificare queste autorizzazioni in qualsiasi momento nell'app Impostazioni.
+
+Esportazione e condivisione
+Le foto vengono salvate nell'app Foto, i PDF in File e i file vengono condivisi con altre app tramite il menu Condividi solo quando lo decidi tu. Da quel momento sono gestiti dall'app o dal servizio che scegli, secondo la sua informativa sulla privacy.
+
+Prova gratuita e acquisto (dalla versione 1.1)
+Apple gestisce la prova gratuita e l'acquisto con il tuo account Apple, secondo la propria informativa sulla privacy. L'app comunica con l'App Store solo per mostrare il prezzo, iniziare la prova, effettuare o ripristinare l'acquisto e verificare ciò che hai già ottenuto. Apple indica all'app quali suoi acquisti possiedi, la data in cui hai iniziato la prova e la versione con cui hai ottenuto l'app la prima volta. L'app usa questi dati solo sul tuo dispositivo, per sapere se è sbloccata. Non riceve il tuo nome, la tua email né i tuoi dati di pagamento.
+
+Backup
+Se il backup di iCloud o il backup sul computer è attivo, le foto, le misure e le cartelle dell'app possono essere incluse nel backup e ripristinate su un nuovo dispositivo. Questo processo è gestito da Apple; puoi disattivarlo nell'app Impostazioni.
+
+Eliminare i tuoi dati
+Puoi eliminare foto, misure e cartelle dall'app in qualsiasi momento. Ciò che elimini resta per 30 giorni nel cestino dell'app, sul tuo dispositivo; puoi svuotarlo prima. Eliminando l'app dal tuo iPhone o iPad viene rimosso tutto ciò che ha salvato sul dispositivo.
+
+Minori
+L'app non raccoglie dati personali da nessuno, inclusi i minori.
+
+Modifiche
+Se questa informativa cambia, la nuova versione verrà pubblicata su questa pagina con la data aggiornata.
+
+Contatti
+Ángel Fernández · angelfernandez94.af@gmail.com

@@ -1,0 +1,34 @@
+IMG Măsurători — Politica de confidențialitate (Pentru iPhone și iPad)
+Ultima actualizare: 23 decembrie 2026
+
+Pe scurt
+IMG Măsurători nu colectează, nu stochează pe servere, nu partajează și nu vinde date personale. Fotografiile și măsurătorile tale nu sunt trimise dezvoltatorului și nici altcuiva, decât dacă le partajezi tu. Aplicația nu conține reclame, servicii de analiză sau de urmărire și folosește internetul doar pentru a comunica cu App Store.
+
+Datele de pe dispozitiv
+Fotografiile pe care le faci sau le imporți, măsurătorile, dosarele și setările tale sunt salvate doar în spațiul de stocare propriu al aplicației pe iPhone sau iPad. Din metadatele fotografiei, aplicația citește doar orientarea, pentru a afișa imaginea corect, și, când o fotografie importată nu are un nume util, data la care a fost făcută, pentru a denumi fișierul. Nu citește locația și nici alte metadate.
+
+Permisiuni
+- Cameră: aplicația cere acces la cameră doar pentru a face fotografii în aplicație.
+- Poze: fotografiile sunt importate cu selectorul de fotografii al sistemului, deci aplicația primește doar fotografiile pe care le alegi și nu are nevoie de acces la biblioteca ta.
+- Adăugare în Poze: se cere doar când salvezi o fotografie cu măsurători în aplicația Poze; aplicația adaugă fotografia fără să-ți citească biblioteca. Dacă ai acordat deja IMG Măsurători acces complet la Poze, acesta este folosit doar pentru a găsi sau crea albumul „IMG_Measures”. Poți modifica oricând aceste permisiuni în aplicația Configurări.
+
+Export și partajare
+Fotografiile sunt salvate în aplicația Poze, fișierele PDF în Fișiere, iar fișierele sunt partajate cu alte aplicații prin meniul de partajare doar când decizi tu. De acolo încolo, sunt gestionate de aplicația sau serviciul ales, conform propriei politici de confidențialitate.
+
+Perioada de probă gratuită și achiziția (de la versiunea 1.1)
+Apple gestionează perioada de probă gratuită și achiziția prin contul tău Apple, conform propriei politici de confidențialitate. Aplicația comunică cu App Store doar pentru a afișa prețul, a începe perioada de probă, a face sau a restaura achiziția și a verifica ce ai obținut deja. Apple îi comunică aplicației ce achiziții din aplicație ai, data la care ai început perioada de probă și versiunea cu care ai obținut aplicația prima dată. Aplicația folosește aceste informații doar pe dispozitivul tău, pentru a ști dacă este deblocată. Nu primește numele tău, adresa ta de e-mail sau datele tale de plată.
+
+Copii de rezervă
+Dacă backupul iCloud sau backupul pe computer este activat, fotografiile, măsurătorile și dosarele aplicației pot fi incluse în backup și restaurate pe un dispozitiv nou. Acest proces este gestionat de Apple; îl poți dezactiva în aplicația Configurări.
+
+Ștergerea datelor
+Poți șterge oricând fotografii, măsurători și dosare din aplicație. Ce ștergi rămâne 30 de zile în coșul aplicației, pe dispozitivul tău; îl poți goli mai devreme. Ștergerea aplicației de pe iPhone sau iPad elimină tot ce a salvat pe dispozitiv.
+
+Copii
+Aplicația nu colectează date personale de la nimeni, inclusiv de la copii.
+
+Modificări
+Dacă această politică se modifică, noua versiune va fi publicată pe această pagină, cu data actualizată.
+
+Contact
+Ángel Fernández · angelfernandez94.af@gmail.com

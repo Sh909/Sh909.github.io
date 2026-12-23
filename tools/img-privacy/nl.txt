@@ -1,0 +1,34 @@
+IMG Maten — Privacybeleid (Voor iPhone en iPad)
+Laatst bijgewerkt: 23 december 2026
+
+Samenvatting
+IMG Maten verzamelt geen persoonsgegevens, slaat ze niet op op servers, deelt ze niet en verkoopt ze niet. Je foto's en maten worden niet naar de ontwikkelaar of iemand anders gestuurd, tenzij je ze zelf deelt. De app bevat geen advertenties, analyses of trackingdiensten en gebruikt internet alleen om contact te maken met de App Store.
+
+Gegevens op je apparaat
+De foto's die je maakt of importeert, je maten, mappen en instellingen worden alleen in de eigen opslag van de app op je iPhone of iPad bewaard. Van de metadata van de foto leest de app alleen de oriëntatie, om de afbeelding rechtop te tonen, en, als een geïmporteerde foto geen bruikbare naam heeft, de opnamedatum, om het bestand een naam te geven. De locatie en andere metadata worden niet gelezen.
+
+Machtigingen
+- Camera: de app vraagt alleen toegang tot de camera om foto's in de app te maken.
+- Foto's: ze worden geïmporteerd met de fotokiezer van het systeem, dus de app ontvangt alleen de foto's die je kiest en heeft geen toegang tot je bibliotheek nodig.
+- Toevoegen aan Foto's: wordt alleen gevraagd als je een foto met maten in de Foto's-app bewaart; de app voegt de foto toe zonder je bibliotheek te lezen. Als je IMG Maten al volledige toegang tot Foto's hebt gegeven, wordt die alleen gebruikt om het album ‘IMG_Measures’ te vinden of aan te maken. Je kunt deze toestemmingen altijd wijzigen in de Instellingen-app.
+
+Exporteren en delen
+Foto's worden alleen in de Foto's-app bewaard, pdf's alleen in Bestanden en bestanden worden alleen via het deelmenu met andere apps gedeeld als jij dat wilt. Daarna worden ze verwerkt door de app of dienst die je kiest, volgens het eigen privacybeleid daarvan.
+
+Gratis proefperiode en aankoop (vanaf versie 1.1)
+Apple verzorgt de gratis proefperiode en de aankoop via je Apple Account, volgens het eigen privacybeleid. De app maakt alleen contact met de App Store om de prijs te tonen, de proefperiode te starten, de aankoop te doen of te herstellen en te controleren wat je al hebt verkregen. Apple laat de app weten welke aankopen van de app je hebt, op welke datum je de proefperiode bent gestart en met welke versie je de app voor het eerst hebt gekregen. De app gebruikt dit alleen op je apparaat, om te weten of de app ontgrendeld is. De app ontvangt je naam, je e-mailadres en je betaalgegevens niet.
+
+Back-ups
+Als iCloud-reservekopie of een reservekopie op je computer is ingeschakeld, kunnen de foto's, maten en mappen van de app in die reservekopie worden opgenomen en op een nieuw apparaat worden teruggezet. Dit proces wordt door Apple beheerd; je kunt het uitschakelen in de Instellingen-app.
+
+Je gegevens verwijderen
+Je kunt foto's, maten en mappen op elk moment in de app verwijderen. Wat je verwijdert, blijft 30 dagen in de prullenmand van de app op je apparaat; je kunt die eerder leegmaken. Als je de app van je iPhone of iPad verwijdert, wordt alles gewist wat de app op het apparaat heeft bewaard.
+
+Kinderen
+De app verzamelt van niemand persoonsgegevens, ook niet van kinderen.
+
+Wijzigingen
+Als dit beleid verandert, wordt de nieuwe versie op deze pagina gepubliceerd met een bijgewerkte datum.
+
+Contact
+Ángel Fernández · angelfernandez94.af@gmail.com
