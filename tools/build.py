@@ -12,6 +12,7 @@ from html import escape
 from pathlib import Path
 from content import LANGS, NATIVE, LOCALE, STUDIARIO_RU, T
 from faq import FAQ
+from img_support import IMG_SUPPORT
 from seo import SEO
 from app_texts import UI, PIXEL, SVG, PV, STUDIARIO_RU_DESC
 
@@ -29,6 +30,7 @@ PIXEL_MS = "https://apps.microsoft.com/detail/9p7pl4x7h52p"
 ITCH = "https://angel909sh.itch.io"
 GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
+EMAIL = "angelfernandez94.af@gmail.com"
 EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otra pestaña
 UPDATED = "2026-12-20"
 PRIVACY_UPDATED = "2026-12-20"  # las páginas de privacidad: las escribe make_privacy.py, en el proyecto de Studiario
@@ -248,7 +250,7 @@ def head(lang, app, title, desc, image, image_w, image_h, image_type, image_alt,
 def footer(lang, app=None):
     t = T[lang]
     return f"""<footer>
-  <p class="social"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a><a href="{CONTACT}">{escape(t["contact"])}</a></p>
+  <p class="social"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a><a href="{"#contact" if app == "img" else CONTACT}">{escape(t["contact"])}</a></p>
   <nav aria-label="{escape(t["lang_label"])}"><ul class="langs">{lang_links(lang, app)}</ul></nav>
   <p class="small">{escape(t["footer"])}</p>
 </footer>
@@ -378,6 +380,10 @@ def app_page(app, lang):
         f'<span><b>{escape(info(o, lang)["name"])}</b><small>{escape(info(o, lang)["subtitle"])}</small></span></a></li>'
         for o in ORDER if o != app)
     support = f'<section class="support" id="support">\n{SUPPORT_EN}</section>\n' if (app, lang) == ("studiario", "en") else ""
+    if app == "img":  # página de soporte de la app en App Store Connect
+        mail = f'<a href="mailto:{EMAIL}?subject=IMG%20Measures">{EMAIL}</a>'
+        support = (f'<section class="support" id="contact">\n<h2>{escape(t["support"])}</h2>\n'
+                   f'<p>{escape(IMG_SUPPORT[lang]).replace("{email}", mail)}</p>\n</section>\n')
     guide = ('<a href="/studiario/Studiario%20User%20Guide.pdf">User guide (PDF) ›</a>'
              if (app, lang) == ("studiario", "en") else "")
     more = more_links(a) + guide
