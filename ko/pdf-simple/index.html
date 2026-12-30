@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac용 무료 PDF 편집기: 텍스트·이미지 편집 | 쉬운 PDF</title>
+<meta name="description" content="Mac용 무료 오픈 소스 PDF 편집기. 텍스트와 이미지 수정, 페이지 정리, 서명, 양식 채우기, 민감한 내용 삭제까지. 오프라인, 계정 불필요.">
+<meta name="author" content="AngelF">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="google-site-verification" content="i0T9fQYWMLDKxOExRIm7Xxik9NTr9XBPGeObelZRYCw">
+<link rel="canonical" href="https://sh909.github.io/ko/pdf-simple/">
+<link rel="alternate" hreflang="en" href="https://sh909.github.io/pdf-simple/">
+<link rel="alternate" hreflang="es" href="https://sh909.github.io/es/pdf-simple/">
+<link rel="alternate" hreflang="pt" href="https://sh909.github.io/pt/pdf-simple/">
+<link rel="alternate" hreflang="it" href="https://sh909.github.io/it/pdf-simple/">
+<link rel="alternate" hreflang="fr" href="https://sh909.github.io/fr/pdf-simple/">
+<link rel="alternate" hreflang="de" href="https://sh909.github.io/de/pdf-simple/">
+<link rel="alternate" hreflang="nl" href="https://sh909.github.io/nl/pdf-simple/">
+<link rel="alternate" hreflang="da" href="https://sh909.github.io/da/pdf-simple/">
+<link rel="alternate" hreflang="nb" href="https://sh909.github.io/nb/pdf-simple/">
+<link rel="alternate" hreflang="pl" href="https://sh909.github.io/pl/pdf-simple/">
+<link rel="alternate" hreflang="cs" href="https://sh909.github.io/cs/pdf-simple/">
+<link rel="alternate" hreflang="ro" href="https://sh909.github.io/ro/pdf-simple/">
+<link rel="alternate" hreflang="el" href="https://sh909.github.io/el/pdf-simple/">
+<link rel="alternate" hreflang="ru" href="https://sh909.github.io/ru/pdf-simple/">
+<link rel="alternate" hreflang="ja" href="https://sh909.github.io/ja/pdf-simple/">
+<link rel="alternate" hreflang="ko" href="https://sh909.github.io/ko/pdf-simple/">
+<link rel="alternate" hreflang="x-default" href="https://sh909.github.io/pdf-simple/">
+<script>(function(){try{
+var K="lang",d=document,L=location,s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".langs a,.lang-menu a");
+if(a)try{localStorage.setItem(K,a.hreflang)}catch(x){}});
+if(d.documentElement.lang!=="en"||L.hash)return;
+if(!s&&d.referrer&&new URL(d.referrer).origin===L.origin)return;
+var w=s?[s]:(navigator.languages||[navigator.language]);
+for(var i=0;i<w.length;i++){var c=String(w[i]).toLowerCase().split("-")[0];
+if(c==="no"||c==="nn")c="nb";
+if(c==="en")return;
+var l=d.querySelector('link[rel="alternate"][hreflang="'+c+'"]');
+if(l){L.replace(new URL(l.href).pathname+L.search);return}}
+}catch(e){}})();</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AngelF">
+<meta property="og:title" content="Mac용 무료 PDF 편집기: 텍스트·이미지 편집 | 쉬운 PDF">
+<meta property="og:description" content="Mac용 무료 오픈 소스 PDF 편집기. 텍스트와 이미지 수정, 페이지 정리, 서명, 양식 채우기, 민감한 내용 삭제까지. 오프라인, 계정 불필요.">
+<meta property="og:url" content="https://sh909.github.io/ko/pdf-simple/">
+<meta property="og:image" content="https://sh909.github.io/img/pdf-simple.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="쉬운 PDF: 텍스트·이미지 수정과 양식 채우기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="da_DK">
+<meta property="og:locale:alternate" content="nb_NO">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mac용 무료 PDF 편집기: 텍스트·이미지 편집 | 쉬운 PDF">
+<meta name="twitter:description" content="Mac용 무료 오픈 소스 PDF 편집기. 텍스트와 이미지 수정, 페이지 정리, 서명, 양식 채우기, 민감한 내용 삭제까지. 오프라인, 계정 불필요.">
+<meta name="twitter:image" content="https://sh909.github.io/img/pdf-simple.png">
+<meta name="twitter:image:alt" content="쉬운 PDF: 텍스트·이미지 수정과 양식 채우기">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6f7f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1d1b">
+<meta name="application-name" content="AngelF">
+<meta name="apple-mobile-web-app-title" content="AngelF">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://sh909.github.io/ko/pdf-simple/#page",
+   "url": "https://sh909.github.io/ko/pdf-simple/",
+   "name": "Mac용 무료 PDF 편집기: 텍스트·이미지 편집 | 쉬운 PDF",
+   "description": "Mac용 무료 오픈 소스 PDF 편집기. 텍스트와 이미지 수정, 페이지 정리, 서명, 양식 채우기, 민감한 내용 삭제까지. 오프라인, 계정 불필요.",
+   "inLanguage": "ko",
+   "isPartOf": {
+    "@id": "https://sh909.github.io/#site"
+   },
+   "about": {
+    "@id": "https://sh909.github.io/ko/pdf-simple/#app"
+   },
+   "author": {
+    "@id": "https://sh909.github.io/#me"
+   },
+   "dateModified": "2026-12-30",
+   "breadcrumb": {
+    "@id": "https://sh909.github.io/ko/pdf-simple/#crumbs"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://sh909.github.io/img/pdf-simple.png",
+    "width": 512,
+    "height": 512
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://sh909.github.io/ko/pdf-simple/#crumbs",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "AngelF",
+     "item": "https://sh909.github.io/ko/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "쉬운 PDF",
+     "item": "https://sh909.github.io/ko/pdf-simple/"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://sh909.github.io/ko/pdf-simple/#app",
+   "name": "쉬운 PDF",
+   "description": "PDF의 실제 텍스트와 이미지를 편집하고, 민감한 내용을 완전히 지우고, 서명까지 모두 기기에서 할 수 있습니다. 원본 파일은 변경되지 않습니다.",
+   "operatingSystem": "macOS 14",
+   "applicationCategory": "BusinessApplication",
+   "image": "https://sh909.github.io/img/pdf-simple.png",
+   "url": "https://sh909.github.io/ko/pdf-simple/",
+   "keywords": "합치기, 나누기, 병합, 분할, 주석, 교정",
+   "inLanguage": "ko",
+   "author": {
+    "@id": "https://sh909.github.io/#me"
+   },
+   "alternateName": "텍스트·이미지 수정과 양식 채우기",
+   "downloadUrl": "https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+   "codeRepository": "https://github.com/Sh909/pdf-simple",
+   "sameAs": [
+    "https://github.com/Sh909/pdf-simple"
+   ],
+   "featureList": [
+    "텍스트 변경, 이동, 삭제, 추가 및 서체, 크기, 색상 변경",
+    "이미지 추가, 대치, 이동, 크기 조절",
+    "페이지 순서 변경, 회전, 삭제, 추출, 합치기 또는 PDF 나누기",
+    "하이라이트, 밑줄, 메모, 화살표, 도형, 도장 추가",
+    "양식 채우기",
+    "손글씨 서명 추가",
+    "텍스트나 영역 교정: 덮기만 하는 것이 아니라 파일에서 내용을 제거합니다",
+    "암호로 복사본 보호",
+    "계정, 광고, 추적이 없습니다. 문서는 기기 밖으로 나가지 않습니다",
+    "스캔한 페이지의 텍스트 인식(OCR), 지원 언어는 시스템에 따라 다름",
+    "사진으로 PDF 만들기",
+    "한 페이지 또는 두 페이지로 읽기, 검색, 프린트, 파일 크기 줄이기",
+    "일본어 세로쓰기",
+    "17개 언어 및 VoiceOver 지원"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://sh909.github.io/#me",
+   "name": "AngelF",
+   "url": "https://sh909.github.io/",
+   "image": "https://sh909.github.io/img/icon-370.png",
+   "sameAs": [
+    "https://angel909sh.itch.io",
+    "https://github.com/Sh909",
+    "https://sh909.github.io/"
+   ]
+  }
+ ]
+}
+</script>
+<script type="speculationrules">
+{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.pdf"}}, {"not": {"selector_matches": "[target=_blank]"}}]}, "eagerness": "moderate"}]}
+</script>
+</head>
+<body>
+<nav class="bar" aria-label="AngelF">
+  <a class="brand" href="/ko/"><picture><source srcset="/img/avatar.avif" type="image/avif"><img class="mini" src="/img/avatar.png" alt="" width="28" height="28"></picture>AngelF</a>
+  <button class="lang-btn" type="button" popovertarget="langs" aria-label="언어: 한국어">🌐 한국어</button>
+  <div id="langs" class="lang-menu" popover><ul><li><a href="/pdf-simple/" hreflang="en" lang="en">English</a></li><li><a href="/es/pdf-simple/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/pdf-simple/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/pdf-simple/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/pdf-simple/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/pdf-simple/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/pdf-simple/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/pdf-simple/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/pdf-simple/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/pdf-simple/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/pdf-simple/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/pdf-simple/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/pdf-simple/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/pdf-simple/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/pdf-simple/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/pdf-simple/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li></ul></div>
+</nav>
+<main class="app">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="/ko/">AngelF</a> › <span aria-current="page">쉬운 PDF</span></nav>
+  <header class="app-hero">
+    <picture><source srcset="/img/pdf-simple.avif" type="image/avif"><img class="icon lg" src="/img/pdf-simple.png" alt="쉬운 PDF: 텍스트·이미지 수정과 양식 채우기" width="128" height="128"></picture>
+    <h1>쉬운 PDF <span class="kind">Mac용 무료 PDF 편집기: 텍스트·이미지 편집</span></h1>
+    <p class="platforms">Mac</p>
+    <ul class="chips"><li>무료</li><li>오픈 소스</li><li>오프라인 사용</li><li>17개 언어</li></ul>
+    <p class="links"><a class="btn" href="https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip">Mac용 다운로드</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">GitHub에서 코드 보기 ↗</a></p>
+    <p class="more"><a href="/ko/pdf-simple/privacy.html">개인정보 ›</a></p>
+  </header>
+  <article class="about">
+<p class="intro">쉬운 PDF는 PDF 안에 있는 실제 텍스트, 이미지, 페이지를 편집합니다. 흰색 상자로 덮거나 페이지를 사진으로 바꾸지 않습니다. 항상 복사본으로 저장하므로 원본은 그대로 남습니다.</p>
+<div class="feats"><section class="feat"><h2>편집</h2><ul><li>텍스트 변경, 이동, 삭제, 추가 및 서체, 크기, 색상 변경</li><li>이미지 추가, 대치, 이동, 크기 조절</li><li>페이지 순서 변경, 회전, 삭제, 추출, 합치기 또는 PDF 나누기</li></ul></section><section class="feat"><h2>검토 및 서명</h2><ul><li>하이라이트, 밑줄, 메모, 화살표, 도형, 도장 추가</li><li>양식 채우기</li><li>손글씨 서명 추가</li></ul></section><section class="feat"><h2>개인정보 보호</h2><ul><li><strong>텍스트나 영역 교정:</strong> 덮기만 하는 것이 아니라 파일에서 내용을 제거합니다</li><li>암호로 복사본 보호</li><li>계정, 광고, 추적이 없습니다. 문서는 기기 밖으로 나가지 않습니다</li></ul></section><section class="feat"><h2>그 밖의 기능</h2><ul><li>스캔한 페이지의 텍스트 인식(OCR), 지원 언어는 시스템에 따라 다름</li><li>사진으로 PDF 만들기</li><li>한 페이지 또는 두 페이지로 읽기, 검색, 프린트, 파일 크기 줄이기</li><li>일본어 세로쓰기</li><li>17개 언어 및 VoiceOver 지원</li></ul></section></div>
+<div class="notes"><p>일부 PDF에는 안전하게 변경할 수 없는 요소가 있습니다. 이 경우 앱이 알려 주고 문서를 그대로 둡니다. 서명은 이미지이며 인증서 기반 디지털 서명이 아닙니다.</p></div>
+  </article>
+<section class="faq" id="mac">
+<h2>Mac에 설치하는 방법</h2>
+<ol><li>다운로드한 파일을 열고 앱을 응용 프로그램 폴더로 드래그하세요.</li><li>앱을 여세요. 이 다운로드는 Apple의 공증을 받지 않았기 때문에 macOS에서 앱을 확인할 수 없다고 알립니다.</li><li>시스템 설정 › 개인정보 보호 및 보안으로 이동해 ‘그래도 열기’를 클릭하세요. 처음 한 번만 하면 됩니다.</li></ol>
+<p>무료. macOS 14 이상이 필요합니다. 자동으로 업데이트되지 않으며, 새 버전은 이 페이지에 게시됩니다.</p>
+<p class="links"><a class="btn" href="https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip">Mac용 다운로드</a></p>
+</section>
+  <section class="faq">
+    <h2>자주 묻는 질문</h2>
+    <h3>Mac에서 PDF 텍스트를 편집하려면?</h3><p>PDF를 열고 텍스트를 클릭해 입력하세요. 흰 상자로 가리지 않고 파일 안의 실제 텍스트를 바꿉니다.</p><h3>원본 파일이 변경되나요?</h3><p>아니요. 앱은 항상 선택한 폴더에 사본을 저장하며 원본을 덮어쓰지 않습니다.</p><h3>무료인가요? 계정이 필요한가요?</h3><p>Mac 버전은 무료 오픈 소스입니다. 오프라인에서 작동하며 계정과 광고가 없습니다.</p>
+  </section>
+  <section class="get">
+    <h2>다운로드</h2>
+    <p class="desc">PDF의 실제 텍스트와 이미지를 편집하고, 민감한 내용을 완전히 지우고, 서명까지 모두 기기에서 할 수 있습니다. 원본 파일은 변경되지 않습니다.</p>
+    <p class="links"><a class="btn" href="https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip">Mac용 다운로드</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">GitHub에서 코드 보기 ↗</a></p>
+    <ul class="tags"><li>합치기</li><li>나누기</li><li>병합</li><li>분할</li><li>주석</li><li>교정</li><li>압축</li><li>뷰어</li><li>하이라이트</li><li>암호</li><li>사진</li><li>ocr</li></ul>
+  </section>
+  <section class="others">
+    <h2>다른 앱</h2>
+    <ul class="mini-list"><li><a href="/ko/studiario/"><picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon sm" src="/img/studiario.png" alt="" width="56" height="56" loading="lazy" decoding="async"></picture><span><b>Studiario</b><small>노트와 함께 PDF로 공부하기</small></span></a></li><li><a href="/ko/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon sm" src="/img/img-medidas.png" alt="" width="56" height="56" loading="lazy" decoding="async"></picture><span><b>IMG 치수 - 사진으로 측정</b><small>거리·면적·각도·원근 측정</small></span></a></li><li><a href="/ko/phonevision/"><picture><source srcset="/img/phonevision.avif" type="image/avif"><img class="icon sm" src="/img/phonevision.png" alt="" width="56" height="56" loading="lazy" decoding="async"></picture><span><b>PhoneVision</b><small>Mac용 iPhone 카메라와 라이브 스튜디오</small></span></a></li><li><a href="/ko/pixelapp/"><picture><source srcset="/img/pixelapp.avif" type="image/avif"><img class="icon sm" src="/img/pixelapp.png" alt="" width="56" height="56" loading="lazy" decoding="async"></picture><span><b>PixelApp</b><small>픽셀 아트와 스프라이트 애니메이션 편집기</small></span></a></li><li><a href="/ko/svg-character/"><picture><source srcset="/img/svg-character.avif" type="image/avif"><img class="icon sm" src="/img/svg-character.png" alt="" width="56" height="56" loading="lazy" decoding="async"></picture><span><b>SVG Character</b><small>게임용 SVG 그래픽을 위한 2D 본 애니메이션</small></span></a></li></ul>
+  </section>
+</main>
+<footer>
+  <p class="social"><a href="https://angel909sh.itch.io" target="_blank" rel="me noopener">itch.io ↗</a><a href="https://github.com/Sh909" target="_blank" rel="me noopener">GitHub ↗</a><a href="/studiario/#contact">문의</a></p>
+  <nav aria-label="언어"><ul class="langs"><li><a href="/pdf-simple/" hreflang="en" lang="en">English</a></li><li><a href="/es/pdf-simple/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/pdf-simple/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/pdf-simple/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/pdf-simple/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/pdf-simple/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/pdf-simple/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/da/pdf-simple/" hreflang="da" lang="da">Dansk</a></li><li><a href="/nb/pdf-simple/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/pl/pdf-simple/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/cs/pdf-simple/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/ro/pdf-simple/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/pdf-simple/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/ru/pdf-simple/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/pdf-simple/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/pdf-simple/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li></ul></nav>
+  <p class="small">제작: AngelF</p>
+</footer>
+</body>
+</html>

@@ -228,3 +228,9 @@ footer {
   .crumbs { margin-top: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { .card, .btn { transition: none; } html { scroll-behavior: auto; } }
+
+/* Pasos para instalar la descarga del Mac */
+#mac { scroll-margin-top: 80px; }
+#mac ol { margin: 16px 0; padding-inline-start: 1.4em; color: var(--desc); }
+#mac li { margin: 8px 0; overflow-wrap: anywhere; }
+#mac .links { margin-top: 20px; }

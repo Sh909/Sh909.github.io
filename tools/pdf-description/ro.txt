@@ -1,0 +1,27 @@
+Editează PDF-uri pe iPhone, iPad și Mac: corectează text, schimbă imagini, semnează contracte, completează formulare și cenzurează date. Funcționează offline și fără cont.
+
+PDF Simplu editează ce se află cu adevărat în PDF: textul, imaginile și paginile. Nu acoperă nimic cu casete albe și nu transformă paginile în poze. Salvează întotdeauna o copie, deci originalul rămâne așa cum era.
+
+EDITARE
+• Modifică, mută, șterge sau adaugă text, cu font, dimensiune și culoare
+• Adaugă, înlocuiește, mută și redimensionează imagini
+• Reordonează, rotește, șterge, extrage și combină pagini sau împarte un PDF
+
+VERIFICARE ȘI SEMNARE
+• Evidențiază, subliniază și adaugă note, săgeți, forme și ștampile
+• Completează formulare
+• Semnează cu semnătura ta de mână
+
+INTIMITATE
+• Cenzurează text sau zone: conținutul este eliminat din fișier, nu doar acoperit
+• Protejează copia cu o parolă
+• Fără cont, fără reclame, fără urmărire. Documentele nu părăsesc dispozitivul
+
+ȘI ÎN PLUS
+• Recunoaște textul din paginile scanate (OCR), în limbile acceptate de sistemul tău
+• Creează un PDF din poze
+• Citește una sau două pagini odată, caută, tipărește și redu dimensiunea
+• Text vertical japonez
+• 17 limbi și compatibilitate cu VoiceOver
+
+Unele PDF-uri conțin elemente care nu pot fi modificate în siguranță. În acest caz, aplicația te anunță și lasă documentul așa cum era. Semnătura este o imagine, nu o semnătură digitală cu certificat.

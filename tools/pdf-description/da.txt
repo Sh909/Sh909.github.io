@@ -1,0 +1,27 @@
+Rediger PDF’er på iPhone, iPad og Mac: ret tekst, skift billeder, underskriv kontrakter, udfyld formularer og bortrediger data. Virker offline og uden konto.
+
+PDF Nemt redigerer det, der faktisk er i din PDF: teksten, billederne og siderne. Intet dækkes med hvide felter, og siderne bliver ikke lavet om til fotos. Der arkiveres altid en kopi, så originalen forbliver, som den var.
+
+REDIGER
+• Ret, flyt, slet eller tilføj tekst med skrift, størrelse og farve
+• Tilføj, erstat, flyt og skaler billeder
+• Omarranger, roter, slet, udtræk og flet sider, eller opdel en PDF
+
+GENNEMSE OG SKRIV UNDER
+• Fremhæv, understreg, og tilføj noter, pile, figurer og stempler
+• Udfyld formularer
+• Skriv under med din håndskrevne underskrift
+
+PRIVATLIV
+• Bortrediger tekst eller områder: Indholdet slettes fra arkivet, det dækkes ikke bare til
+• Beskyt kopien med en adgangskode
+• Ingen konto, ingen reklamer, ingen sporing. Dine dokumenter forlader ikke din enhed
+
+OG DESUDEN
+• Genkend tekst på scannede sider (OCR) på de sprog, dit system understøtter
+• Opret en PDF med fotos
+• Læs en eller to sider ad gangen, søg, udskriv, og gør arkivet mindre
+• Lodret japansk tekst
+• 17 sprog og understøttelse af VoiceOver
+
+Nogle PDF’er indeholder elementer, der ikke kan ændres sikkert. I så fald giver appen besked og lader dokumentet være, som det var. Underskriften er et billede, ikke en digital signatur med certifikat.

@@ -1,0 +1,27 @@
+Modifiez vos PDF sur iPhone, iPad et Mac : corrigez le texte, changez les images, signez des contrats, remplissez des formulaires et caviardez des données. Hors ligne et sans compte.
+
+PDF Simplement modifie ce qui se trouve vraiment dans votre PDF : le texte, les images et les pages. L’app ne masque rien avec des rectangles blancs et ne transforme pas les pages en photos. Elle enregistre toujours une copie : l’original reste tel quel.
+
+MODIFIER
+• Changez, déplacez, supprimez ou ajoutez du texte, avec sa police, sa taille et sa couleur
+• Ajoutez, remplacez, déplacez et redimensionnez des images
+• Réorganisez, faites pivoter, supprimez, extrayez et fusionnez des pages, ou divisez un PDF
+
+RELIRE ET SIGNER
+• Surlignez, soulignez et ajoutez des notes, des flèches, des formes et des tampons
+• Remplissez des formulaires
+• Signez avec votre signature manuscrite
+
+CONFIDENTIALITÉ
+• Caviardez du texte ou des zones : le contenu est supprimé du fichier, pas seulement masqué
+• Protégez la copie par un mot de passe
+• Sans compte, sans publicité et sans suivi. Vos documents ne quittent pas votre appareil
+
+ET AUSSI
+• Reconnaissez le texte des pages numérisées (OCR), dans les langues prises en charge par votre système
+• Créez un PDF à partir de photos
+• Lisez une ou deux pages à la fois, recherchez, imprimez et réduisez la taille
+• Texte vertical japonais
+• 17 langues et prise en charge de VoiceOver
+
+Certains PDF contiennent des éléments impossibles à modifier sans risque. Dans ce cas, l’app vous prévient et laisse le document tel quel. La signature est une image, pas une signature numérique avec certificat.

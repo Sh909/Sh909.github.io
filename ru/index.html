@@ -104,7 +104,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-30"
   },
   {
    "@type": "Person",
@@ -130,7 +130,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
       "@id": "https://sh909.github.io/ru/studiario/#app",
       "name": "Studiario",
       "description": "Выделяйте текст в PDF, делайте заметки на холсте, связанном с каждой страницей, решайте уравнения и повторяйте с карточками. Без аккаунта и рекламы.",
-      "operatingSystem": "iOS 17, iPadOS 17",
+      "operatingSystem": "iOS 17, iPadOS 17, macOS 14",
       "applicationCategory": "EducationalApplication",
       "image": "https://sh909.github.io/img/studiario.png",
       "url": "https://sh909.github.io/ru/studiario/",
@@ -140,12 +140,38 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
        "@id": "https://sh909.github.io/#me"
       },
       "alternateName": "Учитесь по PDF с заметками",
-      "installUrl": "https://testflight.apple.com/join/ndDvgDE2"
+      "installUrl": "https://testflight.apple.com/join/ndDvgDE2",
+      "downloadUrl": "https://github.com/Sh909/Sh909.github.io/releases/download/studiario-mac-1.2/Studiario-Mac-1.2.zip"
      }
     },
     {
      "@type": "ListItem",
      "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "@id": "https://sh909.github.io/ru/pdf-simple/#app",
+      "name": "PDF Ease",
+      "description": "Меняйте настоящий текст и изображения, удаляйте конфиденциальные данные без следа и подписывайте — все на вашем устройстве. Исходный файл никогда не изменяется.",
+      "operatingSystem": "macOS 14",
+      "applicationCategory": "BusinessApplication",
+      "image": "https://sh909.github.io/img/pdf-simple.png",
+      "url": "https://sh909.github.io/ru/pdf-simple/",
+      "keywords": "редактор pdf, заполнить, подписать, объединить, разделить, скрыть данные",
+      "inLanguage": "ru",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      },
+      "alternateName": "Текст, изображения и формы",
+      "downloadUrl": "https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+      "codeRepository": "https://github.com/Sh909/pdf-simple",
+      "sameAs": [
+       "https://github.com/Sh909/pdf-simple"
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "item": {
       "@type": "MobileApplication",
       "@id": "https://sh909.github.io/ru/img-medidas/#app",
@@ -172,7 +198,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ru/phonevision/#app",
@@ -196,7 +222,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ru/pixelapp/#app",
@@ -222,7 +248,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ru/svg-character/#app",
@@ -281,12 +307,23 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
         <a class="card-head" href="/ru/studiario/"><picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3></a>
         <p class="kind">Учитесь по PDF с заметками</p>
-        <p class="platforms">iPhone · iPad</p>
+        <p class="platforms">iPhone · iPad · Mac</p>
         <p class="desc">Выделяйте текст в PDF, делайте заметки на холсте, связанном с каждой страницей, решайте уравнения и повторяйте с карточками. Без аккаунта и рекламы.</p>
-        <ul class="chips"><li class="hot">Открытая бета в TestFlight</li><li>Без аккаунта</li><li>Языков: 15</li><li>iOS 17+</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Присоединиться к бете</a></p>
+        <ul class="chips"><li class="hot">Открытая бета в TestFlight</li><li>Без аккаунта</li><li>Языков: 15</li><li>iOS 17+ · macOS 14+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Присоединиться к бете</a> <a class="btn alt" href="/ru/studiario/#mac">Скачать для Mac</a></p>
         <p class="more"><a href="/ru/studiario/">Подробнее о приложении: Studiario ›</a><a href="/studiario/#support">Поддержка ›</a><a href="/studiario/privacy.html">Конфиденциальность ›</a></p>
         <ul class="tags"><li>заметки</li><li>учеба</li><li>выделение</li><li>карточки</li><li>аннотации</li><li>epub</li></ul>
+      </article>
+      <article class="card" id="pdf-simple">
+        <a class="card-head" href="/ru/pdf-simple/"><picture><source srcset="/img/pdf-simple.avif" type="image/avif"><img class="icon" src="/img/pdf-simple.png" alt="PDF Ease" width="96" height="96" loading="lazy" decoding="async"></picture>
+        <h3>PDF Ease</h3></a>
+        <p class="kind">Текст, изображения и формы</p>
+        <p class="platforms">Mac</p>
+        <p class="desc">Меняйте настоящий текст и изображения, удаляйте конфиденциальные данные без следа и подписывайте — все на вашем устройстве. Исходный файл никогда не изменяется.</p>
+        <ul class="chips"><li>Бесплатно</li><li>Открытый код</li><li>Работает офлайн</li><li>Языков: 17</li></ul>
+        <p class="links"><a class="btn" href="/ru/pdf-simple/#mac">Скачать для Mac</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">Код на GitHub ↗</a></p>
+        <p class="more"><a href="/ru/pdf-simple/">Подробнее о приложении: PDF Ease ›</a><a href="/pdf-simple/privacy.html">Конфиденциальность ›</a></p>
+        <ul class="tags"><li>редактор pdf</li><li>заполнить</li><li>подписать</li><li>объединить</li><li>разделить</li><li>скрыть данные</li></ul>
       </article>
       <article class="card" id="img-medidas">
         <a class="card-head" href="/ru/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG Замеры: измерение на фото" width="96" height="96" loading="lazy" decoding="async"></picture>

@@ -7,8 +7,10 @@ contacto, privacidad y guía sale de tools/studiario-support.en.html, que se edi
 La política de privacidad de IMG Medidas (/img-medidas/privacy.html y /<código>/img-medidas/privacy.html)
 sale de tools/img-privacy/<código>.txt: ahí se cambian el texto y su fecha.
 La de PDF Simple (/pdf-simple/privacy.html y /<código>/pdf-simple/privacy.html, en sus 17 idiomas) sale igual
-de tools/pdf-privacy/<código>.txt. La app todavía no está en la portada: cuando Apple la apruebe y se publique,
-cambia PDF_PUBLISHED a True; las páginas enlazan entonces la App Store y entran en sitemap.xml."""
+de tools/pdf-privacy/<código>.txt. Cuando Apple apruebe la app y se publique, cambia PDF_PUBLISHED a True: sus
+páginas enlazan entonces la App Store y hablan también de iPhone y iPad.
+Descargas para Mac (PDF Simple y Studiario): MAC_FILES tiene la dirección de cada archivo y tools/mac_app.py, los
+textos. Al sacar una versión, sube el archivo a GitHub (Releases) y cambia aquí su dirección."""
 import json
 import re
 from html import escape
@@ -17,6 +19,7 @@ from content import LANGS, NATIVE, LOCALE, STUDIARIO_RU, T
 from faq import FAQ
 from img_support import IMG_SUPPORT
 from seo import SEO
+from mac_app import MAC, PDF, PDF_FAQ, PDF_SEO
 from app_texts import UI, PIXEL, SVG, PV, STUDIARIO_RU_DESC
 
 SITE = "https://sh909.github.io"
@@ -27,6 +30,11 @@ TESTFLIGHT = "https://testflight.apple.com/join/ndDvgDE2"
 IMG_STORE = "https://apps.apple.com/app/id6837045210"
 PDF_STORE = "https://apps.apple.com/app/id6854306430"
 PDF_PUBLISHED = False  # True cuando la app esté en la App Store
+PDF_GITHUB = "https://github.com/Sh909/pdf-simple"
+MAC_FILES = {
+    "pdf": PDF_GITHUB + "/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+    "studiario": "https://github.com/Sh909/Sh909.github.io/releases/download/studiario-mac-1.2/Studiario-Mac-1.2.zip",
+}
 PIXEL_ITCH = "https://angel909sh.itch.io/pixelapp"
 SVG_ITCH = "https://angel909sh.itch.io/svg-character"
 SVG_GITHUB = "https://github.com/Sh909/SVG-Character"
@@ -37,12 +45,15 @@ GITHUB = "https://github.com/Sh909"
 CONTACT = "/studiario/#contact"
 EMAIL = "angelfernandez94.af@gmail.com"
 EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otra pestaña
-UPDATED = "2026-12-20"
+UPDATED = "2026-12-30"
 PRIVACY_UPDATED = "2026-12-20"  # las páginas de privacidad: las escribe make_privacy.py, en el proyecto de Studiario
 IMG_PRIVACY_UPDATED = "2026-12-23"  # sitemap; la fecha visible está en tools/img-privacy/*.txt
 PDF_PRIVACY_UPDATED = "2026-12-29"  # sitemap; la fecha visible está en tools/pdf-privacy/*.txt
-ORDER = ["studiario", "img", "phonevision", "pixel", "svg"]
-SLUG = {"studiario": "studiario", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
+ORDER = ["studiario", "pdf", "img", "phonevision", "pixel", "svg"]
+SLUG = {"studiario": "studiario", "pdf": "pdf-simple", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
+for _l in LANGS:
+    FAQ[_l]["pdf"] = PDF_FAQ[_l]
+    SEO[_l]["pdf"], SEO[_l]["pdf_desc"] = PDF_SEO[_l]
 _verify = ROOT / "tools/google-site-verification.txt"
 VERIFY = (f'\n<meta name="google-site-verification" content="{_verify.read_text().strip()}">'
           if _verify.exists() and _verify.read_text().strip() else "")
@@ -94,12 +105,27 @@ def info(app, lang):
         privacy = "/" + privacy_page(lang)
         return dict(
             name=s["name"], subtitle=s["subtitle"], promo=s["promo"], keywords=kw(s["keywords"], 12),
-            desc=s["description"], icon="studiario", platforms="iPhone · iPad", type="MobileApplication",
-            os="iOS 17, iPadOS 17", category="EducationalApplication",
-            chips=[t["no_accounts"], t["languages_n"].format(n=15), "iOS 17+"], hot=t["beta"],
-            buttons=[(t["join_beta"], TESTFLIGHT, False, "btn")],
+            desc=s["description"], icon="studiario", platforms="iPhone · iPad · Mac", type="MobileApplication",
+            os="iOS 17, iPadOS 17, macOS 14", category="EducationalApplication",
+            chips=[t["no_accounts"], t["languages_n"].format(n=15), "iOS 17+ · macOS 14+"], hot=t["beta"],
+            buttons=[(t["join_beta"], TESTFLIGHT, False, "btn"), (MAC[lang][0], MAC_FILES[app], False, "btn alt")],
             more=[(t["support"], "#support" if lang == "en" else "/studiario/#support"), (t["privacy"], privacy)],
-            ld={"installUrl": TESTFLIGHT})
+            ld={"installUrl": TESTFLIGHT, "downloadUrl": MAC_FILES[app]})
+    if app == "pdf":
+        s = PDF[lang]
+        desc = (ROOT / f"tools/pdf-description/{lang}.txt").read_text()
+        if not PDF_PUBLISHED:  # el primer párrafo habla de iPhone y iPad, que aún no se pueden descargar
+            desc = desc.split("\n\n", 1)[1]
+        store_button = [(t["appstore"], PDF_STORE, False, "btn")] if PDF_PUBLISHED else []
+        return dict(
+            name=s["name"], subtitle=s["subtitle"], promo=s["promo"], keywords=kw(s["keywords"], 12),
+            desc=desc, icon="pdf-simple", platforms="iPhone · iPad · Mac" if PDF_PUBLISHED else "Mac",
+            type="SoftwareApplication", os="iOS 17, iPadOS 17, macOS 14" if PDF_PUBLISHED else "macOS 14",
+            category="BusinessApplication", chips=[t["free"], t["open_source"], t["offline"], t["languages_n"].format(n=17)], hot=None,
+            buttons=store_button + [(MAC[lang][0], MAC_FILES[app], False, "btn alt" if PDF_PUBLISHED else "btn"),
+                                    (t["github"] + " ↗", PDF_GITHUB, True, "btn alt")],
+            more=[(t["privacy"], pdf_page(lang if lang in PDF_LANGS else "en"))],
+            ld={"downloadUrl": MAC_FILES[app], "codeRepository": PDF_GITHUB, "sameAs": [PDF_GITHUB]})
     if app == "img":
         s = store(app, lang)
         return dict(
@@ -296,7 +322,9 @@ def person_node():
 
 def card(app, lang):
     a, u = info(app, lang), UI[lang]
-    kind = f'\n        <p class="kind">{escape(a["subtitle"])}</p>' if app in ("studiario", "img", "phonevision") else ""
+    # Desde la portada, la descarga para Mac pasa por los pasos de instalación, que hacen falta para abrirla.
+    a["buttons"] = [(b[0], path(lang, app) + "#mac", *b[2:]) if b[1] == MAC_FILES.get(app) else b for b in a["buttons"]]
+    kind = f'\n        <p class="kind">{escape(a["subtitle"])}</p>' if app in ("studiario", "pdf", "img", "phonevision") else ""
     # El enlace nombra la app: Google pide textos de enlace que se entiendan por sí solos.
     sep, short = {"ja": "：", "fr": " : "}.get(lang, ": "), SEO[lang][app].split(" | ")[1]
     more = f'<a href="{path(lang, app)}">{escape(u["learn_more"] + sep + short)} ›</a>' + more_links(a)
@@ -343,6 +371,7 @@ def home(lang):
     <h2>{escape(t["h_apps"])}</h2>
     <div class="grid">
 {card("studiario", lang)}
+{card("pdf", lang)}
 {card("img", lang)}
 {card("phonevision", lang)}
     </div>
@@ -369,6 +398,11 @@ def app_page(app, lang):
     alt = f"{a['name']}: {a['subtitle']}"
     # Safari en iPhone y iPad muestra arriba el icono de la app y el botón para abrir la App Store.
     banner = f'<meta name="apple-itunes-app" content="app-id={IMG_STORE.rsplit("id", 1)[1]}">\n' if app == "img" else ""
+    install = ""
+    if app in MAC_FILES:
+        label, heading, *steps, note = MAC[lang]
+        install = (f'<section class="faq" id="mac">\n<h2>{escape(heading)}</h2>\n<ol>{"".join(f"<li>{escape(x)}</li>" for x in steps)}</ol>\n'
+                   f'<p>{escape(note)}</p>\n<p class="links"><a class="btn" href="{MAC_FILES[app]}">{escape(label)}</a></p>\n</section>\n')
     faq = "".join(f"<h3>{escape(q)}</h3><p>{escape(x)}</p>" for q, x in FAQ[lang][app])
     title = SEO[lang][app]
     tagline = a["subtitle"] if app == "img" else title.split(" | ")[0]
@@ -405,7 +439,7 @@ def app_page(app, lang):
   <article class="about">
 {body}
   </article>
-  <section class="faq">
+{install}  <section class="faq">
     <h2>{escape(FAQ[lang]["h"])}</h2>
     {faq}
   </section>
@@ -448,10 +482,10 @@ def img_privacy(lang):
 
 
 def pdf_privacy(lang):
-    home = path(lang) if lang in LANGS else "/"  # sin portada en sueco y finés
+    home = path(lang if lang in LANGS else "en", "pdf")  # la página de la app no está en sueco ni en finés
     store = (PDF_STORE, PDF_APPSTORE.get(lang) or T[lang]["appstore"]) if PDF_PUBLISHED else None
     return privacy_html(lang, "pdf-privacy", PDF_LANGS, PDF_NATIVE, PDF_LOCALE, pdf_page,
-                        "pdf-simple", "Mac · iPhone · iPad", PDF_PRIVACY_CSS, lambda app: (home, "‹ AngelF"), store)
+                        "pdf-simple", "Mac · iPhone · iPad", PDF_PRIVACY_CSS, lambda app: (home, "‹ " + app), store)
 
 
 def privacy_html(lang, folder, languages, native, locale, address, icon, platforms, css, back, store=None):
@@ -506,10 +540,9 @@ def sitemap():
     alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{url(l, "img")}privacy.html"/>'
                    for h, l in [(l, l) for l in LANGS] + [("x-default", "en")])
     entries += [f"  <url>\n    <loc>{url(l, 'img')}privacy.html</loc>\n    <lastmod>{IMG_PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in LANGS]
-    if PDF_PUBLISHED:
-        alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}{pdf_page(l)}"/>'
-                       for h, l in [(l, l) for l in PDF_LANGS] + [("x-default", "en")])
-        entries += [f"  <url>\n    <loc>{SITE}{pdf_page(l)}</loc>\n    <lastmod>{PDF_PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in PDF_LANGS]
+    alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}{pdf_page(l)}"/>'
+                   for h, l in [(l, l) for l in PDF_LANGS] + [("x-default", "en")])
+    entries += [f"  <url>\n    <loc>{SITE}{pdf_page(l)}</loc>\n    <lastmod>{PDF_PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in PDF_LANGS]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(entries) + "\n</urlset>\n")

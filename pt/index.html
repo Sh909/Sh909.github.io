@@ -104,7 +104,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-30"
   },
   {
    "@type": "Person",
@@ -130,7 +130,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
       "@id": "https://sh909.github.io/pt/studiario/#app",
       "name": "Studiario",
       "description": "Sublinha os teus PDF, toma apontamentos num canvas ligado a cada página, resolve equações e revê com cartões. Sem conta nem anúncios: tudo fica no dispositivo.",
-      "operatingSystem": "iOS 17, iPadOS 17",
+      "operatingSystem": "iOS 17, iPadOS 17, macOS 14",
       "applicationCategory": "EducationalApplication",
       "image": "https://sh909.github.io/img/studiario.png",
       "url": "https://sh909.github.io/pt/studiario/",
@@ -140,12 +140,38 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
        "@id": "https://sh909.github.io/#me"
       },
       "alternateName": "Estuda PDF com apontamentos",
-      "installUrl": "https://testflight.apple.com/join/ndDvgDE2"
+      "installUrl": "https://testflight.apple.com/join/ndDvgDE2",
+      "downloadUrl": "https://github.com/Sh909/Sh909.github.io/releases/download/studiario-mac-1.2/Studiario-Mac-1.2.zip"
      }
     },
     {
      "@type": "ListItem",
      "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "@id": "https://sh909.github.io/pt/pdf-simple/#app",
+      "name": "PDF Simples",
+      "description": "Altere o texto e as imagens reais, rasure de forma definitiva e assine, tudo no seu dispositivo. O ficheiro original nunca é modificado.",
+      "operatingSystem": "macOS 14",
+      "applicationCategory": "BusinessApplication",
+      "image": "https://sh909.github.io/img/pdf-simple.png",
+      "url": "https://sh909.github.io/pt/pdf-simple/",
+      "keywords": "editor, preencher, juntar, dividir, rasurar, anotar",
+      "inLanguage": "pt",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      },
+      "alternateName": "Texto, imagens e formulários",
+      "downloadUrl": "https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+      "codeRepository": "https://github.com/Sh909/pdf-simple",
+      "sameAs": [
+       "https://github.com/Sh909/pdf-simple"
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "item": {
       "@type": "MobileApplication",
       "@id": "https://sh909.github.io/pt/img-medidas/#app",
@@ -172,7 +198,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/pt/phonevision/#app",
@@ -196,7 +222,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/pt/pixelapp/#app",
@@ -222,7 +248,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/pt/svg-character/#app",
@@ -281,12 +307,23 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
         <a class="card-head" href="/pt/studiario/"><picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3></a>
         <p class="kind">Estuda PDF com apontamentos</p>
-        <p class="platforms">iPhone · iPad</p>
+        <p class="platforms">iPhone · iPad · Mac</p>
         <p class="desc">Sublinha os teus PDF, toma apontamentos num canvas ligado a cada página, resolve equações e revê com cartões. Sem conta nem anúncios: tudo fica no dispositivo.</p>
-        <ul class="chips"><li class="hot">Beta pública no TestFlight</li><li>Sem contas</li><li>15 idiomas</li><li>iOS 17+</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Participar na beta</a></p>
+        <ul class="chips"><li class="hot">Beta pública no TestFlight</li><li>Sem contas</li><li>15 idiomas</li><li>iOS 17+ · macOS 14+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Participar na beta</a> <a class="btn alt" href="/pt/studiario/#mac">Descarregar para Mac</a></p>
         <p class="more"><a href="/pt/studiario/">Mais sobre a app: Studiario ›</a><a href="/studiario/#support">Suporte ›</a><a href="/pt/studiario/privacy.html">Privacidade ›</a></p>
         <ul class="tags"><li>sublinhar</li><li>destacar</li><li>cartões</li><li>anotar</li><li>epub</li><li>matemática</li></ul>
+      </article>
+      <article class="card" id="pdf-simple">
+        <a class="card-head" href="/pt/pdf-simple/"><picture><source srcset="/img/pdf-simple.avif" type="image/avif"><img class="icon" src="/img/pdf-simple.png" alt="PDF Simples" width="96" height="96" loading="lazy" decoding="async"></picture>
+        <h3>PDF Simples</h3></a>
+        <p class="kind">Texto, imagens e formulários</p>
+        <p class="platforms">Mac</p>
+        <p class="desc">Altere o texto e as imagens reais, rasure de forma definitiva e assine, tudo no seu dispositivo. O ficheiro original nunca é modificado.</p>
+        <ul class="chips"><li>Grátis</li><li>Código aberto</li><li>Funciona sem internet</li><li>17 idiomas</li></ul>
+        <p class="links"><a class="btn" href="/pt/pdf-simple/#mac">Descarregar para Mac</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">Código no GitHub ↗</a></p>
+        <p class="more"><a href="/pt/pdf-simple/">Mais sobre a app: PDF Simples ›</a><a href="/pt/pdf-simple/privacy.html">Privacidade ›</a></p>
+        <ul class="tags"><li>editor</li><li>preencher</li><li>juntar</li><li>dividir</li><li>rasurar</li><li>anotar</li></ul>
       </article>
       <article class="card" id="img-medidas">
         <a class="card-head" href="/pt/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG Medidas: medir em fotos" width="96" height="96" loading="lazy" decoding="async"></picture>

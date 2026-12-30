@@ -104,7 +104,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-30"
   },
   {
    "@type": "Person",
@@ -130,7 +130,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
       "@id": "https://sh909.github.io/it/studiario/#app",
       "name": "Studiario",
       "description": "Evidenzia i PDF, prendi appunti su un canvas collegato a ogni pagina, risolvi equazioni e ripassa con le schede. Niente account né pubblicità.",
-      "operatingSystem": "iOS 17, iPadOS 17",
+      "operatingSystem": "iOS 17, iPadOS 17, macOS 14",
       "applicationCategory": "EducationalApplication",
       "image": "https://sh909.github.io/img/studiario.png",
       "url": "https://sh909.github.io/it/studiario/",
@@ -140,12 +140,38 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
        "@id": "https://sh909.github.io/#me"
       },
       "alternateName": "Studia i PDF con gli appunti",
-      "installUrl": "https://testflight.apple.com/join/ndDvgDE2"
+      "installUrl": "https://testflight.apple.com/join/ndDvgDE2",
+      "downloadUrl": "https://github.com/Sh909/Sh909.github.io/releases/download/studiario-mac-1.2/Studiario-Mac-1.2.zip"
      }
     },
     {
      "@type": "ListItem",
      "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "@id": "https://sh909.github.io/it/pdf-simple/#app",
+      "name": "PDF Semplice",
+      "description": "Modifica il testo e le immagini reali, oscura i dati in modo definitivo e firma, tutto sul tuo dispositivo. Il file originale non viene mai modificato.",
+      "operatingSystem": "macOS 14",
+      "applicationCategory": "BusinessApplication",
+      "image": "https://sh909.github.io/img/pdf-simple.png",
+      "url": "https://sh909.github.io/it/pdf-simple/",
+      "keywords": "editor, compilare, unire, dividere, oscurare, annotare",
+      "inLanguage": "it",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      },
+      "alternateName": "Testo, immagini e moduli",
+      "downloadUrl": "https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+      "codeRepository": "https://github.com/Sh909/pdf-simple",
+      "sameAs": [
+       "https://github.com/Sh909/pdf-simple"
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "item": {
       "@type": "MobileApplication",
       "@id": "https://sh909.github.io/it/img-medidas/#app",
@@ -172,7 +198,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/it/phonevision/#app",
@@ -196,7 +222,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/it/pixelapp/#app",
@@ -222,7 +248,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/it/svg-character/#app",
@@ -281,12 +307,23 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
         <a class="card-head" href="/it/studiario/"><picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3></a>
         <p class="kind">Studia i PDF con gli appunti</p>
-        <p class="platforms">iPhone · iPad</p>
+        <p class="platforms">iPhone · iPad · Mac</p>
         <p class="desc">Evidenzia i PDF, prendi appunti su un canvas collegato a ogni pagina, risolvi equazioni e ripassa con le schede. Niente account né pubblicità.</p>
-        <ul class="chips"><li class="hot">Beta pubblica su TestFlight</li><li>Nessun account</li><li>15 lingue</li><li>iOS 17+</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Partecipa alla beta</a></p>
+        <ul class="chips"><li class="hot">Beta pubblica su TestFlight</li><li>Nessun account</li><li>15 lingue</li><li>iOS 17+ · macOS 14+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Partecipa alla beta</a> <a class="btn alt" href="/it/studiario/#mac">Scarica per Mac</a></p>
         <p class="more"><a href="/it/studiario/">Scopri l’app: Studiario ›</a><a href="/studiario/#support">Assistenza ›</a><a href="/it/studiario/privacy.html">Privacy ›</a></p>
         <ul class="tags"><li>evidenziare</li><li>sottolineare</li><li>schede</li><li>annotare</li><li>epub</li><li>matematica</li></ul>
+      </article>
+      <article class="card" id="pdf-simple">
+        <a class="card-head" href="/it/pdf-simple/"><picture><source srcset="/img/pdf-simple.avif" type="image/avif"><img class="icon" src="/img/pdf-simple.png" alt="PDF Semplice" width="96" height="96" loading="lazy" decoding="async"></picture>
+        <h3>PDF Semplice</h3></a>
+        <p class="kind">Testo, immagini e moduli</p>
+        <p class="platforms">Mac</p>
+        <p class="desc">Modifica il testo e le immagini reali, oscura i dati in modo definitivo e firma, tutto sul tuo dispositivo. Il file originale non viene mai modificato.</p>
+        <ul class="chips"><li>Gratis</li><li>Open source</li><li>Funziona offline</li><li>17 lingue</li></ul>
+        <p class="links"><a class="btn" href="/it/pdf-simple/#mac">Scarica per Mac</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">Codice su GitHub ↗</a></p>
+        <p class="more"><a href="/it/pdf-simple/">Scopri l’app: PDF Semplice ›</a><a href="/it/pdf-simple/privacy.html">Privacy ›</a></p>
+        <ul class="tags"><li>editor</li><li>compilare</li><li>unire</li><li>dividere</li><li>oscurare</li><li>annotare</li></ul>
       </article>
       <article class="card" id="img-medidas">
         <a class="card-head" href="/it/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG Misure: misura sulle foto" width="96" height="96" loading="lazy" decoding="async"></picture>

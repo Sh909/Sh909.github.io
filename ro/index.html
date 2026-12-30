@@ -104,7 +104,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-30"
   },
   {
    "@type": "Person",
@@ -130,7 +130,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
       "@id": "https://sh909.github.io/ro/studiario/#app",
       "name": "Studiario",
       "description": "Evidențiază PDF-urile, ia notițe pe o pânză legată de fiecare pagină, rezolvă ecuații și recapitulează cu carduri. Fără cont, fără reclame.",
-      "operatingSystem": "iOS 17, iPadOS 17",
+      "operatingSystem": "iOS 17, iPadOS 17, macOS 14",
       "applicationCategory": "EducationalApplication",
       "image": "https://sh909.github.io/img/studiario.png",
       "url": "https://sh909.github.io/ro/studiario/",
@@ -140,12 +140,38 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
        "@id": "https://sh909.github.io/#me"
       },
       "alternateName": "Învață din PDF cu notițe",
-      "installUrl": "https://testflight.apple.com/join/ndDvgDE2"
+      "installUrl": "https://testflight.apple.com/join/ndDvgDE2",
+      "downloadUrl": "https://github.com/Sh909/Sh909.github.io/releases/download/studiario-mac-1.2/Studiario-Mac-1.2.zip"
      }
     },
     {
      "@type": "ListItem",
      "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "@id": "https://sh909.github.io/ro/pdf-simple/#app",
+      "name": "PDF Simplu",
+      "description": "Modifică textul și imaginile reale, cenzurează definitiv datele sensibile și semnează, totul pe dispozitivul tău. Originalul nu se modifică niciodată.",
+      "operatingSystem": "macOS 14",
+      "applicationCategory": "BusinessApplication",
+      "image": "https://sh909.github.io/img/pdf-simple.png",
+      "url": "https://sh909.github.io/ro/pdf-simple/",
+      "keywords": "editor, completare, combinare, divizare, cenzurare, evidențiere",
+      "inLanguage": "ro",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      },
+      "alternateName": "Text, imagini și formulare",
+      "downloadUrl": "https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+      "codeRepository": "https://github.com/Sh909/pdf-simple",
+      "sameAs": [
+       "https://github.com/Sh909/pdf-simple"
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "item": {
       "@type": "MobileApplication",
       "@id": "https://sh909.github.io/ro/img-medidas/#app",
@@ -172,7 +198,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ro/phonevision/#app",
@@ -196,7 +222,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ro/pixelapp/#app",
@@ -222,7 +248,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ro/svg-character/#app",
@@ -281,12 +307,23 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
         <a class="card-head" href="/ro/studiario/"><picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3></a>
         <p class="kind">Învață din PDF cu notițe</p>
-        <p class="platforms">iPhone · iPad</p>
+        <p class="platforms">iPhone · iPad · Mac</p>
         <p class="desc">Evidențiază PDF-urile, ia notițe pe o pânză legată de fiecare pagină, rezolvă ecuații și recapitulează cu carduri. Fără cont, fără reclame.</p>
-        <ul class="chips"><li class="hot">Beta publică în TestFlight</li><li>Fără cont</li><li>15 limbi</li><li>iOS 17+</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Intră în beta</a></p>
+        <ul class="chips"><li class="hot">Beta publică în TestFlight</li><li>Fără cont</li><li>15 limbi</li><li>iOS 17+ · macOS 14+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Intră în beta</a> <a class="btn alt" href="/ro/studiario/#mac">Descarcă pentru Mac</a></p>
         <p class="more"><a href="/ro/studiario/">Mai multe despre aplicație: Studiario ›</a><a href="/studiario/#support">Asistență ›</a><a href="/ro/studiario/privacy.html">Confidențialitate ›</a></p>
         <ul class="tags"><li>studiu</li><li>evidențiere</li><li>carduri</li><li>adnotare</li><li>epub</li><li>matematică</li></ul>
+      </article>
+      <article class="card" id="pdf-simple">
+        <a class="card-head" href="/ro/pdf-simple/"><picture><source srcset="/img/pdf-simple.avif" type="image/avif"><img class="icon" src="/img/pdf-simple.png" alt="PDF Simplu" width="96" height="96" loading="lazy" decoding="async"></picture>
+        <h3>PDF Simplu</h3></a>
+        <p class="kind">Text, imagini și formulare</p>
+        <p class="platforms">Mac</p>
+        <p class="desc">Modifică textul și imaginile reale, cenzurează definitiv datele sensibile și semnează, totul pe dispozitivul tău. Originalul nu se modifică niciodată.</p>
+        <ul class="chips"><li>Gratuit</li><li>Open source</li><li>Funcționează offline</li><li>17 limbi</li></ul>
+        <p class="links"><a class="btn" href="/ro/pdf-simple/#mac">Descarcă pentru Mac</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">Cod pe GitHub ↗</a></p>
+        <p class="more"><a href="/ro/pdf-simple/">Mai multe despre aplicație: PDF Simplu ›</a><a href="/ro/pdf-simple/privacy.html">Confidențialitate ›</a></p>
+        <ul class="tags"><li>editor</li><li>completare</li><li>combinare</li><li>divizare</li><li>cenzurare</li><li>evidențiere</li></ul>
       </article>
       <article class="card" id="img-medidas">
         <a class="card-head" href="/ro/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG Măsurători pe fotografii" width="96" height="96" loading="lazy" decoding="async"></picture>

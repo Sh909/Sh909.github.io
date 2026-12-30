@@ -135,7 +135,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-30"
   },
   {
    "@type": "Person",
@@ -161,7 +161,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
       "@id": "https://sh909.github.io/studiario/#app",
       "name": "Studiario",
       "description": "Highlight your PDFs, take notes on a canvas linked to every page, solve equations and review with smart flashcards. No account, no ads, everything stays on your device.",
-      "operatingSystem": "iOS 17, iPadOS 17",
+      "operatingSystem": "iOS 17, iPadOS 17, macOS 14",
       "applicationCategory": "EducationalApplication",
       "image": "https://sh909.github.io/img/studiario.png",
       "url": "https://sh909.github.io/studiario/",
@@ -171,12 +171,38 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
        "@id": "https://sh909.github.io/#me"
       },
       "alternateName": "Study PDFs with linked notes",
-      "installUrl": "https://testflight.apple.com/join/ndDvgDE2"
+      "installUrl": "https://testflight.apple.com/join/ndDvgDE2",
+      "downloadUrl": "https://github.com/Sh909/Sh909.github.io/releases/download/studiario-mac-1.2/Studiario-Mac-1.2.zip"
      }
     },
     {
      "@type": "ListItem",
      "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "@id": "https://sh909.github.io/pdf-simple/#app",
+      "name": "PDF Ease",
+      "description": "Change the real text and images in your PDFs, redact for good and sign, all on your device. Your original file is never modified.",
+      "operatingSystem": "macOS 14",
+      "applicationCategory": "BusinessApplication",
+      "image": "https://sh909.github.io/img/pdf-simple.png",
+      "url": "https://sh909.github.io/pdf-simple/",
+      "keywords": "editor, fill, redact, merge, split, annotate",
+      "inLanguage": "en",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      },
+      "alternateName": "Text, images & forms, offline",
+      "downloadUrl": "https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+      "codeRepository": "https://github.com/Sh909/pdf-simple",
+      "sameAs": [
+       "https://github.com/Sh909/pdf-simple"
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "item": {
       "@type": "MobileApplication",
       "@id": "https://sh909.github.io/img-medidas/#app",
@@ -203,7 +229,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/phonevision/#app",
@@ -227,7 +253,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/pixelapp/#app",
@@ -253,7 +279,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/svg-character/#app",
@@ -312,12 +338,23 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
         <a class="card-head" href="/studiario/"><picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3></a>
         <p class="kind">Study PDFs with linked notes</p>
-        <p class="platforms">iPhone · iPad</p>
+        <p class="platforms">iPhone · iPad · Mac</p>
         <p class="desc">Highlight your PDFs, take notes on a canvas linked to every page, solve equations and review with smart flashcards. No account, no ads, everything stays on your device.</p>
-        <ul class="chips"><li class="hot">Public beta on TestFlight</li><li>No accounts</li><li>15 languages</li><li>iOS 17+</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Join the beta</a></p>
+        <ul class="chips"><li class="hot">Public beta on TestFlight</li><li>No accounts</li><li>15 languages</li><li>iOS 17+ · macOS 14+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">Join the beta</a> <a class="btn alt" href="/studiario/#mac">Download for Mac</a></p>
         <p class="more"><a href="/studiario/">More about the app: Studiario ›</a><a href="#support">Support ›</a><a href="/studiario/privacy.html">Privacy ›</a></p>
         <ul class="tags"><li>highlight</li><li>flashcards</li><li>annotate</li><li>epub</li><li>math</li><li>equation</li></ul>
+      </article>
+      <article class="card" id="pdf-simple">
+        <a class="card-head" href="/pdf-simple/"><picture><source srcset="/img/pdf-simple.avif" type="image/avif"><img class="icon" src="/img/pdf-simple.png" alt="PDF Ease" width="96" height="96" loading="lazy" decoding="async"></picture>
+        <h3>PDF Ease</h3></a>
+        <p class="kind">Text, images &amp; forms, offline</p>
+        <p class="platforms">Mac</p>
+        <p class="desc">Change the real text and images in your PDFs, redact for good and sign, all on your device. Your original file is never modified.</p>
+        <ul class="chips"><li>Free</li><li>Open source</li><li>Works offline</li><li>17 languages</li></ul>
+        <p class="links"><a class="btn" href="/pdf-simple/#mac">Download for Mac</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">Code on GitHub ↗</a></p>
+        <p class="more"><a href="/pdf-simple/">More about the app: PDF Ease ›</a><a href="/pdf-simple/privacy.html">Privacy ›</a></p>
+        <ul class="tags"><li>editor</li><li>fill</li><li>redact</li><li>merge</li><li>split</li><li>annotate</li></ul>
       </article>
       <article class="card" id="img-medidas">
         <a class="card-head" href="/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG Measures: Photo Measure" width="96" height="96" loading="lazy" decoding="async"></picture>

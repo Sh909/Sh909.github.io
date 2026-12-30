@@ -1,0 +1,27 @@
+Modifica PDF su iPhone, iPad e Mac: correggi il testo, cambia le immagini, firma contratti, compila moduli e oscura dati. Funziona offline e senza account.
+
+PDF Semplice modifica ciò che si trova davvero nel tuo PDF: il testo, le immagini e le pagine. Non copre nulla con riquadri bianchi e non trasforma le pagine in foto. E salva sempre una copia, così l’originale resta com’era.
+
+MODIFICA
+• Cambia, sposta, elimina o aggiungi testo, con font, dimensione e colore
+• Aggiungi, sostituisci, sposta e ridimensiona le immagini
+• Riordina, ruota, elimina, estrai e unisci pagine, oppure dividi un PDF
+
+RIVEDI E FIRMA
+• Evidenzia, sottolinea e aggiungi note, frecce, forme e timbri
+• Compila moduli
+• Firma con la tua firma autografa
+
+PRIVACY
+• Oscura testo o aree: il contenuto viene rimosso dal file, non solo coperto
+• Proteggi la copia con una password
+• Nessun account, nessuna pubblicità, nessun tracciamento. I tuoi documenti non lasciano il dispositivo
+
+E INOLTRE
+• Riconosci il testo delle pagine scansionate (OCR), nelle lingue supportate dal tuo sistema
+• Crea un PDF dalle foto
+• Leggi una o due pagine alla volta, cerca, stampa e riduci le dimensioni
+• Testo verticale giapponese
+• 17 lingue e supporto per VoiceOver
+
+Alcuni PDF contengono elementi che non si possono modificare in sicurezza. In questo caso l’app ti avvisa e lascia il documento com’era. La firma è un’immagine, non una firma digitale con certificato.

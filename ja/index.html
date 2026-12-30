@@ -104,7 +104,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-30"
   },
   {
    "@type": "Person",
@@ -130,7 +130,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
       "@id": "https://sh909.github.io/ja/studiario/#app",
       "name": "Studiario",
       "description": "PDFにマーカーを引き、ページごとのキャンバスにノートを取り、方程式を解き、賢い単語カードで復習。アカウント不要・広告なし。データはすべて端末内に保存されます。",
-      "operatingSystem": "iOS 17, iPadOS 17",
+      "operatingSystem": "iOS 17, iPadOS 17, macOS 14",
       "applicationCategory": "EducationalApplication",
       "image": "https://sh909.github.io/img/studiario.png",
       "url": "https://sh909.github.io/ja/studiario/",
@@ -140,12 +140,38 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
        "@id": "https://sh909.github.io/#me"
       },
       "alternateName": "PDFとノートで学ぶ勉強アプリ",
-      "installUrl": "https://testflight.apple.com/join/ndDvgDE2"
+      "installUrl": "https://testflight.apple.com/join/ndDvgDE2",
+      "downloadUrl": "https://github.com/Sh909/Sh909.github.io/releases/download/studiario-mac-1.2/Studiario-Mac-1.2.zip"
      }
     },
     {
      "@type": "ListItem",
      "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "@id": "https://sh909.github.io/ja/pdf-simple/#app",
+      "name": "シンプルPDF",
+      "description": "PDFの文字や画像をそのまま編集し、墨消しや署名もすべてデバイス上で行えます。元のファイルは変更されません。",
+      "operatingSystem": "macOS 14",
+      "applicationCategory": "BusinessApplication",
+      "image": "https://sh909.github.io/img/pdf-simple.png",
+      "url": "https://sh909.github.io/ja/pdf-simple/",
+      "keywords": "画像, 分割, 圧縮, 縦書き, 書き込み, ハイライト",
+      "inLanguage": "ja",
+      "author": {
+       "@id": "https://sh909.github.io/#me"
+      },
+      "alternateName": "結合や注釈、フォーム入力もオフラインで",
+      "downloadUrl": "https://github.com/Sh909/pdf-simple/releases/download/v1.13.6/PDF-Simple-1.13.6.zip",
+      "codeRepository": "https://github.com/Sh909/pdf-simple",
+      "sameAs": [
+       "https://github.com/Sh909/pdf-simple"
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "item": {
       "@type": "MobileApplication",
       "@id": "https://sh909.github.io/ja/img-medidas/#app",
@@ -172,7 +198,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ja/phonevision/#app",
@@ -196,7 +222,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ja/pixelapp/#app",
@@ -222,7 +248,7 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "SoftwareApplication",
       "@id": "https://sh909.github.io/ja/svg-character/#app",
@@ -281,12 +307,23 @@ if(l){L.replace(new URL(l.href).pathname+L.search);return}}
         <a class="card-head" href="/ja/studiario/"><picture><source srcset="/img/studiario.avif" type="image/avif"><img class="icon" src="/img/studiario.png" alt="Studiario" width="96" height="96" loading="lazy" decoding="async"></picture>
         <h3>Studiario</h3></a>
         <p class="kind">PDFとノートで学ぶ勉強アプリ</p>
-        <p class="platforms">iPhone · iPad</p>
+        <p class="platforms">iPhone · iPad · Mac</p>
         <p class="desc">PDFにマーカーを引き、ページごとのキャンバスにノートを取り、方程式を解き、賢い単語カードで復習。アカウント不要・広告なし。データはすべて端末内に保存されます。</p>
-        <ul class="chips"><li class="hot">TestFlightで公開ベータ中</li><li>アカウント不要</li><li>15言語</li><li>iOS 17+</li></ul>
-        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">ベータに参加</a></p>
+        <ul class="chips"><li class="hot">TestFlightで公開ベータ中</li><li>アカウント不要</li><li>15言語</li><li>iOS 17+ · macOS 14+</li></ul>
+        <p class="links"><a class="btn" href="https://testflight.apple.com/join/ndDvgDE2">ベータに参加</a> <a class="btn alt" href="/ja/studiario/#mac">Mac用をダウンロード</a></p>
         <p class="more"><a href="/ja/studiario/">アプリの詳細：Studiario ›</a><a href="/studiario/#support">サポート ›</a><a href="/ja/studiario/privacy.html">プライバシー ›</a></p>
         <ul class="tags"><li>マーカー</li><li>単語カード</li><li>暗記</li><li>注釈</li><li>EPUB</li><li>数学</li></ul>
+      </article>
+      <article class="card" id="pdf-simple">
+        <a class="card-head" href="/ja/pdf-simple/"><picture><source srcset="/img/pdf-simple.avif" type="image/avif"><img class="icon" src="/img/pdf-simple.png" alt="シンプルPDF" width="96" height="96" loading="lazy" decoding="async"></picture>
+        <h3>シンプルPDF</h3></a>
+        <p class="kind">結合や注釈、フォーム入力もオフラインで</p>
+        <p class="platforms">Mac</p>
+        <p class="desc">PDFの文字や画像をそのまま編集し、墨消しや署名もすべてデバイス上で行えます。元のファイルは変更されません。</p>
+        <ul class="chips"><li>無料</li><li>オープンソース</li><li>オフラインで使える</li><li>17言語</li></ul>
+        <p class="links"><a class="btn" href="/ja/pdf-simple/#mac">Mac用をダウンロード</a> <a class="btn alt" href="https://github.com/Sh909/pdf-simple" target="_blank" rel="noopener">GitHubでコードを見る ↗</a></p>
+        <p class="more"><a href="/ja/pdf-simple/">アプリの詳細：シンプルPDF ›</a><a href="/ja/pdf-simple/privacy.html">プライバシー ›</a></p>
+        <ul class="tags"><li>画像</li><li>分割</li><li>圧縮</li><li>縦書き</li><li>書き込み</li><li>ハイライト</li></ul>
       </article>
       <article class="card" id="img-medidas">
         <a class="card-head" href="/ja/img-medidas/"><picture><source srcset="/img/img-medidas.avif" type="image/avif"><img class="icon" src="/img/img-medidas.png" alt="IMG 寸法 - 写真で測る" width="96" height="96" loading="lazy" decoding="async"></picture>

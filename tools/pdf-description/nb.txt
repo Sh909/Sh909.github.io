@@ -1,0 +1,27 @@
+Rediger PDF-er på iPhone, iPad og Mac: rett tekst, endre bilder, signer kontrakter, fyll ut skjemaer og sensurer data. Virker frakoblet og uten konto.
+
+PDF Enkelt redigerer det som faktisk er i PDF-en din: teksten, bildene og sidene. Ingenting dekkes med hvite felt, og sidene gjøres ikke om til bilder. Appen arkiverer alltid en kopi, så originalen blir som den var.
+
+REDIGER
+• Endre, flytt, slett eller legg til tekst, med font, størrelse og farge
+• Legg til, erstatt, flytt og skaler bilder
+• Omorganiser, roter, slett, trekk ut og slå sammen sider, eller del en PDF
+
+GJENNOMGÅ OG SIGNER
+• Uthev, understrek og legg til notater, piler, figurer og stempler
+• Fyll ut skjemaer
+• Signer med din håndskrevne signatur
+
+PERSONVERN
+• Sensurer tekst eller områder: Innholdet fjernes fra filen, det dekkes ikke bare til
+• Beskytt kopien med et passord
+• Ingen konto, ingen reklame, ingen sporing. Dokumentene forlater ikke enheten din
+
+OG I TILLEGG
+• Gjenkjenn tekst på skannede sider (OCR), på språkene systemet ditt støtter
+• Lag en PDF av bilder
+• Les én eller to sider om gangen, søk, skriv ut og reduser størrelsen
+• Vertikal japansk tekst
+• 17 språk og støtte for VoiceOver
+
+Noen PDF-er inneholder elementer som ikke kan endres trygt. Da gir appen beskjed og lar dokumentet være som det var. Signaturen er et bilde, ikke en digital signatur med sertifikat.
