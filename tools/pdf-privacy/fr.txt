@@ -1,0 +1,29 @@
+PDF Simplement — Politique de confidentialité
+Dernière mise à jour : 29 décembre 2026
+
+Résumé
+PDF Simplement ne collecte aucune donnée. L’app n’a ni comptes, ni publicités, ni statistiques, ni suivi, et ne se connecte pas à internet.
+
+Vos documents
+Les PDF, les photos et tout ce que vous écrivez sont traités sur votre appareil, y compris lors de la reconnaissance de texte dans les pages numérisées. Personne d’autre ne les reçoit, pas même le développeur.
+
+Ce que l’app enregistre sur votre appareil
+- Les copies que vous enregistrez : dans le dossier que vous choisissez.
+- Votre signature : seulement si vous demandez à la conserver. Vous pouvez la supprimer depuis l’app.
+- Les modifications non enregistrées : pour les récupérer si l’app se ferme de façon inattendue. Elles sont supprimées lorsque vous les enregistrez ou les abandonnez.
+- Vos préférences : comme la langue et la dernière police utilisée.
+Ces données peuvent être incluses dans les sauvegardes de votre appareil, que vous gérez avec Apple.
+
+Ce qui sort de l’app à votre demande
+Si vous enregistrez dans iCloud Drive ou un autre service, partagez ou imprimez un PDF, ce service applique sa propre politique.
+Lorsque vous touchez un lien dans un PDF, l’app affiche l’adresse et demande confirmation avant de l’ouvrir dans le navigateur.
+
+Rapports de plantage
+Si vous avez activé le partage des données d’analyse avec les développeurs dans les réglages de votre appareil, Apple peut envoyer au développeur des rapports sur les plantages de l’app. Ils ne contiennent pas vos documents.
+
+Modifications
+Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date.
+
+Contact
+Pour toute question, ouvrez un ticket sur https://github.com/Sh909/pdf-simple/issues
+Cette page est publique : n’y mettez ni données personnelles ni documents.

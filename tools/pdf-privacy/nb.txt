@@ -1,0 +1,29 @@
+PDF Enkelt — Personvernerklæring
+Sist oppdatert: 29. desember 2026
+
+Kort fortalt
+PDF Enkelt samler ikke inn noen data. Appen har ingen kontoer, reklame, statistikk eller sporing, og den kobler seg ikke til internett.
+
+Dokumentene dine
+PDF-er, bilder og alt du skriver, behandles på enheten din, også når appen gjenkjenner tekst på skannede sider. Ingen andre mottar dem, heller ikke utvikleren.
+
+Dette lagrer appen på enheten din
+- Kopiene du lagrer: i mappen du velger.
+- Signaturen din: bare hvis du ber om å beholde den. Du kan slette den i appen.
+- Endringer som ikke er lagret: for å kunne gjenopprette dem hvis appen lukkes uventet. De slettes når du lagrer eller forkaster dem.
+- Innstillingene dine: for eksempel språket og skriften du brukte sist.
+Disse dataene kan være med i sikkerhetskopiene av enheten din, som du selv administrerer via Apple.
+
+Dette forlater appen fordi du ber om det
+Hvis du lagrer en PDF i iCloud Drive eller en annen tjeneste, deler den eller skriver den ut, gjelder tjenestens egen personvernerklæring.
+Når du trykker på en lenke i en PDF, viser appen adressen og spør før den åpnes i nettleseren.
+
+Krasjrapporter
+Hvis du har slått på deling av analyse med utviklere i innstillingene på enheten, kan Apple sende utvikleren rapporter om krasj i appen. De inneholder ikke dokumentene dine.
+
+Endringer
+Hvis denne erklæringen endres, publiseres den nye versjonen på denne siden med dato.
+
+Kontakt
+Har du spørsmål, kan du opprette en sak på https://github.com/Sh909/pdf-simple/issues
+Siden er offentlig: Ikke legg ut personopplysninger eller dokumenter.

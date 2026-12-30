@@ -1,0 +1,29 @@
+PDF Semplice — Informativa sulla privacy
+Ultimo aggiornamento: 29 dicembre 2026
+
+In breve
+PDF Semplice non raccoglie alcun dato. Non ha account, pubblicità, statistiche né tracciamento e non si collega a internet.
+
+I tuoi documenti
+I PDF, le foto e tutto ciò che scrivi vengono elaborati sul tuo dispositivo, anche quando l’app riconosce il testo nelle pagine scansionate. Nessun altro li riceve, nemmeno chi sviluppa l’app.
+
+Cosa salva l’app sul tuo dispositivo
+- Le copie che salvi: nella cartella che scegli.
+- La tua firma: solo se chiedi di conservarla. Puoi eliminarla dall’app.
+- Le modifiche non salvate: per recuperarle se l’app si chiude all’improvviso. Vengono eliminate quando le salvi o le scarti.
+- Le tue preferenze: come la lingua e l’ultimo font usato.
+Questi dati possono essere inclusi nei backup del tuo dispositivo, che gestisci tu con Apple.
+
+Cosa esce dall’app perché lo chiedi tu
+Se salvi su iCloud Drive o su un altro servizio, condividi o stampi un PDF, quel servizio applica la propria informativa.
+Quando tocchi un link in un PDF, l’app ti mostra l’indirizzo e chiede conferma prima di aprirlo nel browser.
+
+Segnalazioni di arresto anomalo
+Se nelle impostazioni del dispositivo hai attivato la condivisione dei dati di analisi con gli sviluppatori, Apple può inviare a chi sviluppa l’app segnalazioni sui suoi arresti anomali. Non includono i tuoi documenti.
+
+Modifiche
+Se questa informativa cambia, la nuova versione sarà pubblicata in questa pagina con la relativa data.
+
+Contatti
+Per qualsiasi domanda, apri una segnalazione su https://github.com/Sh909/pdf-simple/issues
+È una pagina pubblica: non inserire dati personali né documenti.

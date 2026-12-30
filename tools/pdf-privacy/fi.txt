@@ -1,0 +1,29 @@
+PDF Helposti — Tietosuojakäytäntö
+Päivitetty viimeksi: 29. joulukuuta 2026
+
+Yhteenveto
+PDF Helposti ei kerää mitään tietoja. Siinä ei ole käyttäjätilejä, mainoksia, tilastointia eikä seurantaa, eikä se muodosta yhteyttä internetiin.
+
+Dokumenttisi
+PDF-tiedostot, kuvat ja kaikki kirjoittamasi käsitellään laitteellasi, myös silloin, kun appi tunnistaa tekstiä skannatuilta sivuilta. Kukaan muu ei saa niitä, ei edes kehittäjä.
+
+Mitä appi tallentaa laitteellesi
+- Tallentamasi kopiot: valitsemaasi kansioon.
+- Allekirjoituksesi: vain, jos pyydät säilyttämään sen. Voit poistaa sen apissa.
+- Tallentamattomat muutokset: jotta ne voidaan palauttaa, jos appi sulkeutuu odottamatta. Ne poistetaan, kun tallennat tai hylkäät ne.
+- Asetuksesi: esimerkiksi kieli ja viimeksi käytetty fontti.
+Nämä tiedot voivat sisältyä laitteesi varmuuskopioihin, joita hallitset itse Applen palveluissa.
+
+Mitä apista lähtee omasta pyynnöstäsi
+Jos tallennat PDF:n iCloud Driveen tai muuhun palveluun, jaat sen tai tulostat sen, kyseinen palvelu noudattaa omaa käytäntöään.
+Kun napautat linkkiä PDF:ssä, appi näyttää osoitteen ja kysyy ennen sen avaamista selaimessa.
+
+Kaatumisraportit
+Jos olet sallinut laitteesi asetuksissa analytiikkatietojen jakamisen kehittäjille, Apple voi lähettää kehittäjälle raportteja apin kaatumisista. Ne eivät sisällä dokumenttejasi.
+
+Muutokset
+Jos tämä käytäntö muuttuu, uusi versio julkaistaan tällä sivulla päivämäärän kanssa.
+
+Yhteydenotto
+Jos sinulla on kysyttävää, avaa keskustelu osoitteessa https://github.com/Sh909/pdf-simple/issues
+Sivu on julkinen: älä lisää sinne henkilötietoja tai dokumentteja.

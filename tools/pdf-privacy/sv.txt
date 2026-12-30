@@ -1,0 +1,29 @@
+PDF Enkelt — Integritetspolicy
+Senast uppdaterad: 29 december 2026
+
+Sammanfattning
+PDF Enkelt samlar inte in några data. Appen har inga konton, annonser, statistik eller spårning och ansluter inte till internet.
+
+Dina dokument
+PDF-filer, bilder och allt du skriver behandlas på din enhet, även när appen känner igen text på skannade sidor. Ingen annan tar emot dem, inte heller utvecklaren.
+
+Det här sparar appen på din enhet
+- Kopiorna du sparar: i mappen du väljer.
+- Din signatur: bara om du ber om att den ska sparas. Du kan radera den i appen.
+- Ändringar som inte har sparats: för att kunna återskapa dem om appen avslutas oväntat. De raderas när du sparar eller kastar dem.
+- Dina inställningar: till exempel språket och det senast använda typsnittet.
+Dessa data kan ingå i säkerhetskopiorna av din enhet, som du själv hanterar via Apple.
+
+Det här lämnar appen för att du ber om det
+Om du sparar en PDF i iCloud Drive eller en annan tjänst, delar den eller skriver ut den gäller den tjänstens egen policy.
+När du trycker på en länk i en PDF visar appen adressen och frågar innan den öppnas i webbläsaren.
+
+Kraschrapporter
+Om du har slagit på delning av analysdata med utvecklare i enhetens inställningar kan Apple skicka rapporter om appens krascher till utvecklaren. De innehåller inte dina dokument.
+
+Ändringar
+Om policyn ändras publiceras den nya versionen på den här sidan med datum.
+
+Kontakt
+Om du har frågor kan du skapa ett ärende på https://github.com/Sh909/pdf-simple/issues
+Sidan är offentlig: ta inte med personuppgifter eller dokument.

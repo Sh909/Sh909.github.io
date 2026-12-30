@@ -1,0 +1,29 @@
+PDF Simples — Política de privacidade
+Última atualização: 29 de dezembro de 2026
+
+Resumo
+O PDF Simples não recolhe quaisquer dados. Não tem contas, anúncios, estatísticas nem rastreio, e não se liga à internet.
+
+Os seus documentos
+Os PDF, as fotografias e tudo o que escreve são processados no seu dispositivo, incluindo o reconhecimento de texto em páginas digitalizadas. Mais ninguém os recebe, nem mesmo quem desenvolve a app.
+
+O que a app guarda no seu dispositivo
+- As cópias que guarda: na pasta que escolher.
+- A sua assinatura: apenas se pedir para a guardar. Pode apagá-la na app.
+- As alterações não guardadas: para as recuperar se a app fechar inesperadamente. São apagadas quando as guarda ou as descarta.
+- As suas preferências: como o idioma e o último tipo de letra utilizado.
+Estes dados podem ser incluídos nas cópias de segurança do seu dispositivo, geridas por si com a Apple.
+
+O que sai da app porque o pede
+Se guardar na iCloud Drive ou noutro serviço, partilhar ou imprimir um PDF, esse serviço aplica a sua própria política.
+Ao tocar numa ligação de um PDF, a app mostra o endereço e pergunta antes de o abrir no navegador.
+
+Relatórios de falhas
+Se tiver ativado nas definições do dispositivo a partilha de análises com os programadores, a Apple pode enviar a quem desenvolve a app relatórios das falhas da app. Não incluem os seus documentos.
+
+Alterações
+Se esta política mudar, a nova versão será publicada nesta página com a respetiva data.
+
+Contacto
+Para qualquer dúvida, abra um pedido em https://github.com/Sh909/pdf-simple/issues
+É uma página pública: não inclua dados pessoais nem documentos.

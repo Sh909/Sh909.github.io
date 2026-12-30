@@ -1,0 +1,29 @@
+Prosty PDF — Polityka prywatności
+Ostatnia aktualizacja: 29 grudnia 2026
+
+Podsumowanie
+Prosty PDF nie zbiera żadnych danych. Nie ma kont, reklam, statystyk ani śledzenia i nie łączy się z internetem.
+
+Twoje dokumenty
+Pliki PDF, zdjęcia i wszystko, co piszesz, są przetwarzane na Twoim urządzeniu, także podczas rozpoznawania tekstu na zeskanowanych stronach. Nikt inny ich nie otrzymuje, nawet twórca aplikacji.
+
+Co aplikacja zachowuje na Twoim urządzeniu
+- Zachowywane przez Ciebie kopie: w wybranym folderze.
+- Twój podpis: tylko jeśli poprosisz o jego zachowanie. Możesz go usunąć w aplikacji.
+- Niezachowane zmiany: aby można było je odzyskać, jeśli aplikacja nagle się zamknie. Są usuwane, gdy je zachowasz lub odrzucisz.
+- Twoje preferencje: na przykład język i ostatnio używana czcionka.
+Dane te mogą znajdować się w kopiach zapasowych Twojego urządzenia, którymi zarządzasz za pomocą usług Apple.
+
+Co opuszcza aplikację na Twoje życzenie
+Jeśli zachowujesz plik PDF w iCloud Drive lub innej usłudze, udostępniasz go lub drukujesz, obowiązuje polityka danej usługi.
+Gdy stukniesz w łącze w pliku PDF, aplikacja pokaże adres i zapyta, zanim otworzy go w przeglądarce.
+
+Raporty o awariach
+Jeśli w ustawieniach urządzenia włączono udostępnianie danych analitycznych deweloperom, Apple może wysyłać twórcy raporty o awariach aplikacji. Nie zawierają one Twoich dokumentów.
+
+Zmiany
+Jeśli ta polityka się zmieni, nowa wersja zostanie opublikowana na tej stronie wraz z datą.
+
+Kontakt
+Jeśli masz pytania, utwórz zgłoszenie na stronie https://github.com/Sh909/pdf-simple/issues
+Strona jest publiczna: nie podawaj danych osobowych ani nie dołączaj dokumentów.

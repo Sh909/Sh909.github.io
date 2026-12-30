@@ -1,0 +1,29 @@
+PDF Snadno — Zásady ochrany soukromí
+Poslední aktualizace: 29. prosince 2026
+
+Shrnutí
+PDF Snadno neshromažďuje žádné údaje. Nemá účty, reklamy, statistiky ani sledování a nepřipojuje se k internetu.
+
+Vaše dokumenty
+Soubory PDF, fotky a vše, co napíšete, se zpracovává ve vašem zařízení, a to i při rozpoznávání textu na naskenovaných stránkách. Nikdo jiný je nedostane, ani vývojář.
+
+Co aplikace ukládá ve vašem zařízení
+- Kopie, které uložíte: do složky, kterou si vyberete.
+- Váš podpis: jen pokud požádáte o jeho uchování. V aplikaci ho můžete smazat.
+- Neuložené změny: aby je bylo možné obnovit, když se aplikace nečekaně ukončí. Smažou se, jakmile je uložíte nebo zahodíte.
+- Vaše předvolby: například jazyk a naposledy použité písmo.
+Tyto údaje mohou být součástí záloh vašeho zařízení, které spravujete prostřednictvím služeb Applu.
+
+Co opouští aplikaci na vaši žádost
+Když PDF uložíte na iCloud Drive nebo do jiné služby, sdílíte ho nebo ho vytisknete, platí zásady dané služby.
+Když v PDF klepnete na odkaz, aplikace ukáže adresu a před otevřením v prohlížeči se zeptá.
+
+Hlášení o pádech
+Pokud máte v nastavení zařízení zapnuté sdílení analytických dat s vývojáři, může Apple vývojáři posílat hlášení o pádech aplikace. Vaše dokumenty neobsahují.
+
+Změny
+Pokud se tyto zásady změní, nová verze bude zveřejněna na této stránce s příslušným datem.
+
+Kontakt
+S jakýmkoli dotazem založte nový požadavek na https://github.com/Sh909/pdf-simple/issues
+Stránka je veřejná: neuvádějte osobní údaje ani nepřikládejte dokumenty.

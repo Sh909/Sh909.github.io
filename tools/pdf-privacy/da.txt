@@ -1,0 +1,29 @@
+PDF Nemt — Privatlivspolitik
+Senest opdateret: 29. december 2026
+
+Kort fortalt
+PDF Nemt indsamler ingen data. Appen har ingen konti, reklamer, statistik eller sporing, og den opretter ikke forbindelse til internettet.
+
+Dine dokumenter
+PDF’er, fotos og alt, hvad du skriver, behandles på din enhed, også når appen genkender tekst på scannede sider. Ingen andre modtager dem, heller ikke udvikleren.
+
+Det gemmer appen på din enhed
+- De kopier, du gemmer: i den mappe, du vælger.
+- Din underskrift: kun hvis du beder om at gemme den. Du kan slette den i appen.
+- Ændringer, der ikke er gemt: så de kan gendannes, hvis appen lukker uventet. De slettes, når du gemmer eller kasserer dem.
+- Dine indstillinger: for eksempel sproget og den senest brugte skrift.
+Disse data kan indgå i sikkerhedskopierne af din enhed, som du selv administrerer via Apple.
+
+Det forlader appen, fordi du beder om det
+Hvis du gemmer en PDF i iCloud Drive eller en anden tjeneste, deler den eller udskriver den, gælder den pågældende tjenestes egen politik.
+Når du trykker på et link i en PDF, viser appen adressen og spørger, før den åbnes i din browser.
+
+Nedbrudsrapporter
+Hvis du i enhedens indstillinger har slået deling af analysedata med udviklere til, kan Apple sende udvikleren rapporter om appens nedbrud. De indeholder ikke dine dokumenter.
+
+Ændringer
+Hvis denne politik ændres, offentliggøres den nye version på denne side med dato.
+
+Kontakt
+Har du spørgsmål, kan du oprette en sag på https://github.com/Sh909/pdf-simple/issues
+Siden er offentlig: Undlad at skrive personlige oplysninger eller vedhæfte dokumenter.

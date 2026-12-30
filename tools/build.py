@@ -5,7 +5,10 @@ Uso: python3 tools/build.py   (después de cambiar tools/content.py, tools/app_t
 La página inglesa de Studiario (/studiario/) es también la web de soporte: su parte de preguntas,
 contacto, privacidad y guía sale de tools/studiario-support.en.html, que se edita a mano.
 La política de privacidad de IMG Medidas (/img-medidas/privacy.html y /<código>/img-medidas/privacy.html)
-sale de tools/img-privacy/<código>.txt: ahí se cambian el texto y su fecha."""
+sale de tools/img-privacy/<código>.txt: ahí se cambian el texto y su fecha.
+La de PDF Simple (/pdf-simple/privacy.html y /<código>/pdf-simple/privacy.html, en sus 17 idiomas) sale igual
+de tools/pdf-privacy/<código>.txt. La app todavía no está en la portada: cuando Apple la apruebe y se publique,
+cambia PDF_PUBLISHED a True; las páginas enlazan entonces la App Store y entran en sitemap.xml."""
 import json
 import re
 from html import escape
@@ -22,6 +25,8 @@ APPS = json.loads((ROOT / "tools/apps.json").read_text())
 SUPPORT_EN = (ROOT / "tools/studiario-support.en.html").read_text()
 TESTFLIGHT = "https://testflight.apple.com/join/ndDvgDE2"
 IMG_STORE = "https://apps.apple.com/app/id6837045210"
+PDF_STORE = "https://apps.apple.com/app/id6854306430"
+PDF_PUBLISHED = False  # True cuando la app esté en la App Store
 PIXEL_ITCH = "https://angel909sh.itch.io/pixelapp"
 SVG_ITCH = "https://angel909sh.itch.io/svg-character"
 SVG_GITHUB = "https://github.com/Sh909/SVG-Character"
@@ -35,6 +40,7 @@ EXT = ' target="_blank"'  # itch.io, GitHub y tiendas de Windows se abren en otr
 UPDATED = "2026-12-20"
 PRIVACY_UPDATED = "2026-12-20"  # las páginas de privacidad: las escribe make_privacy.py, en el proyecto de Studiario
 IMG_PRIVACY_UPDATED = "2026-12-23"  # sitemap; la fecha visible está en tools/img-privacy/*.txt
+PDF_PRIVACY_UPDATED = "2026-12-29"  # sitemap; la fecha visible está en tools/pdf-privacy/*.txt
 ORDER = ["studiario", "img", "phonevision", "pixel", "svg"]
 SLUG = {"studiario": "studiario", "img": "img-medidas", "phonevision": "phonevision", "pixel": "pixelapp", "svg": "svg-character"}
 _verify = ROOT / "tools/google-site-verification.txt"
@@ -417,22 +423,49 @@ def app_page(app, lang):
 """ + footer(lang, app)
 
 
-# ---------- política de privacidad de IMG Medidas
+# ---------- políticas de privacidad de IMG Medidas y PDF Simple
 
 IMG_PRIVACY_CSS = """body{font-family:-apple-system,system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1d1d1f}.n{font-size:.9em}.n a{margin-inline-end:1em;display:inline-block}a{color:#0b6b5e}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}.u{color:#a5a5aa}a{color:#6fd6c5}}h1{font-size:clamp(1.5em,8vw,2em);line-height:1.2;hyphens:auto;overflow-wrap:anywhere}h2{margin-top:1.6em;font-size:1.2em}li{margin:.4em 0}.u{color:#6e6e73}"""
 
 
+PDF_PRIVACY_CSS = IMG_PRIVACY_CSS.replace("#0b6b5e", "#b3261e").replace("#6fd6c5", "#ff9d94") + (
+    "p{overflow-wrap:anywhere}@media(prefers-color-scheme:dark){.u{color:#a5a5aa}}")
+# PDF Simple no está en ruso; en cambio, está en sueco y en finés, que el resto de la web no tiene.
+PDF_LANGS = [l for l in LANGS if l != "ru"]
+PDF_LANGS[PDF_LANGS.index("nb") + 1:PDF_LANGS.index("nb") + 1] = ["sv", "fi"]
+PDF_NATIVE = dict(NATIVE, sv="Svenska", fi="Suomi")
+PDF_LOCALE = dict(LOCALE, sv="sv_SE", fi="fi_FI")
+PDF_APPSTORE = {"sv": "Visa i App Store", "fi": "Näytä App Storessa"}
+
+
+def pdf_page(lang):
+    return ("/" if lang == "en" else f"/{lang}/") + "pdf-simple/privacy.html"
+
+
 def img_privacy(lang):
-    """Página a partir de tools/img-privacy/<código>.txt: apartados separados por una línea en blanco, con el
+    return privacy_html(lang, "img-privacy", LANGS, NATIVE, LOCALE, lambda l: path(l, "img") + "privacy.html",
+                        "img-medidas", "iPhone · iPad", IMG_PRIVACY_CSS, lambda app: (path(lang, "img"), "‹ " + app))
+
+
+def pdf_privacy(lang):
+    home = path(lang) if lang in LANGS else "/"  # sin portada en sueco y finés
+    store = (PDF_STORE, PDF_APPSTORE.get(lang) or T[lang]["appstore"]) if PDF_PUBLISHED else None
+    return privacy_html(lang, "pdf-privacy", PDF_LANGS, PDF_NATIVE, PDF_LOCALE, pdf_page,
+                        "pdf-simple", "Mac · iPhone · iPad", PDF_PRIVACY_CSS, lambda app: (home, "‹ AngelF"), store)
+
+
+def privacy_html(lang, folder, languages, native, locale, address, icon, platforms, css, back, store=None):
+    """Página a partir de tools/<folder>/<código>.txt: apartados separados por una línea en blanco, con el
     título en la primera línea; las líneas que empiezan por «- » forman una lista."""
-    blocks = [b.split("\n") for b in (ROOT / f"tools/img-privacy/{lang}.txt").read_text().strip().split("\n\n")]
+    blocks = [b.split("\n") for b in (ROOT / f"tools/{folder}/{lang}.txt").read_text().strip().split("\n\n")]
     (heading, updated), sections = blocks[0], blocks[1:]
     title = re.sub(r"\s*\(.*\)$", "", heading)
     app = title.split(" — ")[0]
     desc = re.split(r"(?<=[.。])\s*", sections[0][1])[0]
 
     def rich(text):
-        return re.sub(r"[\w.]+@[\w.]+\w", lambda m: f'<a href="mailto:{m[0]}">{m[0]}</a>', escape(text))
+        text = re.sub(r"[\w.]+@[\w.]+\w", lambda m: f'<a href="mailto:{m[0]}">{m[0]}</a>', escape(text))
+        return re.sub(r"https://[\w./-]+", lambda m: f'<a href="{m[0]}">{m[0]}</a>', text)
 
     def item(line):
         label, colon, rest = re.match(r"- (.*?)( ?[:：])(.*)", line).groups()
@@ -442,14 +475,17 @@ def img_privacy(lang):
     for name, *lines in sections:
         body += f"<h2>{escape(name)}</h2>\n"
         items = [x for x in lines if x.startswith("- ")]
-        body += "<ul>" + "".join(map(item, items)) + "</ul>\n" if items else "".join(f"<p>{rich(x)}</p>\n" for x in lines)
-    page = {l: url(l, "img") + "privacy.html" for l in LANGS}
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{page[l]}">' for l in LANGS)
-    langs = "".join(f'<a href="{path(l, "img")}privacy.html" hreflang="{l}" lang="{l}">{NATIVE[l]}</a>' for l in LANGS if l != lang)
-    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{page[lang]}">{alts}<link rel="alternate" hreflang="x-default" href="{page["en"]}"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="AngelF"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{page[lang]}"><meta property="og:image" content="{SITE}/img/img-medidas.png"><meta property="og:locale" content="{LOCALE[lang]}"><meta name="color-scheme" content="light dark"><meta name="twitter:card" content="summary"><style>{IMG_PRIVACY_CSS}</style></head><body>
-<p class="n"><a href="{path(lang, "img")}">‹ {escape(app)}</a></p>
+        body += "<ul>" + "".join(map(item, items)) + "</ul>\n" if items else ""
+        body += "".join(f"<p>{rich(x)}</p>\n" for x in lines if x not in items)
+    page = {l: SITE + address(l) for l in languages}
+    back_to, back_text = back(app)
+    links = f'<a href="{back_to}">{escape(back_text)}</a>' + (f'<a href="{store[0]}">{escape(store[1])}</a>' if store else "")
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{page[l]}">' for l in languages)
+    langs = "".join(f'<a href="{address(l)}" hreflang="{l}" lang="{l}">{native[l]}</a>' for l in languages if l != lang)
+    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{page[lang]}">{alts}<link rel="alternate" hreflang="x-default" href="{page["en"]}"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="AngelF"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{page[lang]}"><meta property="og:image" content="{SITE}/img/{icon}.png"><meta property="og:locale" content="{locale[lang]}"><meta name="color-scheme" content="light dark"><meta name="twitter:card" content="summary"><style>{css}</style></head><body>
+<p class="n">{links}</p>
 <h1>{escape(title)}</h1>
-<p class="u">{escape(updated)} · iPhone · iPad</p>
+<p class="u">{escape(updated)} · {platforms}</p>
 {body}<hr><p class="n">{langs}</p>
 </body></html>
 """
@@ -470,6 +506,10 @@ def sitemap():
     alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{url(l, "img")}privacy.html"/>'
                    for h, l in [(l, l) for l in LANGS] + [("x-default", "en")])
     entries += [f"  <url>\n    <loc>{url(l, 'img')}privacy.html</loc>\n    <lastmod>{IMG_PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in LANGS]
+    if PDF_PUBLISHED:
+        alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}{pdf_page(l)}"/>'
+                       for h, l in [(l, l) for l in PDF_LANGS] + [("x-default", "en")])
+        entries += [f"  <url>\n    <loc>{SITE}{pdf_page(l)}</loc>\n    <lastmod>{PDF_PRIVACY_UPDATED}</lastmod>{alts}\n  </url>" for l in PDF_LANGS]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(entries) + "\n</urlset>\n")
@@ -488,6 +528,9 @@ for lang in LANGS:
         write(out_file(lang, app), app_page(app, lang))
         n += 1
     write(ROOT / path(lang, "img").lstrip("/") / "privacy.html", img_privacy(lang))
+    n += 1
+for lang in PDF_LANGS:
+    write(ROOT / pdf_page(lang).lstrip("/"), pdf_privacy(lang))
     n += 1
 write(ROOT / "sitemap.xml", sitemap())
 write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n")

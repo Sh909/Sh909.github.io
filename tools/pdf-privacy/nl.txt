@@ -1,0 +1,29 @@
+PDF Simpel — Privacybeleid
+Laatst bijgewerkt: 29 december 2026
+
+Samenvatting
+PDF Simpel verzamelt geen gegevens. De app heeft geen accounts, advertenties, statistieken of tracking en maakt geen verbinding met internet.
+
+Je documenten
+Pdf’s, foto’s en alles wat je typt worden op je apparaat verwerkt, ook bij tekstherkenning in gescande pagina’s. Niemand anders ontvangt ze, ook de ontwikkelaar niet.
+
+Wat de app op je apparaat bewaart
+- De kopieën die je bewaart: in de map die je kiest.
+- Je handtekening: alleen als je vraagt om die te bewaren. Je kunt die in de app verwijderen.
+- Niet-bewaarde wijzigingen: om ze te herstellen als de app onverwacht wordt afgesloten. Ze worden verwijderd zodra je ze bewaart of verwerpt.
+- Je voorkeuren: zoals de taal en het laatst gebruikte lettertype.
+Deze gegevens kunnen in de reservekopieën van je apparaat zitten, die je zelf via Apple beheert.
+
+Wat de app verlaat omdat jij erom vraagt
+Als je een pdf in iCloud Drive of een andere dienst bewaart, deelt of afdrukt, geldt het beleid van die dienst.
+Als je op een link in een pdf tikt, toont de app het adres en vraagt om bevestiging voordat het in je browser wordt geopend.
+
+Crashrapporten
+Als je in de instellingen van je apparaat het delen van analyses met ontwikkelaars hebt ingeschakeld, kan Apple de ontwikkelaar rapporten over crashes van de app sturen. Je documenten zitten daar niet in.
+
+Wijzigingen
+Als dit beleid verandert, wordt de nieuwe versie met de datum op deze pagina gepubliceerd.
+
+Contact
+Heb je een vraag? Open een issue op https://github.com/Sh909/pdf-simple/issues
+Die pagina is openbaar: zet er geen persoonlijke gegevens of documenten op.

@@ -1,0 +1,29 @@
+PDF Ease — Privacy Policy
+Last updated: December 29, 2026
+
+Summary
+PDF Ease collects no data. It has no accounts, ads, analytics or tracking, and it does not connect to the internet.
+
+Your documents
+PDFs, photos and everything you type are processed on your device, including text recognition in scanned pages. Nobody else receives them, not even the developer.
+
+What the app stores on your device
+- The copies you save: in the folder you choose.
+- Your signature: only if you ask to keep it. You can delete it from the app.
+- Unsaved changes: to recover them if the app closes unexpectedly. They are deleted when you save or discard them.
+- Your preferences: such as the language and the last font used.
+This data may be included in your device backups, which you manage with Apple.
+
+What leaves the app because you ask for it
+If you save to iCloud Drive or another service, share or print a PDF, that service applies its own policy.
+When you tap a link in a PDF, the app shows the address and asks before opening it in your browser.
+
+Crash reports
+If you have turned on sharing analytics with developers in your device settings, Apple may send the developer reports of app crashes. They do not include your documents.
+
+Changes
+If this policy changes, the new version will be published on this page with its date.
+
+Contact
+For any question, open an issue at https://github.com/Sh909/pdf-simple/issues
+That page is public: do not include personal data or documents.

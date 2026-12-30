@@ -1,0 +1,29 @@
+PDF Leicht — Datenschutzrichtlinie
+Letzte Aktualisierung: 29. Dezember 2026
+
+Zusammenfassung
+PDF Leicht erfasst keine Daten. Die App hat keine Accounts, keine Werbung, keine Statistiken und kein Tracking und stellt keine Verbindung zum Internet her.
+
+Deine Dokumente
+PDFs, Fotos und alles, was du schreibst, werden auf deinem Gerät verarbeitet, auch bei der Texterkennung in gescannten Seiten. Niemand sonst erhält sie, auch nicht der Entwickler.
+
+Was die App auf deinem Gerät speichert
+- Die Kopien, die du sicherst: in dem Ordner, den du auswählst.
+- Deine Unterschrift: nur, wenn du sie aufbewahren möchtest. Du kannst sie in der App löschen.
+- Nicht gesicherte Änderungen: um sie wiederherzustellen, falls die App unerwartet beendet wird. Sie werden gelöscht, sobald du sie sicherst oder verwirfst.
+- Deine Einstellungen: zum Beispiel die Sprache und die zuletzt verwendete Schrift.
+Diese Daten können in den Backups deines Geräts enthalten sein, die du mit Apple verwaltest.
+
+Was die App auf deinen Wunsch verlässt
+Wenn du ein PDF in iCloud Drive oder einem anderen Dienst sicherst, teilst oder druckst, gilt die Datenschutzrichtlinie des jeweiligen Dienstes.
+Wenn du in einem PDF auf einen Link tippst, zeigt die App die Adresse an und fragt nach, bevor sie sie im Browser öffnet.
+
+Absturzberichte
+Wenn du in den Einstellungen deines Geräts das Teilen von Analysedaten mit Entwicklern aktiviert hast, kann Apple dem Entwickler Berichte über Abstürze der App senden. Sie enthalten deine Dokumente nicht.
+
+Änderungen
+Wenn sich diese Richtlinie ändert, wird die neue Fassung mit ihrem Datum auf dieser Seite veröffentlicht.
+
+Kontakt
+Bei Fragen kannst du hier ein Issue eröffnen: https://github.com/Sh909/pdf-simple/issues
+Die Seite ist öffentlich: Gib dort keine persönlichen Daten an und lade keine Dokumente hoch.

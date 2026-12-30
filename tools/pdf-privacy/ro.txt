@@ -1,0 +1,29 @@
+PDF Simplu — Politica de confidențialitate
+Ultima actualizare: 29 decembrie 2026
+
+Rezumat
+PDF Simplu nu colectează niciun fel de date. Nu are conturi, reclame, statistici sau urmărire și nu se conectează la internet.
+
+Documentele tale
+Fișierele PDF, pozele și tot ce scrii sunt procesate pe dispozitivul tău, inclusiv la recunoașterea textului din paginile scanate. Nimeni altcineva nu le primește, nici măcar dezvoltatorul.
+
+Ce salvează aplicația pe dispozitivul tău
+- Copiile pe care le salvezi: în dosarul pe care îl alegi.
+- Semnătura ta: doar dacă ceri să fie păstrată. O poți șterge din aplicație.
+- Modificările nesalvate: pentru a le recupera dacă aplicația se închide neașteptat. Se șterg când le salvezi sau renunți la ele.
+- Preferințele tale: cum ar fi limba și ultimul font folosit.
+Aceste date pot fi incluse în copiile de siguranță ale dispozitivului tău, pe care le gestionezi prin Apple.
+
+Ce iese din aplicație la cererea ta
+Dacă salvezi un PDF în iCloud Drive sau în alt serviciu, îl partajezi sau îl tipărești, se aplică politica acelui serviciu.
+Când atingi un link dintr-un PDF, aplicația îți arată adresa și te întreabă înainte de a o deschide în browser.
+
+Rapoarte de blocare
+Dacă ai activat în configurările dispozitivului partajarea datelor de analiză cu dezvoltatorii, Apple poate trimite dezvoltatorului rapoarte despre blocările aplicației. Acestea nu includ documentele tale.
+
+Modificări
+Dacă această politică se schimbă, noua versiune va fi publicată pe această pagină, împreună cu data ei.
+
+Contact
+Pentru orice întrebare, deschide o solicitare la https://github.com/Sh909/pdf-simple/issues
+Pagina este publică: nu include date personale sau documente.
