@@ -1,0 +1,29 @@
+PDF Đơn Giản — Chính sách quyền riêng tư
+Cập nhật lần cuối: 29 tháng 12, 2026
+
+Tóm tắt
+PDF Đơn Giản không thu thập bất kỳ dữ liệu nào. Ứng dụng không có tài khoản, quảng cáo, công cụ phân tích hay theo dõi, và không kết nối internet.
+
+Tài liệu của bạn
+PDF, ảnh và mọi nội dung bạn nhập đều được xử lý trên thiết bị của bạn, kể cả khi nhận dạng văn bản trong các trang được quét. Không ai khác nhận được những nội dung này, kể cả nhà phát triển.
+
+Những gì ứng dụng lưu trên thiết bị của bạn
+- Các bản sao bạn lưu: trong thư mục bạn chọn.
+- Chữ ký của bạn: chỉ khi bạn chọn giữ lại. Bạn có thể xóa chữ ký trong ứng dụng.
+- Các thay đổi chưa lưu: để khôi phục nếu ứng dụng đóng đột ngột. Chúng sẽ bị xóa khi bạn lưu hoặc hủy bỏ các thay đổi đó.
+- Tùy chọn của bạn: chẳng hạn như ngôn ngữ và phông chữ dùng gần nhất.
+Dữ liệu này có thể nằm trong các bản sao lưu thiết bị mà bạn quản lý qua Apple.
+
+Những gì rời khỏi ứng dụng theo yêu cầu của bạn
+Nếu bạn lưu PDF vào iCloud Drive hoặc dịch vụ khác, chia sẻ hoặc in PDF, chính sách riêng của dịch vụ đó sẽ được áp dụng.
+Khi bạn chạm vào một liên kết trong PDF, ứng dụng sẽ hiển thị địa chỉ và hỏi bạn trước khi mở trong trình duyệt.
+
+Báo cáo sự cố
+Nếu bạn đã bật chia sẻ dữ liệu phân tích với nhà phát triển trong cài đặt thiết bị, Apple có thể gửi cho nhà phát triển báo cáo về các sự cố của ứng dụng. Các báo cáo này không chứa tài liệu của bạn.
+
+Thay đổi
+Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng trên trang này kèm theo ngày cập nhật.
+
+Liên hệ
+Nếu có câu hỏi, hãy tạo một issue tại https://github.com/Sh909/pdf-simple/issues
+Trang đó là công khai: đừng đưa vào dữ liệu cá nhân hoặc tài liệu.

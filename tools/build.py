@@ -464,12 +464,14 @@ IMG_PRIVACY_CSS = """body{font-family:-apple-system,system-ui,sans-serif;max-wid
 
 PDF_PRIVACY_CSS = IMG_PRIVACY_CSS.replace("#0b6b5e", "#b3261e").replace("#6fd6c5", "#ff9d94") + (
     "p{overflow-wrap:anywhere}@media(prefers-color-scheme:dark){.u{color:#a5a5aa}}")
-# PDF Simple no está en ruso; en cambio, está en sueco y en finés, que el resto de la web no tiene.
+# PDF Simple no está en ruso; en cambio, está en sueco, finés, vietnamita y chino tradicional, que el resto
+# de la web no tiene.
 PDF_LANGS = [l for l in LANGS if l != "ru"]
 PDF_LANGS[PDF_LANGS.index("nb") + 1:PDF_LANGS.index("nb") + 1] = ["sv", "fi"]
-PDF_NATIVE = dict(NATIVE, sv="Svenska", fi="Suomi")
-PDF_LOCALE = dict(LOCALE, sv="sv_SE", fi="fi_FI")
-PDF_APPSTORE = {"sv": "Visa i App Store", "fi": "Näytä App Storessa"}
+PDF_LANGS += ["vi", "zh-Hant"]
+PDF_NATIVE = dict(NATIVE, sv="Svenska", fi="Suomi", vi="Tiếng Việt", **{"zh-Hant": "繁體中文"})
+PDF_LOCALE = dict(LOCALE, sv="sv_SE", fi="fi_FI", vi="vi_VN", **{"zh-Hant": "zh_TW"})
+PDF_APPSTORE = {"sv": "Visa i App Store", "fi": "Näytä App Storessa", "vi": "Xem trên App Store", "zh-Hant": "在App Store上檢視"}
 
 
 def pdf_page(lang):
@@ -482,7 +484,7 @@ def img_privacy(lang):
 
 
 def pdf_privacy(lang):
-    home = path(lang if lang in LANGS else "en", "pdf")  # la página de la app no está en sueco ni en finés
+    home = path(lang if lang in LANGS else "en", "pdf")  # la página de la app no está en los cuatro idiomas de más
     store = (PDF_STORE, PDF_APPSTORE.get(lang) or T[lang]["appstore"]) if PDF_PUBLISHED else None
     return privacy_html(lang, "pdf-privacy", PDF_LANGS, PDF_NATIVE, PDF_LOCALE, pdf_page,
                         "pdf-simple", "Mac · iPhone · iPad", PDF_PRIVACY_CSS, lambda app: (home, "‹ " + app), store)
