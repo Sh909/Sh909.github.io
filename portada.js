@@ -70,7 +70,7 @@ function layout() {
   const R = hero.getBoundingClientRect(), oldW = W, oldH = H;
   W = R.width; H = R.height; dpr = Math.min(devicePixelRatio || 1, 2);
   cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
-  size = Math.round(clamp(W * .075, 58, 104));
+  size = Math.round(clamp(Math.min(W * .065, H * .14), 48, 92));
 
   // Encaje «cover», como el banner.
   const s = Math.max(W / 1600, H / 900), ox = (W - 1600 * s) / 2, oy = (H - 900 * s) * .55;

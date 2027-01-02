@@ -11,6 +11,7 @@ de tools/pdf-privacy/<código>.txt. Cuando Apple apruebe la app y se publique, c
 páginas enlazan entonces la App Store y hablan también de iPhone y iPad.
 Descargas para Mac (PDF Simple y Studiario): MAC_FILES tiene la dirección de cada archivo y tools/mac_app.py, los
 textos. Al sacar una versión, sube el archivo a GitHub (Releases) y cambia aquí su dirección."""
+import hashlib
 import json
 import re
 from html import escape
@@ -59,6 +60,9 @@ VERIFY = (f'\n<meta name="google-site-verification" content="{_verify.read_text(
           if _verify.exists() and _verify.read_text().strip() else "")
 # Detección de idioma: solo actúa en las páginas en inglés (x-default) y sin «#sección». Respeta el idioma que
 # el visitante elija en el menú. Los demás idiomas no redirigen nunca, para que enlaces y buscadores lleguen a cada uno.
+# Versión en la dirección: al cambiar el archivo, el navegador no mezcla la página nueva con estilos viejos de su caché.
+def versioned(name):
+    return f"/{name}?v={hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:8]}"
 LANG_JS = (ROOT / "tools/lang.js").read_text().strip()
 SPECULATION = ('{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.pdf"}}, '
                '{"not": {"selector_matches": "[target=_blank]"}}]}, "eagerness": "moderate"}]}')
@@ -262,7 +266,7 @@ def head(lang, app, title, desc, image, image_w, image_h, image_type, image_alt,
 <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="{versioned("style.css")}">
 <script type="application/ld+json">
 {json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False, indent=1)}
 </script>
@@ -355,7 +359,7 @@ def home(lang):
         ld.insert(0, site_node())  # Nombre del sitio en Google: solo cuenta en la portada raíz.
     return head(lang, None, title, desc, "og.jpg", 1200, 630, "image/jpeg", title,
                 "summary_large_image", ld) + f"""<header class="hero">
-  <canvas aria-hidden="true"></canvas>
+  <canvas aria-hidden="true" style="position:absolute;inset:0;z-index:-1;width:100%;height:100%"></canvas>
   <noscript><picture class="hero-bg">
     <source type="image/avif" srcset="/img/banner-800.avif 800w, /img/banner-1600.avif 1600w, /img/banner-2048.avif 2048w" sizes="100vw">
     <img src="/img/banner-1600.jpg" srcset="/img/banner-800.jpg 800w, /img/banner-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900">
@@ -367,7 +371,7 @@ def home(lang):
     <p class="hero-links"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a></p>
   </div>
 </header>
-<script src="/portada.js" defer></script>
+<script src="{versioned("portada.js")}" defer></script>
 <main>
   <section>
     <h2>{escape(t["h_apps"])}</h2>
