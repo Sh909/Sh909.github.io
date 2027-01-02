@@ -355,10 +355,11 @@ def home(lang):
         ld.insert(0, site_node())  # Nombre del sitio en Google: solo cuenta en la portada raíz.
     return head(lang, None, title, desc, "og.jpg", 1200, 630, "image/jpeg", title,
                 "summary_large_image", ld) + f"""<header class="hero">
-  <picture class="hero-bg">
+  <canvas aria-hidden="true"></canvas>
+  <noscript><picture class="hero-bg">
     <source type="image/avif" srcset="/img/banner-800.avif 800w, /img/banner-1600.avif 1600w, /img/banner-2048.avif 2048w" sizes="100vw">
-    <img src="/img/banner-1600.jpg" srcset="/img/banner-800.jpg 800w, /img/banner-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high">
-  </picture>
+    <img src="/img/banner-1600.jpg" srcset="/img/banner-800.jpg 800w, /img/banner-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900">
+  </picture></noscript>
   <div class="hero-in">
     {pic("avatar", "AngelF", 128, "avatar", lazy=False)}
     <h1>AngelF <span class="tagline">{escape(SEO[lang]["home"])}</span></h1>
@@ -366,6 +367,7 @@ def home(lang):
     <p class="hero-links"><a href="{ITCH}"{EXT} rel="me noopener">itch.io ↗</a><a href="{GITHUB}"{EXT} rel="me noopener">GitHub ↗</a></p>
   </div>
 </header>
+<script src="/portada.js" defer></script>
 <main>
   <section>
     <h2>{escape(t["h_apps"])}</h2>

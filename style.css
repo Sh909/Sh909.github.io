@@ -90,21 +90,23 @@ picture { display: contents; }
 .lang-menu a:hover { background: rgba(161, 43, 224, .14); text-decoration: none; }
 .lang-menu a[aria-current] { color: var(--link); font-weight: 600; }
 
-/* Portada: el banner va de fondo, como imagen real de alta prioridad */
+/* Portada: fondo animado en un canvas (portada.js). Sin JavaScript se ve el banner de siempre. */
 .hero {
   position: relative; min-height: min(78vh, 680px);
   display: flex; align-items: flex-end; justify-content: center; text-align: center;
-  background: #21bfae; color: #fff; overflow: hidden; isolation: isolate;
+  background: #21bfae; color: #fff; overflow: hidden; isolation: isolate; touch-action: pan-y;
 }
+.hero canvas { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; opacity: 0; transition: opacity .5s; }
+.hero canvas.on { opacity: 1; }
 .hero-bg img {
-  position: absolute; inset: 0; z-index: -2;
+  position: absolute; inset: 0; z-index: -3;
   width: 100%; height: 100%; object-fit: cover; object-position: center 55%;
 }
 .hero::before {
-  content: ""; position: absolute; inset: 0; z-index: -1;
+  content: ""; position: absolute; inset: 0; z-index: -2;
   background: linear-gradient(180deg, rgba(0, 0, 0, 0) 25%, rgba(20, 0, 35, .55) 70%, rgba(20, 0, 35, .8) 100%);
 }
-.hero-in { padding: 0 24px 56px; max-width: 760px; }
+.hero-in { padding: 28px 24px 56px; max-width: 760px; text-shadow: 0 0 2px rgba(10, 20, 40, .9), 0 1px 4px rgba(10, 20, 40, .85), 0 0 14px rgba(10, 20, 40, .7); }
 .avatar {
   width: 112px; height: 112px; border-radius: 50%;
   box-shadow: 0 0 0 4px var(--yellow), 0 12px 32px rgba(0, 0, 0, .35);
@@ -227,7 +229,7 @@ footer {
   .app-hero h1 { margin-top: 12px; }
   .crumbs { margin-top: 8px; }
 }
-@media (prefers-reduced-motion: reduce) { .card, .btn { transition: none; } html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { .card, .btn, .hero canvas { transition: none; } html { scroll-behavior: auto; } }
 
 /* Pasos para instalar la descarga del Mac */
 #mac { scroll-margin-top: 80px; }
